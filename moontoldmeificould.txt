@@ -1,0 +1,301 @@
+
+Name            : Asphalt8DecryptTest
+FullName        : C:\Users\Lasse\Documents\Projects\Asphalt8DecryptTest
+Size            : 0
+Attributes      : Directory
+AccessMode      : Directory
+CreationTime    : 24/09/2026 20:52:50
+LastWriteTime   : 25/09/2026 08:02:27
+LastAccessTime  : 25/09/2026 08:02:27
+CreationTicks   : 639258727708029979
+LastWriteTicks  : 639259129471709163
+LastAccessTicks : 639259129471945073
+
+Name            : .git
+FullName        : C:\Users\Lasse\Documents\Projects\Asphalt8DecryptTest\.git
+Size            : 0
+Attributes      : Hidden, Directory
+AccessMode      : Hidden, Directory
+CreationTime    : 24/09/2026 21:32:56
+LastWriteTime   : 25/09/2026 08:01:17
+LastAccessTime  : 25/09/2026 08:02:05
+CreationTicks   : 639258751761034709
+LastWriteTicks  : 639259128773390041
+LastAccessTicks : 639259129252946871
+
+Name            : .vscode
+FullName        : C:\Users\Lasse\Documents\Projects\Asphalt8DecryptTest\.vscode
+Size            : 0
+Attributes      : Directory
+AccessMode      : Directory
+CreationTime    : 24/09/2026 20:55:07
+LastWriteTime   : 24/09/2026 20:55:08
+LastAccessTime  : 25/09/2026 08:02:23
+CreationTicks   : 639258729075841521
+LastWriteTicks  : 639258729086080811
+LastAccessTicks : 639259129437853061
+
+Name            : .gitignore
+FullName        : C:\Users\Lasse\Documents\Projects\Asphalt8DecryptTest\.gitignore
+Size            : 29
+Attributes      : Archive
+AccessMode      : Archive
+CreationTime    : 24/09/2026 21:33:49
+LastWriteTime   : 24/09/2026 21:34:19
+LastAccessTime  : 25/09/2026 08:01:18
+CreationTicks   : 639258752299162577
+LastWriteTicks  : 639258752592448871
+LastAccessTicks : 639259128787134612
+
+Name            : Asphalt8_w8.exe.i64
+FullName        : C:\Users\Lasse\Documents\Projects\Asphalt8DecryptTest\Asphalt8_w8.exe.i64
+Size            : 27755664
+Attributes      : Archive
+AccessMode      : Archive
+CreationTime    : 25/09/2026 04:15:21
+LastWriteTime   : 25/09/2026 04:15:25
+LastAccessTime  : 25/09/2026 04:15:31
+CreationTicks   : 639258993218953807
+LastWriteTicks  : 639258993256352154
+LastAccessTicks : 639258993313384017
+
+Name            : aux_file_data.dat
+FullName        : C:\Users\Lasse\Documents\Projects\Asphalt8DecryptTest\aux_file_data.dat
+Size            : 28
+Attributes      : Archive
+AccessMode      : Archive
+CreationTime    : 24/09/2026 20:54:09
+LastWriteTime   : 24/09/2026 20:54:09
+LastAccessTime  : 24/09/2026 21:33:32
+CreationTicks   : 639258728496289396
+LastWriteTicks  : 639258728490421942
+LastAccessTicks : 639258752129162167
+
+Name            : debug.log
+FullName        : C:\Users\Lasse\Documents\Projects\Asphalt8DecryptTest\debug.log
+Size            : 157
+Attributes      : Archive
+AccessMode      : Archive
+CreationTime    : 24/09/2026 20:55:03
+LastWriteTime   : 24/09/2026 20:55:03
+LastAccessTime  : 24/09/2026 21:33:32
+CreationTicks   : 639258729030318538
+LastWriteTicks  : 639258729030318538
+LastAccessTicks : 639258752129207846
+
+Name            : decrypted_buffer.bin
+FullName        : C:\Users\Lasse\Documents\Projects\Asphalt8DecryptTest\decrypted_buffer.bin
+Size            : 257747
+Attributes      : Archive
+AccessMode      : Archive
+CreationTime    : 24/09/2026 23:35:59
+LastWriteTime   : 24/09/2026 23:35:59
+LastAccessTime  : 24/09/2026 23:37:02
+CreationTicks   : 639258825592455204
+LastWriteTicks  : 639258825592460285
+LastAccessTicks : 639258826227172398
+
+Name            : decrypted_localprofile.bin
+FullName        : C:\Users\Lasse\Documents\Projects\Asphalt8DecryptTest\decrypted_localprofile.bin
+Size            : 876
+Attributes      : Archive
+AccessMode      : Archive
+CreationTime    : 25/09/2026 01:02:58
+LastWriteTime   : 25/09/2026 01:02:58
+LastAccessTime  : 25/09/2026 01:50:15
+CreationTicks   : 639258877787041779
+LastWriteTicks  : 639258877787057136
+LastAccessTicks : 639258906150948014
+
+Name            : error_events_full.dat
+FullName        : C:\Users\Lasse\Documents\Projects\Asphalt8DecryptTest\error_events_full.dat
+Size            : 0
+Attributes      : Archive
+AccessMode      : Archive
+CreationTime    : 24/09/2026 20:54:09
+LastWriteTime   : 25/03/2026 10:44:46
+LastAccessTime  : 24/09/2026 20:54:09
+CreationTicks   : 639258728498875814
+LastWriteTicks  : 639100286869359955
+LastAccessTicks : 639258728498875814
+
+Name            : error_events.dat
+FullName        : C:\Users\Lasse\Documents\Projects\Asphalt8DecryptTest\error_events.dat
+Size            : 4
+Attributes      : Archive
+AccessMode      : Archive
+CreationTime    : 24/09/2026 20:54:09
+LastWriteTime   : 24/09/2026 20:47:14
+LastAccessTime  : 24/09/2026 21:33:32
+CreationTicks   : 639258728496776103
+LastWriteTicks  : 639258724341355249
+LastAccessTicks : 639258752129276632
+
+Name            : IAPShit.xml
+FullName        : C:\Users\Lasse\Documents\Projects\Asphalt8DecryptTest\IAPShit.xml
+Size            : 257737
+Attributes      : Archive
+AccessMode      : Archive
+CreationTime    : 24/09/2026 23:39:08
+LastWriteTime   : 24/09/2026 23:39:10
+LastAccessTime  : 25/09/2026 04:11:03
+CreationTicks   : 639258827488792027
+LastWriteTicks  : 639258827501247972
+LastAccessTicks : 639258990636841772
+
+Name            : igpoffline.txt
+FullName        : C:\Users\Lasse\Documents\Projects\Asphalt8DecryptTest\igpoffline.txt
+Size            : 20
+Attributes      : Archive
+AccessMode      : Archive
+CreationTime    : 24/09/2026 20:54:10
+LastWriteTime   : 25/03/2026 10:44:48
+LastAccessTime  : 24/09/2026 23:54:53
+CreationTicks   : 639258728500182388
+LastWriteTicks  : 639100286882241629
+LastAccessTicks : 639258836934754826
+
+Name            : inspect_saves.py
+FullName        : C:\Users\Lasse\Documents\Projects\Asphalt8DecryptTest\inspect_saves.py
+Size            : 1948
+Attributes      : Archive
+AccessMode      : Archive
+CreationTime    : 24/09/2026 21:14:43
+LastWriteTime   : 24/09/2026 21:14:43
+LastAccessTime  : 24/09/2026 23:36:07
+CreationTicks   : 639258740832477599
+LastWriteTicks  : 639258740832482692
+LastAccessTicks : 639258825671108068
+
+Name            : INVESTIGATION.md
+FullName        : C:\Users\Lasse\Documents\Projects\Asphalt8DecryptTest\INVESTIGATION.md
+Size            : 4442
+Attributes      : Archive
+AccessMode      : Archive
+CreationTime    : 24/09/2026 21:14:48
+LastWriteTime   : 24/09/2026 21:24:28
+LastAccessTime  : 24/09/2026 21:33:32
+CreationTicks   : 639258740887414235
+LastWriteTicks  : 639258746683484400
+LastAccessTicks : 639258752129108415
+
+Name            : localprofile
+FullName        : C:\Users\Lasse\Documents\Projects\Asphalt8DecryptTest\localprofile
+Size            : 14730
+Attributes      : Archive
+AccessMode      : Archive
+CreationTime    : 24/09/2026 20:54:10
+LastWriteTime   : 24/09/2026 20:51:59
+LastAccessTime  : 25/09/2026 00:41:34
+CreationTicks   : 639258728500598618
+LastWriteTicks  : 639258727191670194
+LastAccessTicks : 639258864949504905
+
+Name            : moontoldmeificould.txt
+FullName        : C:\Users\Lasse\Documents\Projects\Asphalt8DecryptTest\moontoldmeificould.txt
+Size            : 6950
+Attributes      : Archive
+AccessMode      : Archive
+CreationTime    : 25/09/2026 08:02:27
+LastWriteTime   : 25/09/2026 08:02:27
+LastAccessTime  : 25/09/2026 08:02:27
+CreationTicks   : 639259129471709163
+LastWriteTicks  : 639259129472156172
+LastAccessTicks : 639259129472156172
+
+Name            : profile
+FullName        : C:\Users\Lasse\Documents\Projects\Asphalt8DecryptTest\profile
+Size            : 31290
+Attributes      : Archive
+AccessMode      : Archive
+CreationTime    : 24/09/2026 20:54:10
+LastWriteTime   : 24/09/2026 20:51:59
+LastAccessTime  : 25/09/2026 00:41:34
+CreationTicks   : 639258728500932307
+LastWriteTicks  : 639258727191612392
+LastAccessTicks : 639258864949489431
+
+Name            : r_ev.dat
+FullName        : C:\Users\Lasse\Documents\Projects\Asphalt8DecryptTest\r_ev.dat
+Size            : 1273
+Attributes      : Archive
+AccessMode      : Archive
+CreationTime    : 24/09/2026 20:54:10
+LastWriteTime   : 25/03/2026 10:47:37
+LastAccessTime  : 24/09/2026 21:33:32
+CreationTicks   : 639258728504211000
+LastWriteTicks  : 639100288574727778
+LastAccessTicks : 639258752129568869
+
+Name            : ses_info.dat
+FullName        : C:\Users\Lasse\Documents\Projects\Asphalt8DecryptTest\ses_info.dat
+Size            : 12
+Attributes      : Archive
+AccessMode      : Archive
+CreationTime    : 24/09/2026 20:54:10
+LastWriteTime   : 24/09/2026 20:47:14
+LastAccessTime  : 24/09/2026 21:33:32
+CreationTicks   : 639258728504676068
+LastWriteTicks  : 639258724340475737
+LastAccessTicks : 639258752129607382
+
+Name            : settings
+FullName        : C:\Users\Lasse\Documents\Projects\Asphalt8DecryptTest\settings
+Size            : 373
+Attributes      : Archive
+AccessMode      : Archive
+CreationTime    : 24/09/2026 20:54:10
+LastWriteTime   : 24/09/2026 20:51:59
+LastAccessTime  : 25/09/2026 00:41:34
+CreationTicks   : 639258728506183657
+LastWriteTicks  : 639258727191492562
+LastAccessTicks : 639258864949457792
+
+Name            : tracking_batchable_events
+FullName        : C:\Users\Lasse\Documents\Projects\Asphalt8DecryptTest\tracking_batchable_events
+Size            : 306
+Attributes      : Archive
+AccessMode      : Archive
+CreationTime    : 24/09/2026 20:54:10
+LastWriteTime   : 24/09/2026 20:47:15
+LastAccessTime  : 24/09/2026 21:33:32
+CreationTicks   : 639258728509692942
+LastWriteTicks  : 639258724359014508
+LastAccessTicks : 639258752129689893
+
+Name            : tracking_markers.dat
+FullName        : C:\Users\Lasse\Documents\Projects\Asphalt8DecryptTest\tracking_markers.dat
+Size            : 21
+Attributes      : Archive
+AccessMode      : Archive
+CreationTime    : 24/09/2026 20:54:11
+LastWriteTime   : 24/09/2026 20:47:15
+LastAccessTime  : 24/09/2026 21:33:32
+CreationTicks   : 639258728510510924
+LastWriteTicks  : 639258724359009214
+LastAccessTicks : 639258752129721301
+
+Name            : user_data.dat
+FullName        : C:\Users\Lasse\Documents\Projects\Asphalt8DecryptTest\user_data.dat
+Size            : 88
+Attributes      : Archive
+AccessMode      : Archive
+CreationTime    : 24/09/2026 20:54:11
+LastWriteTime   : 24/09/2026 20:46:34
+LastAccessTime  : 24/09/2026 21:33:32
+CreationTicks   : 639258728511293155
+LastWriteTicks  : 639258723945372308
+LastAccessTicks : 639258752129778070
+
+Name            : w_ev.dat
+FullName        : C:\Users\Lasse\Documents\Projects\Asphalt8DecryptTest\w_ev.dat
+Size            : 1156
+Attributes      : Archive
+AccessMode      : Archive
+CreationTime    : 24/09/2026 20:54:11
+LastWriteTime   : 24/09/2026 20:47:14
+LastAccessTime  : 24/09/2026 21:33:32
+CreationTicks   : 639258728511916183
+LastWriteTicks  : 639258724343390181
+LastAccessTicks : 639258752129808675
+
