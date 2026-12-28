@@ -14,7 +14,7 @@ APPROACH 1: DEBUGGER BREAKPOINT (RECOMMENDED)
 6. Press F9 to continue execution
 7. Repeat 5 or 2 times to get multiple key samples
 
-LOG FILE FORMAT:
+LOG FILE FORMAT: 
 key_string,derived_key_hex,date_time
 
 APPROACH 2: DLL INJECTOR (MORE COMPLEX)
