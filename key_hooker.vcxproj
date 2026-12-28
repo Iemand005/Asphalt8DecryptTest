@@ -1,0 +1,41 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="16.0">
+  <ItemGroup Label="ProjectReferences">
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{A1E9C8D2-4F56-4A12-B8E3-1C2D3E4F5A6B}</ProjectGuid>
+    <Keyword>Cpp</Keyword>
+    <RootNamespace>key_hooker</RootNamespace>
+    <TargetExtension>.dll</TargetExtension>
+    <LinkLibraryDependencies></LinkLibraryDependencies>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" Condition="Exists('$(VCTargetsPath)\Microsoft.Cpp.Default.props')" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x86'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolToolset>VisualStudio2022.14</PlatformToolToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x86'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolToolset>VisualStudio2022.14</PlatformToolToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+  </PropertyGroup>
+  <ItemGroup>
+    <ClCompile Include="key_hooker.cpp">
+      <Optimization>Disabled</Optimization>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+    </ClCompile>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <!-- User property imports go above this line -->
+  <ProjectExtensions>
+    <Configuration Condition=" $(Configuration) == 'Debug' " Label="Configuration">
+      <Linker>
+        <SubSystem>Windows</SubSystem>
+        <EntryPoint>DllEntryPoint</EntryPoint>
+      </Linker>
+    </Configuration>
+  </ProjectExtensions>
+</Project>
