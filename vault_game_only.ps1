@@ -43,7 +43,7 @@ public class GameVault {
       for (int i = 0; i < count; i++) {
         IntPtr cur = IntPtr.Add(items, i * sz);
         VAULT_ITEM_WIN8 it = (VAULT_ITEM_WIN8)Marshal.PtrToStructure(cur, typeof(VAULT_ITEM_WIN8));
-        // no unrelated entries are printed
+        Console.WriteLine("item#" + i + " elem_types res=" + ElemType(it.pResourceElement) + " ident=" + ElemType(it.pIdentityElement) + " auth=" + ElemType(it.pAuthenticatorElement) + " pkg=" + ElemType(it.pPackageSid));
         string res = Elem(it.pResourceElement) ?? "";
         string idn = Elem(it.pIdentityElement) ?? "";
         string both = (res + " " + idn).ToLowerInvariant();
