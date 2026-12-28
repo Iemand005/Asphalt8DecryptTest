@@ -1,4 +1,5 @@
 {
-  "disasm": ["0xed1df0", "0xb8ab10", "0xed2e10", "0xa318c0"],
-  "disasm_len": 220
+  "decompile": ["0xb89db0", "0xb7c310", "0xd97050", "0xd97140", "0xd92340", "0xd91600"],
+  "xrefs_to": ["0xd97050", "0xd97140", "0xd92340", "0xd91600", "0xe0d0e0"],
+  "strings_like": ["passwordvault", "vault", "gluid", "encryption", "xtea", "key"]
 }
