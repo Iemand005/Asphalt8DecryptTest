@@ -1,6 +1,4 @@
 {
-  "decompile": ["0xd92c60", "0xd92a50", "0xd91e20", "0xd91db0", "0xd915c0", "0xd98f10"],
-  "xrefs_to": ["0xd92c60", "0xd92a50", "0xd91e20", "0xd98f10"],
-  "disasm": ["0xd92d00"],
-  "disasm_len": 80
+  "disasm": ["0xd97440", "0xd97f00"],
+  "disasm_len": 88
 }
