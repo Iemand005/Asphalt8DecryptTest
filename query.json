@@ -1,0 +1,5 @@
+{
+  "disasm": ["0xd97470", "0xd97f00"],
+  "disasm_len": 64,
+  "decompile": ["0xb893f0", "0xb7c310", "0xb7c880", "0xb88f60", "0xb89db0", "0xb8a7e0", "0xb8a490", "0xb6e440", "0xa4c120", "0xa4c1e0"],
+  "strings_like": ["password", "vault", "credential", "gaia", "hard

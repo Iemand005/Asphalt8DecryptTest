@@ -1,0 +1,1796 @@
+[
+  {
+    "ea": "0x9e1a50",
+    "name": "std::error_category::scalar_deleting_destructor",
+    "end": "0x9e1a81",
+    "cmt": ""
+  },
+  {
+    "ea": "0x9e2b10",
+    "name": "std_string_ctor_cstr",
+    "end": "0x9e2b6b",
+    "cmt": ""
+  },
+  {
+    "ea": "0x9e2b70",
+    "name": "std::string::destructor",
+    "end": "0x9e2bb0",
+    "cmt": ""
+  },
+  {
+    "ea": "0x9e2ce0",
+    "name": "std::string::some_thing",
+    "end": "0x9e2de0",
+    "cmt": ""
+  },
+  {
+    "ea": "0x9e2f90",
+    "name": "std::string::assign_substr",
+    "end": "0x9e30a7",
+    "cmt": ""
+  },
+  {
+    "ea": "0x9e4c20",
+    "name": "DynamicArray_Free",
+    "end": "0x9e4c5d",
+    "cmt": ""
+  },
+  {
+    "ea": "0x9e6080",
+    "name": "GameString::DoAThing",
+    "end": "0x9e60f1",
+    "cmt": ""
+  },
+  {
+    "ea": "0x9e6100",
+    "name": "GetStingLength",
+    "end": "0x9e610c",
+    "cmt": ""
+  },
+  {
+    "ea": "0x9e6240",
+    "name": "MemoryManager_Calloc",
+    "end": "0x9e6287",
+    "cmt": ""
+  },
+  {
+    "ea": "0x9e6780",
+    "name": "AchievementRenderer::AchievementRenderer",
+    "end": "0x9e6930",
+    "cmt": ""
+  },
+  {
+    "ea": "0x9e6b00",
+    "name": "HUD_UpdateEventCounter",
+    "end": "0x9e6f08",
+    "cmt": ""
+  },
+  {
+    "ea": "0x9e6fb0",
+    "name": "InitializeAchievementUI",
+    "end": "0x9e77ff",
+    "cmt": ""
+  },
+  {
+    "ea": "0x9ea900",
+    "name": "fast_sin_0",
+    "end": "0x9ea917",
+    "cmt": ""
+  },
+  {
+    "ea": "0x9ea930",
+    "name": "fast_cos",
+    "end": "0x9ea947",
+    "cmt": ""
+  },
+  {
+    "ea": "0x9eb4d0",
+    "name": "AntiCheatConfig_Init",
+    "end": "0x9eb5d6",
+    "cmt": ""
+  },
+  {
+    "ea": "0x9eb690",
+    "name": "AnticheatingManager_ProcessConfigResult",
+    "end": "0x9eb7c8",
+    "cmt": ""
+  },
+  {
+    "ea": "0x9eb7d0",
+    "name": "AnticheatingManager::RequestBanningConfig",
+    "end": "0x9eba27",
+    "cmt": ""
+  },
+  {
+    "ea": "0x9ebf00",
+    "name": "AnticheatingManager_UpdateBanningConfig",
+    "end": "0x9ec15c",
+    "cmt": ""
+  },
+  {
+    "ea": "0x9ec950",
+    "name": "??1exception@std@@UAE@XZ",
+    "end": "0x9ec956",
+    "cmt": ""
+  },
+  {
+    "ea": "0x9ecb40",
+    "name": "??4IGPControl@IGPLib@@QAEAAV01@ABV01@@Z",
+    "end": "0x9ecb45",
+    "cmt": ""
+  },
+  {
+    "ea": "0x9f0980",
+    "name": "InitTopBarMovieNoEmblem",
+    "end": "0x9f0a44",
+    "cmt": ""
+  },
+  {
+    "ea": "0x9f0f40",
+    "name": "MightWireUpButtonlickOrButtonSomething",
+    "end": "0x9f104a",
+    "cmt": ""
+  },
+  {
+    "ea": "0x9f2030",
+    "name": "PathLike::Assign",
+    "end": "0x9f2193",
+    "cmt": ""
+  },
+  {
+    "ea": "0x9f21a0",
+    "name": "LooksLikeDestroyFileStream",
+    "end": "0x9f223d",
+    "cmt": ""
+  },
+  {
+    "ea": "0x9fac60",
+    "name": "DebugButtonWidget::GetTypeName",
+    "end": "0x9fac66",
+    "cmt": ""
+  },
+  {
+    "ea": "0x9fb4f0",
+    "name": "SomethingCameraDebugButton",
+    "end": "0x9fb6dd",
+    "cmt": ""
+  },
+  {
+    "ea": "0x9ffaa0",
+    "name": "PathLike::PathLike",
+    "end": "0x9ffb37",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa000f0",
+    "name": "BuildDebugMenuEntries",
+    "end": "0xa0281c",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa0c720",
+    "name": "LoadDebugSettings",
+    "end": "0xa0c9ab",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa0c9b0",
+    "name": "SaveDebugSettings",
+    "end": "0xa0cd73",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa13970",
+    "name": "NoJustAStringThing",
+    "end": "0xa139d2",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa1f9b0",
+    "name": "Game_FindDirectory",
+    "end": "0xa1fd72",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa202e0",
+    "name": "AsphaltGame::Start",
+    "end": "0xa20489",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa20670",
+    "name": "AsphaltGame::Initialize",
+    "end": "0xa213cd",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa21a80",
+    "name": "Game::InitializeResources",
+    "end": "0xa243f4",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa246b0",
+    "name": "GuiManager::InitializeResources",
+    "end": "0xa2528b",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa26a60",
+    "name": "Game_Update",
+    "end": "0xa275c3",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa276f0",
+    "name": "SaveDebugSettings_2",
+    "end": "0xa27875",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa28840",
+    "name": "SettingsDocument_GetValue",
+    "end": "0xa28953",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa29260",
+    "name": "Game::UpdateFrame",
+    "end": "0xa2a53b",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa2ad50",
+    "name": "CreateDownsampleMap",
+    "end": "0xa2ae84",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa2b710",
+    "name": "LoadAppleIAP",
+    "end": "0xa2b80b",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa2b810",
+    "name": "std::string::thwor_thing",
+    "end": "0xa2b825",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa2cfa0",
+    "name": "GaiaHestia_LoadInitialFeed",
+    "end": "0xa2d194",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa2d220",
+    "name": "std::string::throwOrSomething",
+    "end": "0xa2d2c4",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa34d80",
+    "name": "PrepareGuiResource",
+    "end": "0xa34e72",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa4c020",
+    "name": "atan_precise",
+    "end": "0xa4c037",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa4c040",
+    "name": "acosf",
+    "end": "0xa4c057",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa4c060",
+    "name": "tanf",
+    "end": "0xa4c077",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa4c080",
+    "name": "&GameSettings::Thingi",
+    "end": "0xa4c118",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa4c120",
+    "name": "ProfileDocument_LoadAndValidate",
+    "end": "0xa4c1dd",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa4c1e0",
+    "name": "ProfileDocument_SaveIfReady",
+    "end": "0xa4c2b7",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa4c2c0",
+    "name": "Settings_Load",
+    "end": "0xa4c392",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa4c3a0",
+    "name": "SettingsManager_SaveSettings",
+    "end": "0xa4c472",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa4c480",
+    "name": "DebugSettings_Load",
+    "end": "0xa4c555",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa4c560",
+    "name": "SettingsManager_SaveDebugSettings",
+    "end": "0xa4c635",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa4c660",
+    "name": "GameSettings::Tingatang",
+    "end": "0xa4c69b",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa4c8a0",
+    "name": "GameState::MenuGameStateWithTopBarStr",
+    "end": "0xa4c8a6",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa4c920",
+    "name": "ScrollContainer::ScrollContainerStr",
+    "end": "0xa4c926",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa4ca10",
+    "name": "GS_AboutScreen::SetupThings_0",
+    "end": "0xa4ca46",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa4ca50",
+    "name": "GS_AboutScreen::SetupThings",
+    "end": "0xa4caf5",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa4fd3d",
+    "name": "GS_AboutScreen::SetupThings_1",
+    "end": "0xa4fd45",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa50430",
+    "name": "ProbablyShowIAPNoInternetPopup",
+    "end": "0xa505a1",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa5b110",
+    "name": "IAPSeasonPagesUI",
+    "end": "0xa5c041",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa5c050",
+    "name": "IAPNoInterent",
+    "end": "0xa5c263",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa6fbc0",
+    "name": "SomeSceeenwithacracebuttonandaprefreetrybutn",
+    "end": "0xa6fec4",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa6fed0",
+    "name": "rankingmenu",
+    "end": "0xa70415",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa7f800",
+    "name": "GS_DebugScreen::GS_DebugScreen()",
+    "end": "0xa7f8b0",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa7fa30",
+    "name": "DebugMenu::Init",
+    "end": "0xa7fcbd",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa7fcc0",
+    "name": "SaveDebugSettings_0",
+    "end": "0xa7fd29",
+    "cmt": ""
+  },
+  {
+    "ea": "0xa80da0",
+    "name": "DebugMenu::Initialize",
+    "end": "0xa8134d",
+    "cmt": ""
+  },
+  {
+    "ea": "0xac0d00",
+    "name": "MultiplayerState_HandleConnectionTermination",
+    "end": "0xac0ec5",
+    "cmt": ""
+  },
+  {
+    "ea": "0xac0ed0",
+    "name": "LoadTracksThings",
+    "end": "0xac1329",
+    "cmt": ""
+  },
+  {
+    "ea": "0xac1330",
+    "name": "Muliplayer_Shityoursefl",
+    "end": "0xac136a",
+    "cmt": ""
+  },
+  {
+    "ea": "0xac2990",
+    "name": "MUltiplyaerLoadMenuNameIthink",
+    "end": "0xac2cee",
+    "cmt": ""
+  },
+  {
+    "ea": "0xac2cf0",
+    "name": "Multiplayer_LoadMenuPosterFile",
+    "end": "0xac30c2",
+    "cmt": ""
+  },
+  {
+    "ea": "0xac30d0",
+    "name": "Multiplayer_LoadTrackMenuFile",
+    "end": "0xac3494",
+    "cmt": ""
+  },
+  {
+    "ea": "0xac34a0",
+    "name": "Multiplayer_joinRoomThings",
+    "end": "0xac38d3",
+    "cmt": ""
+  },
+  {
+    "ea": "0xac38e0",
+    "name": "Multiplayer_Discoonnected",
+    "end": "0xac3ae8",
+    "cmt": ""
+  },
+  {
+    "ea": "0xac3be0",
+    "name": "Multiplayer::TryToLeaveRoom",
+    "end": "0xac3f8b",
+    "cmt": ""
+  },
+  {
+    "ea": "0xac3f90",
+    "name": "Multiplayer::EndRace",
+    "end": "0xac40c6",
+    "cmt": ""
+  },
+  {
+    "ea": "0xac55a0",
+    "name": "Multiplayer_TryJoinignFRRoomorso",
+    "end": "0xac7a73",
+    "cmt": ""
+  },
+  {
+    "ea": "0xac96c0",
+    "name": "ItsLikeAClearValue",
+    "end": "0xac96e9",
+    "cmt": ""
+  },
+  {
+    "ea": "0xac99a0",
+    "name": "SetupButtonCallbackProbabl",
+    "end": "0xac9b6c",
+    "cmt": ""
+  },
+  {
+    "ea": "0xad5070",
+    "name": "TryConnectMultiplayer",
+    "end": "0xad6238",
+    "cmt": ""
+  },
+  {
+    "ea": "0xaec3c0",
+    "name": "LoadProfileMenu",
+    "end": "0xaed86c",
+    "cmt": ""
+  },
+  {
+    "ea": "0xaeec00",
+    "name": "LoadSocialMenu",
+    "end": "0xaef120",
+    "cmt": ""
+  },
+  {
+    "ea": "0xaef120",
+    "name": "LoadProfileMenuAchievements",
+    "end": "0xaefd0b",
+    "cmt": ""
+  },
+  {
+    "ea": "0xaefd10",
+    "name": "LoadStatsContainers",
+    "end": "0xaf2d4e",
+    "cmt": ""
+  },
+  {
+    "ea": "0xaf3670",
+    "name": "LoadProfileMenuMessagesContainer",
+    "end": "0xaf386c",
+    "cmt": ""
+  },
+  {
+    "ea": "0xaf39f0",
+    "name": "LoadProfileMenuStats",
+    "end": "0xaf6f9c",
+    "cmt": ""
+  },
+  {
+    "ea": "0xaf6ff0",
+    "name": "MenuProfileCarTemplate",
+    "end": "0xaf759f",
+    "cmt": ""
+  },
+  {
+    "ea": "0xb261b0",
+    "name": "Yes",
+    "end": "0xb261b3",
+    "cmt": ""
+  },
+  {
+    "ea": "0xb26d10",
+    "name": "UIRelatedIThink",
+    "end": "0xb26dd0",
+    "cmt": ""
+  },
+  {
+    "ea": "0xb2d180",
+    "name": "GhostEventsConfiguration_ImportAndSave",
+    "end": "0xb2d6ee",
+    "cmt": ""
+  },
+  {
+    "ea": "0xb6e440",
+    "name": "SerializeLocalProfileData",
+    "end": "0xb6fa59",
+    "cmt": ""
+  },
+  {
+    "ea": "0xb7c310",
+    "name": "PlayerProfile::InitProfile",
+    "end": "0xb7c83f",
+    "cmt": ""
+  },
+  {
+    "ea": "0xb7c880",
+    "name": "PlayerProfile::LoadFromDocument",
+    "end": "0xb7d068",
+    "cmt": ""
+  },
+  {
+    "ea": "0xb88f60",
+    "name": "PlayerProfileMgr_InitializeProfiles",
+    "end": "0xb893e6",
+    "cmt": ""
+  },
+  {
+    "ea": "0xb893f0",
+    "name": "PlayerProfile::PlayerProfile",
+    "end": "0xb89609",
+    "cmt": ""
+  },
+  {
+    "ea": "0xb89db0",
+    "name": "ProfileDocument_CheckStoredToken",
+    "end": "0xb8a395",
+    "cmt": ""
+  },
+  {
+    "ea": "0xb8a490",
+    "name": "SaveLocalProfileData",
+    "end": "0xb8a553",
+    "cmt": ""
+  },
+  {
+    "ea": "0xb8a560",
+    "name": "CloudSaveGameMgr_SaveToCloud_0",
+    "end": "0xb8a629",
+    "cmt": ""
+  },
+  {
+    "ea": "0xb8a7e0",
+    "name": "SaveLocalProfile",
+    "end": "0xb8a987",
+    "cmt": ""
+  },
+  {
+    "ea": "0xb8b420",
+    "name": "LoadAspphaltShop",
+    "end": "0xb8b4a3",
+    "cmt": ""
+  },
+  {
+    "ea": "0xb8bb80",
+    "name": "LoadIAPXML",
+    "end": "0xb8c07a",
+    "cmt": ""
+  },
+  {
+    "ea": "0xc35930",
+    "name": "GameModeRendererBase::GameModeRendererBase",
+    "end": "0xc362b5",
+    "cmt": ""
+  },
+  {
+    "ea": "0xc46240",
+    "name": "GameModeRendererDriftSP::GameModeRendererDriftSP",
+    "end": "0xc46392",
+    "cmt": ""
+  },
+  {
+    "ea": "0xc4ebe0",
+    "name": "GameModeRendererNormalSP::GameModeRendererNormalSP",
+    "end": "0xc4ece5",
+    "cmt": ""
+  },
+  {
+    "ea": "0xc961e0",
+    "name": "SomeDebugButtonHandlersWihSeshatInit",
+    "end": "0xc96c0f",
+    "cmt": ""
+  },
+  {
+    "ea": "0xca4910",
+    "name": "StringifyNetworkServiceType",
+    "end": "0xca494c",
+    "cmt": ""
+  },
+  {
+    "ea": "0xca4970",
+    "name": "GetTelemetryContext",
+    "end": "0xca49b2",
+    "cmt": ""
+  },
+  {
+    "ea": "0xca49e0",
+    "name": "GetRaceStateSting",
+    "end": "0xca4b1c",
+    "cmt": ""
+  },
+  {
+    "ea": "0xca5550",
+    "name": "Telemetry_LogRaceStateError",
+    "end": "0xca56e2",
+    "cmt": ""
+  },
+  {
+    "ea": "0xca58b0",
+    "name": "Telemetry_EndRaceStateEvent",
+    "end": "0xca5920",
+    "cmt": ""
+  },
+  {
+    "ea": "0xca63e0",
+    "name": "NNNG",
+    "end": "0xca64a1",
+    "cmt": ""
+  },
+  {
+    "ea": "0xcb39e0",
+    "name": "NetworkClient_Synchronize",
+    "end": "0xcb3ff3",
+    "cmt": ""
+  },
+  {
+    "ea": "0xcdf850",
+    "name": "HandleCarSocialEvent",
+    "end": "0xcdf9c6",
+    "cmt": ""
+  },
+  {
+    "ea": "0xcdf9d0",
+    "name": "PublishCarOpenGraphObject",
+    "end": "0xcdfb52",
+    "cmt": ""
+  },
+  {
+    "ea": "0xce5670",
+    "name": "CloudSaveGameMgr_Update",
+    "end": "0xce579c",
+    "cmt": ""
+  },
+  {
+    "ea": "0xce57a0",
+    "name": "CloudSaveGameMgr_SaveToCloud",
+    "end": "0xce5b49",
+    "cmt": ""
+  },
+  {
+    "ea": "0xce6d50",
+    "name": "TheJetStreaminstep",
+    "end": "0xce6e04",
+    "cmt": ""
+  },
+  {
+    "ea": "0xd449e0",
+    "name": "Platform::HandleEvent",
+    "end": "0xd44a70",
+    "cmt": ""
+  },
+  {
+    "ea": "0xd533f0",
+    "name": "SaveDebugSettings_1",
+    "end": "0xd534a9",
+    "cmt": ""
+  },
+  {
+    "ea": "0xd58c60",
+    "name": "CatchDisconnectedExxception",
+    "end": "0xd58d92",
+    "cmt": ""
+  },
+  {
+    "ea": "0xd80050",
+    "name": "VSDesignerDllMain",
+    "end": "0xd80063",
+    "cmt": ""
+  },
+  {
+    "ea": "0xd893d0",
+    "name": "Folder_ReadClaraFolder",
+    "end": "0xd898ed",
+    "cmt": ""
+  },
+  {
+    "ea": "0xd93600",
+    "name": "ClaraProject_ProcessResourcesIncremental",
+    "end": "0xd93746",
+    "cmt": ""
+  },
+  {
+    "ea": "0xd96860",
+    "name": "Variant_SerializeBinary",
+    "end": "0xd96954",
+    "cmt": ""
+  },
+  {
+    "ea": "0xd971e0",
+    "name": "PlayerProfile::LoadFromStream",
+    "end": "0xd97576",
+    "cmt": ""
+  },
+  {
+    "ea": "0xd97580",
+    "name": "PlayerProfile::ParseStream",
+    "end": "0xd9770f",
+    "cmt": ""
+  },
+  {
+    "ea": "0xd97ca0",
+    "name": "ProfileDocument_SaveToStream",
+    "end": "0xd98024",
+    "cmt": ""
+  },
+  {
+    "ea": "0xd98030",
+    "name": "ProfileDocument_Serialize",
+    "end": "0xd981f4",
+    "cmt": ""
+  },
+  {
+    "ea": "0xd98200",
+    "name": "ProfileDocument_SerializeBinary",
+    "end": "0xd982c8",
+    "cmt": ""
+  },
+  {
+    "ea": "0xd98310",
+    "name": "PlayerProfile::SetSerializationMode",
+    "end": "0xd984a4",
+    "cmt": ""
+  },
+  {
+    "ea": "0xd98740",
+    "name": "GetVariantByKey",
+    "end": "0xd987b7",
+    "cmt": ""
+  },
+  {
+    "ea": "0xd98960",
+    "name": "SettingsDocument_GetValue_0",
+    "end": "0xd98a94",
+    "cmt": ""
+  },
+  {
+    "ea": "0xd991e0",
+    "name": "ProfileDocument_Save",
+    "end": "0xd9937e",
+    "cmt": ""
+  },
+  {
+    "ea": "0xd99380",
+    "name": "ProfileDocument_LoadFromFile",
+    "end": "0xd99418",
+    "cmt": ""
+  },
+  {
+    "ea": "0xd99420",
+    "name": "ProfileDocument_GetSourceString",
+    "end": "0xd994f5",
+    "cmt": ""
+  },
+  {
+    "ea": "0xd99770",
+    "name": "ClearOrReset",
+    "end": "0xd9983f",
+    "cmt": ""
+  },
+  {
+    "ea": "0xd9a340",
+    "name": "Movie_Deserialize",
+    "end": "0xd9a6ad",
+    "cmt": ""
+  },
+  {
+    "ea": "0xd9a9d0",
+    "name": "ClaraMovie_Deserialize",
+    "end": "0xd9b469",
+    "cmt": ""
+  },
+  {
+    "ea": "0xd9ed20",
+    "name": "MemoryManager_UnregisterAllocation",
+    "end": "0xd9f06f",
+    "cmt": ""
+  },
+  {
+    "ea": "0xdaa520",
+    "name": "GameString_FormatV",
+    "end": "0xdaa69e",
+    "cmt": ""
+  },
+  {
+    "ea": "0xdaa730",
+    "name": "String_AssignCString",
+    "end": "0xdaa7fb",
+    "cmt": ""
+  },
+  {
+    "ea": "0xdb2020",
+    "name": "RenderState::Init",
+    "end": "0xdb2377",
+    "cmt": ""
+  },
+  {
+    "ea": "0xdc6ff0",
+    "name": "FormatString",
+    "end": "0xdc7014",
+    "cmt": ""
+  },
+  {
+    "ea": "0xdd27b0",
+    "name": "Buffer_FreeHeapStorage",
+    "end": "0xdd27e3",
+    "cmt": ""
+  },
+  {
+    "ea": "0xdd84c0",
+    "name": "GetFilePath",
+    "end": "0xdd85bc",
+    "cmt": ""
+  },
+  {
+    "ea": "0xdd9530",
+    "name": "Path_IsDirectory",
+    "end": "0xdd9680",
+    "cmt": ""
+  },
+  {
+    "ea": "0xdd97c0",
+    "name": "File_TryGetModificationTime",
+    "end": "0xdd9909",
+    "cmt": ""
+  },
+  {
+    "ea": "0xddb5d0",
+    "name": "ZipFileSystem_DecompressFile",
+    "end": "0xddbc2c",
+    "cmt": ""
+  },
+  {
+    "ea": "0xdddda0",
+    "name": "GetGuiResourceManager",
+    "end": "0xddde42",
+    "cmt": ""
+  },
+  {
+    "ea": "0xdde950",
+    "name": "GuiResourceManager::FindOrLoadResource",
+    "end": "0xddeb3a",
+    "cmt": ""
+  },
+  {
+    "ea": "0xde2f80",
+    "name": "free",
+    "end": "0xde2f86",
+    "cmt": ""
+  },
+  {
+    "ea": "0xe023d0",
+    "name": "jet::stream::IStreamThing",
+    "end": "0xe0244f",
+    "cmt": ""
+  },
+  {
+    "ea": "0xe0b0a0",
+    "name": "IsUseCountNotNull",
+    "end": "0xe0b0aa",
+    "cmt": ""
+  },
+  {
+    "ea": "0xe0b310",
+    "name": "AtomicFileStream_Acquire",
+    "end": "0xe0b330",
+    "cmt": ""
+  },
+  {
+    "ea": "0xe0b330",
+    "name": "AtomicFileStream_UnkMaybeRenameFile",
+    "end": "0xe0b340",
+    "cmt": ""
+  },
+  {
+    "ea": "0xe0b340",
+    "name": "Copy?",
+    "end": "0xe0b3a6",
+    "cmt": ""
+  },
+  {
+    "ea": "0xe0b4e0",
+    "name": "FileBuffer_LoadAndProcess",
+    "end": "0xe0b71f",
+    "cmt": ""
+  },
+  {
+    "ea": "0xe0b720",
+    "name": "AtomicFileStream_Unk_0",
+    "end": "0xe0bdde",
+    "cmt": ""
+  },
+  {
+    "ea": "0xe0bec0",
+    "name": "ResetState_Candidate",
+    "end": "0xe0bf01",
+    "cmt": ""
+  },
+  {
+    "ea": "0xe0c5f0",
+    "name": "AtomicFileStream_Unk",
+    "end": "0xe0c618",
+    "cmt": ""
+  },
+  {
+    "ea": "0xe0cfe0",
+    "name": "XTEA_EncryptBlock",
+    "end": "0xe0d057",
+    "cmt": ""
+  },
+  {
+    "ea": "0xe0d060",
+    "name": "XTEA_DecryptBlock",
+    "end": "0xe0d0d7",
+    "cmt": ""
+  },
+  {
+    "ea": "0xe0d0e0",
+    "name": "XTEA_DeriveKey_XorFold16",
+    "end": "0xe0d140",
+    "cmt": ""
+  },
+  {
+    "ea": "0xe0d140",
+    "name": "XTEA_EncryptBlocks",
+    "end": "0xe0d1e1",
+    "cmt": ""
+  },
+  {
+    "ea": "0xe0d1f0",
+    "name": "XTEA_TransformBlocks8",
+    "end": "0xe0d244",
+    "cmt": ""
+  },
+  {
+    "ea": "0xe24d40",
+    "name": "suMMapStream_5A4D40",
+    "end": "0xe25202",
+    "cmt": ""
+  },
+  {
+    "ea": "0xe25b50",
+    "name": "DecryptingStream_Process",
+    "end": "0xe25ca1",
+    "cmt": ""
+  },
+  {
+    "ea": "0xe5c940",
+    "name": "LuaVM_Thing",
+    "end": "0xe5cd33",
+    "cmt": ""
+  },
+  {
+    "ea": "0xec82c0",
+    "name": "GaiaHestia_Initialize",
+    "end": "0xec89ed",
+    "cmt": ""
+  },
+  {
+    "ea": "0xec89f0",
+    "name": "GaiaHestia_LoadFile",
+    "end": "0xec8b57",
+    "cmt": ""
+  },
+  {
+    "ea": "0xf75d60",
+    "name": "LegacyEcommerce_ProcessInitializationStep",
+    "end": "0xf7631a",
+    "cmt": ""
+  },
+  {
+    "ea": "0xf82e70",
+    "name": "FreemiumFeedConfig_LoadFromXml",
+    "end": "0xf83c42",
+    "cmt": ""
+  },
+  {
+    "ea": "0xf95d80",
+    "name": "ThreadEmulation_TlsFree",
+    "end": "0xf95f08",
+    "cmt": ""
+  },
+  {
+    "ea": "0xf987a0",
+    "name": "TiXmlParsingData::TiXmlParsingData",
+    "end": "0xf987ef",
+    "cmt": ""
+  },
+  {
+    "ea": "0xf98e10",
+    "name": "TiXmlBase::StringEqual",
+    "end": "0xf98f00",
+    "cmt": ""
+  },
+  {
+    "ea": "0xf990e0",
+    "name": "TiXmlDocument::Parse",
+    "end": "0xf99357",
+    "cmt": ""
+  },
+  {
+    "ea": "0xfb68a0",
+    "name": "Decoder_Create",
+    "end": "0xfb68cc",
+    "cmt": ""
+  },
+  {
+    "ea": "0xfb68d0",
+    "name": "Decoder_Construct",
+    "end": "0xfb69fc",
+    "cmt": ""
+  },
+  {
+    "ea": "0xfc1bc0",
+    "name": "CompareFunction",
+    "end": "0xfc1bdc",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1043890",
+    "name": "RegisterGuiResource",
+    "end": "0x1043ec5",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1043f40",
+    "name": "LoadUIResource",
+    "end": "0x10444c9",
+    "cmt": ""
+  },
+  {
+    "ea": "0x105c910",
+    "name": "??1_Pad@std@@QAE@XZ",
+    "end": "0x105c916",
+    "cmt": ""
+  },
+  {
+    "ea": "0x105f470",
+    "name": "StringsEqual",
+    "end": "0x105f4cb",
+    "cmt": ""
+  },
+  {
+    "ea": "0x107acc0",
+    "name": "GetLocalizedString",
+    "end": "0x107acfb",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1080ec0",
+    "name": "logog::Message::Construct",
+    "end": "0x1080f70",
+    "cmt": ""
+  },
+  {
+    "ea": "0x10816c0",
+    "name": "LogogMessage_Construct",
+    "end": "0x10817d9",
+    "cmt": ""
+  },
+  {
+    "ea": "0x10d3bb0",
+    "name": "XmlNode_FindAttributeByName",
+    "end": "0x10d3c2a",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142826",
+    "name": "?Free@Heap@Details@Platform@@SAXPAX@Z",
+    "end": "0x114282c",
+    "cmt": ""
+  },
+  {
+    "ea": "0x114282c",
+    "name": "?Allocate@Heap@Details@Platform@@SAPAXI@Z",
+    "end": "0x1142832",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142ac6",
+    "name": "?GetIidsFn@@YGJHPAKPBU__s_GUID@@PAPAVGuid@Platform@@@Z",
+    "end": "0x1142acc",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142acc",
+    "name": "?GetActivationFactoryByPCWSTR@@YGJPAXAAVGuid@Platform@@PAPAX@Z",
+    "end": "0x1142ad2",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142ad2",
+    "name": "?InitializeData@Details@Platform@@YAJH@Z",
+    "end": "0x1142ad8",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142ad8",
+    "name": "?UninitializeData@Details@Platform@@YAXH@Z",
+    "end": "0x1142ade",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142ade",
+    "name": "?imbue@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAEXABVlocale@2@@Z",
+    "end": "0x1142ae4",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142ae4",
+    "name": "?sync@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAEHXZ",
+    "end": "0x1142aea",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142aea",
+    "name": "?setbuf@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAEPAV12@PAD_J@Z",
+    "end": "0x1142af0",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142af0",
+    "name": "?xsputn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAE_JPBD_J@Z",
+    "end": "0x1142af6",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142af6",
+    "name": "?xsgetn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAE_JPAD_J@Z",
+    "end": "0x1142afc",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142afc",
+    "name": "?uflow@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAEHXZ",
+    "end": "0x1142b02",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142b02",
+    "name": "?showmanyc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MAE_JXZ",
+    "end": "0x1142b08",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142b08",
+    "name": "?_Unlock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UAEXXZ",
+    "end": "0x1142b0e",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142b0e",
+    "name": "?_Lock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UAEXXZ",
+    "end": "0x1142b14",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142b14",
+    "name": "?_Add_vtordisp1@?$basic_ios@DU?$char_traits@D@std@@@std@@UAEXXZ",
+    "end": "0x1142b1a",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142b1a",
+    "name": "?_Add_vtordisp2@?$basic_ios@DU?$char_traits@D@std@@@std@@UAEXXZ",
+    "end": "0x1142b20",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142b82",
+    "name": "?_Decref@facet@locale@std@@UAEPAV_Facet_base@3@XZ",
+    "end": "0x1142b88",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142b88",
+    "name": "?_Incref@facet@locale@std@@UAEXXZ",
+    "end": "0x1142b8e",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142b8e",
+    "name": "?do_narrow@?$ctype@D@std@@MBEPBDPBD0DPAD@Z",
+    "end": "0x1142b94",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142b94",
+    "name": "?do_narrow@?$ctype@D@std@@MBEDDD@Z",
+    "end": "0x1142b9a",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142b9a",
+    "name": "?do_widen@?$ctype@D@std@@MBEPBDPBD0PAD@Z",
+    "end": "0x1142ba0",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142ba0",
+    "name": "?do_widen@?$ctype@D@std@@MBEDD@Z",
+    "end": "0x1142ba6",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142ba6",
+    "name": "?do_toupper@?$ctype@D@std@@MBEPBDPADPBD@Z",
+    "end": "0x1142bac",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142bac",
+    "name": "?do_toupper@?$ctype@D@std@@MBEDD@Z",
+    "end": "0x1142bb2",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142bb2",
+    "name": "?do_tolower@?$ctype@D@std@@MBEPBDPADPBD@Z",
+    "end": "0x1142bb8",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142bb8",
+    "name": "?do_tolower@?$ctype@D@std@@MBEDD@Z",
+    "end": "0x1142bbe",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142bbe",
+    "name": "@__security_check_cookie@4",
+    "end": "0x1142bcd",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142cc4",
+    "name": "_purecall",
+    "end": "0x1142cca",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142f24",
+    "name": "?what@exception@std@@UBEPBDXZ",
+    "end": "0x1142f2a",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1142f2a",
+    "name": "??1exception@std@@UAE@XZ_0",
+    "end": "0x1142f30",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143066",
+    "name": "??0exception@std@@QAE@ABV01@@Z",
+    "end": "0x114306c",
+    "cmt": ""
+  },
+  {
+    "ea": "0x114306c",
+    "name": "??1bad_cast@std@@UAE@XZ",
+    "end": "0x1143072",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143072",
+    "name": "??0bad_cast@std@@QAE@ABV01@@Z",
+    "end": "0x1143078",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143513",
+    "name": "start",
+    "end": "0x11436ce",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143706",
+    "name": "memcpy",
+    "end": "0x114370c",
+    "cmt": ""
+  },
+  {
+    "ea": "0x114370c",
+    "name": "_invoke_watson",
+    "end": "0x1143712",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143712",
+    "name": "wcslen",
+    "end": "0x1143718",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143718",
+    "name": "memset",
+    "end": "0x114371e",
+    "cmt": ""
+  },
+  {
+    "ea": "0x114371e",
+    "name": "?terminate@@YAXXZ",
+    "end": "0x1143724",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143724",
+    "name": "__EH_epilog3",
+    "end": "0x1143738",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143738",
+    "name": "__EH_prolog3",
+    "end": "0x114376b",
+    "cmt": ""
+  },
+  {
+    "ea": "0x114376b",
+    "name": "__EH_prolog3_catch",
+    "end": "0x11437a1",
+    "cmt": ""
+  },
+  {
+    "ea": "0x11437a2",
+    "name": "__CxxFrameHandler3",
+    "end": "0x11437a8",
+    "cmt": ""
+  },
+  {
+    "ea": "0x11437b0",
+    "name": "_lock",
+    "end": "0x11437b6",
+    "cmt": ""
+  },
+  {
+    "ea": "0x11437b6",
+    "name": "_unlock",
+    "end": "0x11437bc",
+    "cmt": ""
+  },
+  {
+    "ea": "0x11437bc",
+    "name": "__dllonexit",
+    "end": "0x11437c2",
+    "cmt": ""
+  },
+  {
+    "ea": "0x11437d0",
+    "name": "__SEH_prolog4",
+    "end": "0x1143815",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143815",
+    "name": "__SEH_epilog4",
+    "end": "0x1143829",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143829",
+    "name": "SEH_B638C0",
+    "end": "0x114384c",
+    "cmt": ""
+  },
+  {
+    "ea": "0x114384c",
+    "name": "??1type_info@@UAE@XZ",
+    "end": "0x1143852",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143852",
+    "name": "_crt_debugger_hook",
+    "end": "0x1143858",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143858",
+    "name": "__crtUnhandledException",
+    "end": "0x114385e",
+    "cmt": ""
+  },
+  {
+    "ea": "0x114385e",
+    "name": "__crtTerminateProcess",
+    "end": "0x1143864",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143864",
+    "name": "__CppXcptFilter",
+    "end": "0x114386a",
+    "cmt": ""
+  },
+  {
+    "ea": "0x114386a",
+    "name": "_amsg_exit",
+    "end": "0x1143870",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143aae",
+    "name": "_initterm",
+    "end": "0x1143ab4",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143ab4",
+    "name": "_initterm_e",
+    "end": "0x1143aba",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143b16",
+    "name": "_XcptFilter",
+    "end": "0x1143b1c",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143b1c",
+    "name": "UserMathErrorFunction",
+    "end": "0x1143b1f",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143b46",
+    "name": "_except_handler4_common",
+    "end": "0x1143b4c",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143b4c",
+    "name": "__clean_type_info_names_internal",
+    "end": "0x1143b52",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143b52",
+    "name": "__crtSetUnhandledExceptionFilter",
+    "end": "0x1143b58",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143b58",
+    "name": "_controlfp_s",
+    "end": "0x1143b5e",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143b5e",
+    "name": "WindowsDuplicateString",
+    "end": "0x1143b64",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143b64",
+    "name": "WindowsCreateString",
+    "end": "0x1143b6a",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143b6a",
+    "name": "WindowsDeleteString",
+    "end": "0x1143b70",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143b70",
+    "name": "WindowsGetStringLen",
+    "end": "0x1143b76",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143b76",
+    "name": "WindowsGetStringRawBuffer",
+    "end": "0x1143b7c",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143b7c",
+    "name": "WindowsIsStringEmpty",
+    "end": "0x1143b82",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143b82",
+    "name": "WindowsCompareStringOrdinal",
+    "end": "0x1143b88",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143b88",
+    "name": "WindowsConcatString",
+    "end": "0x1143b8e",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143b8e",
+    "name": "WindowsCreateStringReference",
+    "end": "0x1143b94",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143b94",
+    "name": "CoCreateFreeThreadedMarshaler",
+    "end": "0x1143b9a",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143b9a",
+    "name": "CoTaskMemFree",
+    "end": "0x1143ba0",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143ba0",
+    "name": "CoTaskMemAlloc",
+    "end": "0x1143ba6",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143ba6",
+    "name": "IsProcessorFeaturePresent",
+    "end": "0x1143bac",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143c62",
+    "name": "?GetCmdArguments@Details@Platform@@YAPAPA_WPAH@Z",
+    "end": "0x1143c68",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143c68",
+    "name": "_CxxThrowException",
+    "end": "0x1143c6e",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143c6e",
+    "name": "DllCanUnloadNow",
+    "end": "0x1143c83",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143c83",
+    "name": "DllGetActivationFactory",
+    "end": "0x1143c9b",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143c9c",
+    "name": "?GetActivationFactory@Details@Platform@@YGJPAVModuleBase@1WRL@Microsoft@@PAUHSTRING__@@PAPAUIActivationFactory@@@Z",
+    "end": "0x1143ca2",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1143ca2",
+    "name": "?TerminateModule@Details@Platform@@YG_NPAVModuleBase@1WRL@Microsoft@@@Z",
+    "end": "0x1143ca8",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1160b54",
+    "name": "_CIatan2",
+    "end": "0x1160b5a",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1160b5a",
+    "name": "_CIcosh",
+    "end": "0x1160b60",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1160b60",
+    "name": "_CIfmod",
+    "end": "0x1160b66",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1160b66",
+    "name": "_CIsinh",
+    "end": "0x1160b6c",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1160b6c",
+    "name": "_CItanh",
+    "end": "0x1160b72",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1160b72",
+    "name": "__libm_sse2_expf",
+    "end": "0x1160b78",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1160b78",
+    "name": "__libm_sse2_log10",
+    "end": "0x1160b7e",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1160b7e",
+    "name": "__libm_sse2_logf",
+    "end": "0x1160b84",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1160b84",
+    "name": "__libm_sse2_sin",
+    "end": "0x1160b8a",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1160f60",
+    "name": "__alloca_probe",
+    "end": "0x1160f8b",
+    "cmt": ""
+  },
+  {
+    "ea": "0x116103c",
+    "name": "_libm_sse2_acos_precise",
+    "end": "0x1161042",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1161042",
+    "name": "_libm_sse2_asin_precise",
+    "end": "0x1161048",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1161048",
+    "name": "_libm_sse2_atan_precise",
+    "end": "0x116104e",
+    "cmt": ""
+  },
+  {
+    "ea": "0x116104e",
+    "name": "_libm_sse2_cos_precise",
+    "end": "0x1161054",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1161054",
+    "name": "_libm_sse2_exp_precise",
+    "end": "0x116105a",
+    "cmt": ""
+  },
+  {
+    "ea": "0x116105a",
+    "name": "_libm_sse2_log10_precise",
+    "end": "0x1161060",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1161060",
+    "name": "_libm_sse2_log_precise",
+    "end": "0x1161066",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1161066",
+    "name": "_libm_sse2_pow_precise",
+    "end": "0x116106c",
+    "cmt": ""
+  },
+  {
+    "ea": "0x116106c",
+    "name": "_libm_sse2_sin_precise",
+    "end": "0x1161072",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1161072",
+    "name": "_libm_sse2_sqrt_precise",
+    "end": "0x1161078",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1161078",
+    "name": "_libm_sse2_tan_precise",
+    "end": "0x116107e",
+    "cmt": ""
+  },
+  {
+    "ea": "0x116107e",
+    "name": "_setjmp3",
+    "end": "0x1161084",
+    "cmt": ""
+  },
+  {
+    "ea": "0x1161084",
+    "name": "floor",
+    "end": "0x116108a",
+    "cmt": ""
+  },
+  {
+    "ea": "0x122d480",
+    "name": "Func",
+    "end": "0x122d49b",
+    "cmt": ""
+  }
+]
