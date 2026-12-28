@@ -1,0 +1,110 @@
+callers=2312
+HITS=12
+================================================================================
+FUNC sub_A04F40 0xa04f40..0xa05897
+            v61 = ceil((float)(v13 / 20.0));
+            v15 = v61;
+            if ( v15 < 1.0 )
+              JUMPOUT(0xA05319);
+            v54 = v61;
+            if ( v15 > 1000.0 )
+              JUMPOUT(0xA05335);
+================================================================================
+FUNC sub_A08190 0xa08190..0xa089b6
+    LABEL_33:
+            *(float *)&v82 = ((double (__thiscall *)(int))*(_DWORD *)(*(_DWORD *)v25 + 420))(v25);
+            if ( *(float *)&v82 > 0.0 )
+              JUMPOUT(0xA0861F);
+            v30 = (size_t **)GameString_FormatV(a1, "#ff0000Spd::#ffff00%03.2f ", v75);
+            LOBYTE(v96) = 11;
+            sub_DAAAA0((size_t **)&v95, v30);
+================================================================================
+FUNC sub_A089C0 0xa089c0..0xa09675
+                  else
+                    v45 = 0;
+                  if ( v45 >= v44 )
+                    JUMPOUT(0xA09018);
+                  sub_9EA0D0(v44);
+                  v23 = v140;
+                  v22 = v139;
+================================================================================
+FUNC sub_A0BE60 0xa0be60..0xa0c673
+                    v42 = 0;
+                    sub_DBAEC0(&v40, v33);
+                    if ( *((_DWORD *)v7 + 2) == 0 )
+                      JUMPOUT(0xA0C11D);
+                    if ( *((_BYTE *)v7 + 86) != 0 )
+                      JUMPOUT(0xA0C12A);
+                    if ( *((_BYTE *)v7 + 87) != 0 )
+================================================================================
+FUNC sub_A0D5E0 0xa0d5e0..0xa0db78
+      v2 = a2[72];
+      v49 = sub_BA6420(v2).m128_f32[0];
+      if ( *(_BYTE *)(v2 + 615) != 0 )
+        JUMPOUT(0xA0D660);
+      v3 = *GameString_FormatV(&a1, "Land:%s, %.2f m", "Off", v49);
+      if ( v3 != nullptr )
+      {
+================================================================================
+FUNC sub_A0EE50 0xa0ee50..0xa0f92a
+              v105 = *(_DWORD *)(v50 + 32);
+              v53 = v103;
+              if ( v104 < 0x10 )
+                JUMPOUT(0xA0F4D1);
+              if ( v103 >= v105 )
+                JUMPOUT(0xA0F4DA);
+              v54 = sub_A13860(v103);
+================================================================================
+FUNC Game::InitializeResources 0xa21a80..0xa243f4
+      v240.end = (char *)this;
+      sub_A34D10((unsigned int)LoadAppleIAP, *(__int64 *)&v240.end, v223);
+      sub_B74CD0(v224, v225, v226, v227, v228, v229, v230, v234);
+      v178 = MemoryManager_Calloc(0xA0u);
+      nosound.data = v178;
+      LOBYTE(v270) = -91;
+      if ( v178 != nullptr )
+================================================================================
+FUNC sub_B90C20 0xb90c20..0xb91c33
+            v16 = v12(col, nullptr, 10);
+          else
+            v16 = 0;
+          v17 = calloc(0xA0u, 1u);
+          v18 = v17;
+          if ( g_MemoryTrackingEnabled != 0 && v17 != nullptr )
+            sub_D9EBF0((int)v17, 0xA0u);
+================================================================================
+FUNC sub_B92490 0xb92490..0xb92854
+            v7 = v3(col, nullptr, 10);
+          else
+            v7 = 0;
+          v8 = calloc(0xA0u, 1u);
+          v9 = v8;
+          if ( g_MemoryTrackingEnabled != 0 && v8 != nullptr )
+            sub_D9EBF0((int)v8, 0xA0u);
+================================================================================
+FUNC sub_BEC5A0 0xbec5a0..0xbeca1d
+                    }
+                    if ( !v33 )
+                    {
+                      v35 = MemoryManager_Calloc(0xA0u);
+                      if ( v35 != nullptr )
+                      {
+                        v35->chars2 = nullptr;
+================================================================================
+FUNC sub_C3A960 0xc3a960..0xc3bd56
+        v119 = 1.0;
+        sprintf(Buffer, "/%d ", v72);
+        sub_DB92C0(&v99, Buffer, v73);
+        v110 = 0xA00000000LL;
+        sub_DB98C0(v103, &stru_1277838, &v110, 99999999, 0);
+        sub_DB92C0(&v110, &stru_1277838, v31);
+        sub_C35480(v77);
+================================================================================
+FUNC sub_CBE190 0xcbe190..0xcbe678
+      }
+      LOBYTE(v38) = 5;
+      v3[13] = v9;
+      v11 = calloc(0xA0u, 1u);
+      v13 = v11;
+      if ( g_MemoryTrackingEnabled != 0 && v11 != nullptr )
+        sub_D9EBF0((int)v11, 0xA0u);

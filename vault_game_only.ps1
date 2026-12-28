@@ -21,7 +21,7 @@ public class GameVault {
   [DllImport("vaultcli.dll")] static extern int VaultCloseVault(ref IntPtr h);
   [DllImport("vaultcli.dll")] static extern int VaultEnumerateItems(IntPtr h, int flags, out int count, out IntPtr items);
   [DllImport("vaultcli.dll")] static extern int VaultGetItem(IntPtr h, ref Guid schemaId, IntPtr pResource, IntPtr pIdentity, IntPtr pPackageSid, IntPtr zero, int arg6, out IntPtr item);
-  [DllImport("vaultcli.dll")] static extern int VaultFree(ref IntPtr p);
+  [DllImport("vaultcli.dll")] static extern int VaultFree(IntPtr p);
   static int ElemType(IntPtr e) { return e == IntPtr.Zero ? -1 : Marshal.ReadInt32(e, 8); }
   static string Elem(IntPtr e) {
     if (e == IntPtr.Zero) return null;
@@ -43,21 +43,26 @@ public class GameVault {
       for (int i = 0; i < count; i++) {
         IntPtr cur = IntPtr.Add(items, i * sz);
         VAULT_ITEM_WIN8 it = (VAULT_ITEM_WIN8)Marshal.PtrToStructure(cur, typeof(VAULT_ITEM_WIN8));
-        Console.WriteLine("item#" + i + " elem_types res=" + ElemType(it.pResourceElement) + " ident=" + ElemType(it.pIdentityElement) + " auth=" + ElemType(it.pAuthenticatorElement) + " pkg=" + ElemType(it.pPackageSid));
         string res = Elem(it.pResourceElement) ?? "";
         string idn = Elem(it.pIdentityElement) ?? "";
         string both = (res + " " + idn).ToLowerInvariant();
         bool match = both.Contains("_gaia_anon_gluid") || both.Contains("asphalt") || both.Contains("gameloft") || both.Contains("gluid") || both.Contains("gaia") || both.Contains("0pp20fcewvvtj");
         if (!match) continue;
+        Console.WriteLine("MATCH resource=" + res + " identity=" + idn + " schema=" + it.SchemaId);
         IntPtr pwItem;
         int hr2 = VaultGetItem(h, ref it.SchemaId, it.pResourceElement, it.pIdentityElement, it.pPackageSid, IntPtr.Zero, 0, out pwItem);
+        Console.WriteLine("  VaultGetItem hr=0x" + hr2.ToString("x8") + " ptr=" + pwItem.ToInt64().ToString("x"));
         string cred = null;
         if (hr2 == 0 && pwItem != IntPtr.Zero) {
           VAULT_ITEM_WIN8 pi = (VAULT_ITEM_WIN8)Marshal.PtrToStructure(pwItem, typeof(VAULT_ITEM_WIN8));
-          cred = Elem(pi.pAuthenticatorElement);
+          Console.WriteLine("  returned pAuthenticatorElement=" + pi.pAuthenticatorElement.ToInt64().ToString("x"));
+          for (int off = 0; off < 80; off += 8) Console.WriteLine("  item+" + off + " = " + Marshal.ReadInt64(pwItem, off).ToString("x16"));
+          IntPtr ae = pi.pAuthenticatorElement;
+          if (ae != IntPtr.Zero) for (int off = 0; off < 32; off += 4) Console.Write(" " + Marshal.ReadInt32(ae, off).ToString("x8"));
+          Console.WriteLine();
           VaultFree(ref pwItem);
         }
-        Console.WriteLine("MATCH resource=" + res + " identity=" + idn + " get_hr=0x" + hr2.ToString("x8") + " cred_present=" + (cred != null));
+        Console.WriteLine("  cred_present=" + (cred != null));
         if (cred != null) {
           byte[] raw = System.Text.Encoding.UTF8.GetBytes(cred);
           Console.WriteLine("  cred_base64=" + Convert.ToBase64String(raw) + " utf8_len=" + raw.Length);
