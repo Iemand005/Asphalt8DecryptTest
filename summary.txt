@@ -1,0 +1,29 @@
+=== Asphalt 8 Save File Decryption Analysis Summary ===
+
+CONFIRMED:
+- XTEA-32 cipher with 32 rounds, delta 0x9E3779B9 (enc) / 0x61C88647 (dec)
+- XTEA_DeriveKey_XorFold16: key.words[i%4] ^= chars[i], wraps & 0xF
+- PlayerProfile+0xA0 is the GameString key source field
+- Save pipeline: LoadFromStream (0xd971e0) / SaveToStream (0xd97ca0)
+- sub_DD8B70 checksum at 0xdd8b70 with dword_1239610 table
+- File formats confirmed
+
+profile/localprofile: marker 3c710550, 31290/14730 bytes, 176-byte common prefix
+settings: marker 0xED, header 0xED+u32(1)+u32(364)+u32(355)+360 encrypted bytes (373 total)
+
+ATTEMPTED KEY SOURCES (all tested, no recognizable output):
+- SeshatFileKey, seshatKeyValue, seshatSaveKey (string constants in exe)
+- GLUID (from vault, string GLUID)
+- GUID 5612147b-e843-45e3-94d8-06169e3c8e17
+- Direct XTEA keys from string bytes
+- MD5/SHA256 hashes of key strings
+- Hex prefix from GLUID base64 entry
+
+REMAINING OPEN:
+- Actual GameString at PlayerProfile+0xA0 unknown without runtime access
+- Key may depend on system-specific data (GLUID, hardware IDs)
+- dword_1239610 checksum table not yet extracted
+
+TOOLS AVAILABLE:
+- xtea_py.py: Full XTEA+key derivation+file format implementation
+- findings.md: Complete analysis with function list and open questions
