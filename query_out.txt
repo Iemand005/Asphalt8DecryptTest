@@ -1,259 +1,829 @@
 ==========================================================================================
-FUNC sub_D99580 0xd99580..0xd995ab
-unsigned int __fastcall sub_D99580(unsigned int *a1, int *a2)
+FUNC sub_D92C60 0xd92c60..0xd92de1
+int __stdcall sub_D92C60(_DWORD *a1)
 {
-  int v2; // ebx
-  unsigned int v3; // edx
-  unsigned int result; // eax
+  int v1; // ecx
+  void *v2; // esi
+  unsigned int v3; // esi
+  unsigned int v4; // ebx
+  int v5; // esi
+  unsigned int v6; // ebx
+  int v7; // esi
+  int result; // eax
+  unsigned int v9; // ebx
+  int v10; // esi
+  unsigned int v11; // [esp+10h] [ebp-8h]
+  int v12; // [esp+14h] [ebp-4h]
 
-  v2 = *a2;
-  v3 = *a1 % *a2;
-  result = v2 + *a1 - v3;
-  if ( v3 < v2 - v3 )
-    result = *a1 - v3;
-  if ( result <= *a1 )
-    result += v2;
+  v11 = 0;
+  if ( a1[4] / 0x58u != 0 )
+  {
+    v1 = 0;
+    v12 = 0;
+    do
+    {
+      v2 = (void *)(v1 + a1[3]);
+      sub_D94B40(v2);
+      sub_D92C60(v2);
+      v1 = v12 + 88;
+      ++v11;
+      v12 += 88;
+    }
+    while ( v11 < a1[4] / 0x58u );
+  }
+  v3 = 0;
+  if ( (a1[12] & 0xFFFFFFFC) != 0 )
+  {
+    do
+    {
+      sub_D94990(*(void **)(a1[11] + 4 * v3));
+      sub_D92BC0(*(_DWORD *)(a1[11] + 4 * v3++));
+    }
+    while ( v3 < a1[12] >> 2 );
+  }
+  v4 = 0;
+  if ( a1[8] / 0x24u != 0 )
+  {
+    v5 = 0;
+    do
+    {
+      sub_D94B40((void *)(v5 + a1[7]));
+      ++v4;
+      v5 += 36;
+    }
+    while ( v4 < a1[8] / 0x24u );
+  }
+  v6 = 0;
+  if ( a1[16] / 0x64u != 0 )
+  {
+    v7 = 0;
+    do
+    {
+      sub_D94B40((void *)(v7 + a1[15]));
+      ++v6;
+      v7 += 100;
+    }
+    while ( v6 < a1[16] / 0x64u );
+  }
+  result = 1321528399 * a1[20];
+  v9 = 0;
+  if ( a1[20] / 0x34u != 0 )
+  {
+    v10 = 0;
+    do
+    {
+      sub_D94B40((void *)(v10 + a1[19]));
+      result = 1321528399 * a1[20];
+      ++v9;
+      v10 += 52;
+    }
+    while ( v9 < a1[20] / 0x34u );
+  }
   return result;
 }
 
 ==========================================================================================
-FUNC sub_DD8B70 0xdd8b70..0xdd8b9f
-unsigned int __fastcall sub_DD8B70(_BYTE *a1, int a2)
+FUNC sub_D92A50 0xd92a50..0xd92bb7
+unsigned int __thiscall sub_D92A50(_DWORD *this, int a2, int a3)
 {
-  int v2; // esi
-  unsigned int i; // eax
+  _DWORD *v3; // esi
+  bool v4; // zf
+  unsigned int v5; // edi
+  unsigned int result; // eax
+  int v7; // edx
+  int v8; // ecx
+  int v9; // ebx
+  int v10; // ecx
+  int v11; // eax
+  int v12; // ecx
+  unsigned int v13; // ebx
+  _DWORD *v14; // edi
+  unsigned int v15; // eax
+  char *v16; // ecx
+  int v17; // ebx
+  _DWORD *v18; // ecx
+  _DWORD *v19; // edx
+  _DWORD *v20; // eax
+  unsigned int v21; // eax
+  int v22; // [esp+10h] [ebp-20h]
+  _DWORD v23[2]; // [esp+14h] [ebp-1Ch] BYREF
+  unsigned int v24; // [esp+1Ch] [ebp-14h]
+  _DWORD *v25; // [esp+20h] [ebp-10h]
+  int v26; // [esp+24h] [ebp-Ch]
+  int v27; // [esp+28h] [ebp-8h]
+  int v28; // [esp+2Ch] [ebp-4h] BYREF
 
-  v2 = a2;
-  for ( i = -1; v2 != 0; --v2 )
-    i = dword_1239610[(unsigned __int8)(i ^ *a1++)] ^ (i >> 8);
-  return ~i;
-}
-
-==========================================================================================
-FUNC sub_DD8BA0 0xdd8ba0..0xdd8c12
-int __fastcall sub_DD8BA0(int a1, int a2)
-{
-  unsigned int v4; // esi
-  int v6; // [esp+Ch] [ebp-Ch]
-  char v7; // [esp+13h] [ebp-5h] BYREF
-
-  v4 = -1;
-  v6 = (*(int (__thiscall **)(int))(*(_DWORD *)a1 + 56))(a1);
-  (*(void (__thiscall **)(int))(*(_DWORD *)a1 + 72))(a1);
-  for ( ; a2 != 0; --a2 )
-  {
-    (*(void (__thiscall **)(int, char *))(*(_DWORD *)a1 + 36))(a1, &v7);
-    v4 = dword_1239610[(unsigned __int8)(v4 ^ v7)] ^ (v4 >> 8);
-  }
-  (*(void (__thiscall **)(int, int))(*(_DWORD *)a1 + 48))(a1, v6);
-  return ~v4;
-}
-
-==========================================================================================
-FUNC sub_E028B0 0xe028b0..0xe02951
-_DWORD *__thiscall sub_E028B0(_DWORD *this, int a2, int a3)
-{
-  *(this + 2) = 0;
-  *(this + 3) = 0;
-  *(this + 5) = 0;
-  *(this + 6) = 0;
-  *(this + 4) = &ustl::memblock::`vftable';
-  *(this + 7) = 0;
-  *(this + 8) = 0;
-  *((_BYTE *)this + 36) = 0;
-  *(this + 10) = 0;
-  *this = &jet::stream::MemLinkStream::`vftable';
-  *((_BYTE *)this + 48) = 1;
-  (*(void (__thiscall **)(_DWORD *))(*(this + 4) + 4))(this + 4);
-  *(this + 5) = a2;
-  *(this + 6) = a3;
-  return this;
-}
-
-==========================================================================================
-FUNC sub_B8A3A0 0xb8a3a0..0xb8a484
-bool __thiscall sub_B8A3A0(PlayerProfile *this)
-{
-  PlayerProfile *v3; // eax
-  char *Value_0; // eax
-  char *v5; // esi
-  _DWORD *v6; // ecx
-  bool wasDeleted_1; // cl
-  int *refCount; // eax
-  _BYTE v9[12]; // [esp+Ch] [ebp-2Ch] BYREF
-  int v10; // [esp+18h] [ebp-20h]
-  GameString wasDeleted; // [esp+28h] [ebp-10h] BYREF
-  int v12; // [esp+34h] [ebp-4h]
-
-  if ( ProfileDocument_LoadFromFile(this) == 0 )
-    return false;
-  if ( ProfileDocument_CheckStoredToken(this) == 0 )
-  {
-    ClearOrReset((_DWORD *)&this->fileStream + 12);
-    return false;
-  }
-  wasDeleted.data = nullptr;
-  v12 = 0;
-  String_AssignCString(&wasDeleted, "___was_deleted");
-  v12 = 1;
-  v3 = LooksLikeDestroyFileStream((PlayerProfile *)v9, &wasDeleted);
-  LOBYTE(v12) = 2;
-  Value_0 = SettingsDocument_GetValue_0((char *)this, v3);
-  LOBYTE(v12) = 1;
-  v5 = Value_0;
-  if ( v10 != 0 )
-  {
-    v6 = *(_DWORD **)(v10 + 28);
-    if ( v6 != nullptr )
-      --*v6;
-  }
-  sub_9E6380((PlayerProfile *)v9);
-  wasDeleted_1 = *((_DWORD *)v5 + 1) == 1 && *((_DWORD *)v5 + 2) != 0;
-  if ( wasDeleted.data != nullptr )
-  {
-    refCount = wasDeleted.data->refCount;
-    if ( refCount != nullptr )
-      --*refCount;
-  }
-  return !wasDeleted_1;
-}
-
-==========================================================================================
-FUNC PlayerProfile::SetSerializationMode 0xd98310..0xd984a4
-void __thiscall PlayerProfile::SetSerializationMode(PlayerProfile *this, ProfileFormat format)
-{
-  int v3; // esi
-  struct_v6 *v4; // eax
-  struct _RTL_CRITICAL_SECTION *v5; // esi
-  struct_v6 *v6; // eax
-  logog::Message *v7; // eax
-  int v8; // [esp-10h] [ebp-9Ch]
-  int v9; // [esp-Ch] [ebp-98h]
-  int v10; // [esp-8h] [ebp-94h]
-
-  if ( *(&this->unk_04Cunta + 13) == 0 || format == PROFILE_FORMAT_BINARY )
-  {
-    *(&this->unk_04Cunta + 10) = format;
-  }
+  v3 = this;
+  *(_DWORD *)(a3 + 84) = a2;
+  v4 = *(_BYTE *)(a2 + 8) == 0;
+  v25 = this;
+  v26 = a2;
+  if ( v4 )
+    *(_DWORD *)(a3 + 16) &= ~0x20u;
   else
+    *(_DWORD *)(a3 + 16) |= 0x20u;
+  v5 = 0;
+  v24 = 0;
+  result = ((int (*)(void))sub_D8D330)();
+  if ( result != 0 )
   {
-    v3 = dword_13C8938;
-    if ( dword_13C8938 == 0 )
+    v9 = 0;
+    v27 = 0;
+    do
     {
-      v4 = off_13C8914(28);
-      v3 = (int)v4;
-      if ( v4 != nullptr )
+      v10 = *(_DWORD *)(*(_DWORD *)(v8 + 68) + 4);
+      v11 = *(_DWORD *)(v10 + v9);
+      v12 = v9 + v10;
+      v22 = v12;
+      if ( **(_DWORD **)(v11 + 4) == 32 )
       {
-        v4->gap0 = (logog::Message *)&logog::Mutex::`vftable';
-        InitializeCriticalSectionEx((LPCRITICAL_SECTION)&v4->dword4, 0, 0);
+        v13 = 0;
+        v28 = 0;
+        if ( *(_WORD *)(v12 + 4) != 0 )
+        {
+          v23[1] = 1;
+          do
+          {
+            v14 = *(_DWORD **)(*(_DWORD *)(v12 + 12) + 4 * v13);
+            v14[21] = v7;
+            if ( *(_BYTE *)(v7 + 8) != 0 )
+              v14[4] |= 0x20u;
+            else
+              v14[4] &= ~0x20u;
+            v15 = v3[29];
+            v16 = (char *)v23;
+            v23[0] = v14;
+            if ( (unsigned int)v23 >= v15 || (v16 = (char *)v3[28]) > (char *)v23 )
+            {
+              if ( v15 == v3[30] )
+                sub_B74460(v16);
+              v20 = (_DWORD *)v3[29];
+              if ( v20 != nullptr )
+              {
+                *v20 = v14;
+                v20[1] = 1;
+              }
+            }
+            else
+            {
+              v17 = ((char *)v23 - v16) >> 3;
+              if ( v15 == v3[30] )
+                sub_B74460(v3[28]);
+              v18 = (_DWORD *)v3[29];
+              v19 = (_DWORD *)(v3[28] + 8 * v17);
+              if ( v18 != nullptr )
+              {
+                *v18 = *v19;
+                v18[1] = v19[1];
+              }
+              v13 = v28;
+            }
+            v3[29] += 8;
+            v28 = v14[2];
+            if ( v28 != 0 && v3[32] != 0 )
+              *(_DWORD *)(sub_D956E0(&v28) + 4) = v14;
+            sub_D92A50(v26, v14);
+            v12 = v22;
+            v7 = v26;
+            v21 = *(unsigned __int16 *)(v22 + 4);
+            v28 = ++v13;
+          }
+          while ( v13 < v21 );
+          v3 = v25;
+          v5 = v24;
+        }
+        v9 = v27;
       }
-      else
-      {
-        v3 = 0;
-      }
-      dword_13C8938 = v3;
+      ++v5;
+      v9 += 16;
+      v24 = v5;
+      v27 = v9;
+      result = sub_D8D330(a3);
     }
-    v5 = (struct _RTL_CRITICAL_SECTION *)(v3 + 4);
-    EnterCriticalSection(v5);
-    if ( byte_13CC094 == 0 )
-    {
-      v6 = off_13C8914(240);
-      if ( v6 != nullptr )
-      {
-        v6->dword4 = 0;
-        v6->dword8 = 0;
-        v6->dword28 = 0;
-        v6->dword4C = 0;
-        v6->dwordEC = 0;
-        v7 = logog::Message::Construct(
-               (logog::Message *)v6,
-               32,
-               (int)(&stru_128527C + 1),
-               1003,
-               v8,
-               v9,
-               v10,
-               &byte_13CC094,
-               0.0);
-      }
-      else
-      {
-        v7 = nullptr;
-      }
-      dword_13CC774 = (int)v7;
-    }
-    LeaveCriticalSection(v5);
-    EnterCriticalSection((LPCRITICAL_SECTION)(dword_13CC774 + 212));
-    (*(void (__cdecl **)(int, const char *))(*(_DWORD *)dword_13CC774 + 72))(
-      dword_13CC774,
-      "Redundancy only works with BINARY formats. Format left to BINARY.");
-    (*(void (__thiscall **)(int))(*(_DWORD *)dword_13CC774 + 60))(dword_13CC774);
-    LeaveCriticalSection((LPCRITICAL_SECTION)(dword_13CC774 + 212));
-    *(&this->unk_04Cunta + 10) = 1;
+    while ( v5 < result );
   }
+  return result;
 }
 
 ==========================================================================================
-FUNC String_AssignCString 0xdaa730..0xdaa7fb
-GameString *__thiscall String_AssignCString(GameString *string, char *Src)
+FUNC sub_D91E20 0xd91e20..0xd9217a
+int __thiscall sub_D91E20(_DWORD *this)
 {
-  unsigned int v3; // esi
-  _Mtx_internal_imp_t *v4; // eax
-  GameStringData *v5; // ecx
-  _DWORD *v6; // eax
-  GameStringData *v7; // eax
-  int *v8; // eax
-  int *refCount; // eax
-  GameStringData *data; // eax
-  int v12[5]; // [esp+10h] [ebp-14h] BYREF
+  void (__thiscall ***v2)(_DWORD, int); // ecx
+  unsigned int i; // edi
+  void (__thiscall ***v4)(_DWORD, int); // ebx
+  void *v5; // edi
+  void *v6; // edi
+  void *v7; // edi
+  void *v8; // edi
+  void *v9; // edi
+  void *v10; // edi
+  void *v11; // edi
+  void *v12; // edi
+  void *v13; // edi
+  void *v14; // edi
+  unsigned int j; // ebx
+  _DWORD *v16; // edi
+  int v17; // eax
+  _DWORD *v18; // eax
+  unsigned int k; // ebx
+  char *v20; // edi
+  _DWORD *v21; // eax
 
-  if ( Src == nullptr || *Src == 0 )
+  v2 = (void (__thiscall ***)(_DWORD, int))*(this + 24);
+  if ( v2 != nullptr )
   {
-    data = string->data;
-    string->data = nullptr;
-    if ( data == nullptr )
-      return string;
-    refCount = data->refCount;
-    goto LABEL_13;
+    sub_D898F0(v2 + 3);
+    v2 = (void (__thiscall ***)(_DWORD, int))*(this + 24);
+    if ( v2 != nullptr )
+      (**v2)(v2, 1);
+    *(this + 24) = 0;
   }
-  v3 = strlen(Src);
-  v12[0] = 0;
-  v12[4] = 0;
-  v4 = (_Mtx_internal_imp_t *)sub_E13DF0();
-  sub_E13ED0(v4, Src, (int)&Src[v3], v12);
-  v5 = (GameStringData *)v12[0];
-  if ( v12[0] != 0 )
+  sub_9E4C60(v2);
+  for ( i = 0; i < (*(this + 22) - *(this + 21)) >> 2; ++i )
   {
-    v6 = *(_DWORD **)(v12[0] + 28);
-    if ( v6 != nullptr )
-      ++*v6;
+    v4 = *(void (__thiscall ****)(_DWORD, int))(*(this + 21) + 4 * i);
+    if ( v4 != nullptr )
+    {
+      sub_D898F0(v4 + 3);
+      (**v4)(v4, 1);
+    }
   }
-  v7 = string->data;
-  string->data = v5;
-  if ( v7 != nullptr )
-  {
-    v8 = v7->refCount;
-    if ( v8 != nullptr )
-      --*v8;
-  }
+  *(this + 29) = *(this + 28);
+  v5 = (void *)*(this + 32);
   if ( v5 != nullptr )
   {
-    refCount = v5->refCount;
-LABEL_13:
-    if ( refCount != nullptr )
-      --*refCount;
+    sub_D95890(*(this + 32));
+    if ( g_MemoryTrackingEnabled != 0 )
+      MemoryManager_UnregisterAllocation(v5);
+    free(v5);
   }
-  return string;
+  *(this + 32) = 0;
+  v6 = (void *)*(this + 31);
+  if ( v6 != nullptr )
+  {
+    sub_D0E830(*(this + 31));
+    if ( g_MemoryTrackingEnabled != 0 )
+      MemoryManager_UnregisterAllocation(v6);
+    free(v6);
+  }
+  *(this + 31) = 0;
+  *(this + 35) = *(this + 34);
+  v7 = (void *)*(this + 38);
+  if ( v7 != nullptr )
+  {
+    sub_D95890(*(this + 38));
+    if ( g_MemoryTrackingEnabled != 0 )
+      MemoryManager_UnregisterAllocation(v7);
+    free(v7);
+  }
+  *(this + 38) = 0;
+  v8 = (void *)*(this + 37);
+  if ( v8 != nullptr )
+  {
+    sub_D0E830(*(this + 37));
+    if ( g_MemoryTrackingEnabled != 0 )
+      MemoryManager_UnregisterAllocation(v8);
+    free(v8);
+  }
+  *(this + 37) = 0;
+  *(this + 41) = *(this + 40);
+  v9 = (void *)*(this + 44);
+  if ( v9 != nullptr )
+  {
+    sub_D95890(*(this + 44));
+    if ( g_MemoryTrackingEnabled != 0 )
+      MemoryManager_UnregisterAllocation(v9);
+    free(v9);
+  }
+  *(this + 44) = 0;
+  v10 = (void *)*(this + 43);
+  if ( v10 != nullptr )
+  {
+    sub_D0E830(*(this + 43));
+    if ( g_MemoryTrackingEnabled != 0 )
+      MemoryManager_UnregisterAllocation(v10);
+    free(v10);
+  }
+  *(this + 43) = 0;
+  *(this + 47) = *(this + 46);
+  v11 = (void *)*(this + 50);
+  if ( v11 != nullptr )
+  {
+    sub_D95890(*(this + 50));
+    if ( g_MemoryTrackingEnabled != 0 )
+      MemoryManager_UnregisterAllocation(v11);
+    free(v11);
+  }
+  *(this + 50) = 0;
+  v12 = (void *)*(this + 49);
+  if ( v12 != nullptr )
+  {
+    sub_D0E830(*(this + 49));
+    if ( g_MemoryTrackingEnabled != 0 )
+      MemoryManager_UnregisterAllocation(v12);
+    free(v12);
+  }
+  *(this + 49) = 0;
+  *(this + 53) = *(this + 52);
+  v13 = (void *)*(this + 56);
+  if ( v13 != nullptr )
+  {
+    sub_D95890(*(this + 56));
+    if ( g_MemoryTrackingEnabled != 0 )
+      MemoryManager_UnregisterAllocation(v13);
+    free(v13);
+  }
+  *(this + 56) = 0;
+  v14 = (void *)*(this + 55);
+  if ( v14 != nullptr )
+  {
+    sub_D0E830(*(this + 55));
+    if ( g_MemoryTrackingEnabled != 0 )
+      MemoryManager_UnregisterAllocation(v14);
+    free(v14);
+  }
+  *(this + 55) = 0;
+  *(this + 22) = *(this + 21);
+  for ( j = 0; j < (*(this + 16) - *(this + 15)) >> 2; ++j )
+  {
+    v16 = *(_DWORD **)(*(this + 15) + 4 * j);
+    if ( v16 != nullptr )
+    {
+      sub_D0E830(v16 + 2);
+      v17 = v16[1];
+      if ( v17 != 0 )
+      {
+        v18 = *(_DWORD **)(v17 + 28);
+        if ( v18 != nullptr )
+          --*v18;
+      }
+      if ( g_MemoryTrackingEnabled != 0 )
+        MemoryManager_UnregisterAllocation(v16);
+      free(v16);
+    }
+  }
+  *(this + 16) = *(this + 15);
+  for ( k = 0; k < (*(this + 19) - *(this + 18)) >> 2; ++k )
+  {
+    v20 = *(char **)(*(this + 18) + 4 * k);
+    if ( v20 != nullptr )
+    {
+      sub_B9C340(v20 + 8);
+      if ( *(_DWORD *)v20 != 0 )
+      {
+        v21 = *(_DWORD **)(*(_DWORD *)v20 + 28);
+        if ( v21 != nullptr )
+          --*v21;
+      }
+      if ( g_MemoryTrackingEnabled != 0 )
+        MemoryManager_UnregisterAllocation(v20);
+      free(v20);
+    }
+  }
+  *(this + 19) = *(this + 18);
+  return sub_D94E70(this + 8);
 }
 
 ==========================================================================================
-FUNC GetStingLength 0x9e6100..0x9e610c
-int __thiscall GetStingLength(GameString *this)
+FUNC sub_D91870 0xd91870..0xd91e18
+int __thiscall sub_D91870(_DWORD *this, int *a2, int a3)
 {
-  if ( this->data != nullptr )
-    return this->data->length;
+  _DWORD *v4; // ecx
+  unsigned int v5; // edi
+  _DWORD *v6; // esi
+  int v7; // eax
+  _DWORD *v8; // eax
+  _DWORD *v9; // ecx
+  unsigned int v10; // edi
+  char *v11; // esi
+  _DWORD *v12; // eax
+  _DWORD *v13; // ebx
+  void *(__cdecl *v14)(size_t, size_t); // edi
+  char *v15; // esi
+  _DWORD *v16; // eax
+  _DWORD *v17; // edi
+  int v18; // ecx
+  int v19; // eax
+  int v20; // eax
+  int *v21; // esi
+  unsigned __int16 i; // bx
+  _DWORD *v23; // eax
+  _DWORD *v24; // edi
+  int v25; // eax
+  int v26; // eax
+  int *v27; // ebx
+  _DWORD *v28; // edi
+  void *v29; // eax
+  int v30; // esi
+  int v31; // eax
+  int v32; // eax
+  _DWORD *v33; // ecx
+  int v34; // ecx
+  _DWORD *v35; // eax
+  _DWORD *v36; // eax
+  unsigned int v37; // ecx
+  int v38; // edx
+  int v39; // ebx
+  int v40; // ecx
+  unsigned int v41; // edx
+  unsigned int v42; // edx
+  _DWORD *v43; // ecx
+  int v44; // edx
+  int v45; // ecx
+  unsigned int v46; // edx
+  unsigned int v47; // edx
+  int *v48; // eax
+  int result; // eax
+  unsigned int v51; // [esp+20h] [ebp-38h]
+  char *v52; // [esp+28h] [ebp-30h]
+  int v53; // [esp+2Ch] [ebp-2Ch] BYREF
+  char v54[4]; // [esp+30h] [ebp-28h] BYREF
+  char v55[7]; // [esp+34h] [ebp-24h] BYREF
+  char v56; // [esp+3Bh] [ebp-1Dh] BYREF
+  unsigned __int16 v57; // [esp+3Ch] [ebp-1Ch] BYREF
+  unsigned __int16 v58; // [esp+40h] [ebp-18h] BYREF
+  unsigned __int16 v59; // [esp+44h] [ebp-14h] BYREF
+  int v60; // [esp+54h] [ebp-4h]
+
+  (*(void (**)(void))(*a2 + 20))();
+  v4 = this + 15;
+  v60 = 0;
+  v5 = 0;
+  if ( (*(this + 16) - *(this + 15)) >> 2 != 0 )
+  {
+    do
+    {
+      v6 = *(_DWORD **)(*v4 + 4 * v5);
+      if ( v6 != nullptr )
+      {
+        sub_D0E830(v6 + 2);
+        v7 = v6[1];
+        if ( v7 != 0 )
+        {
+          v8 = *(_DWORD **)(v7 + 28);
+          if ( v8 != nullptr )
+            --*v8;
+        }
+        if ( g_MemoryTrackingEnabled != 0 )
+          MemoryManager_UnregisterAllocation(v6);
+        free(v6);
+        v4 = this + 15;
+      }
+      ++v5;
+    }
+    while ( v5 < (v4[1] - *v4) >> 2 );
+  }
+  v4[1] = *v4;
+  v9 = this + 18;
+  v10 = 0;
+  if ( (*(this + 19) - *(this + 18)) >> 2 != 0 )
+  {
+    do
+    {
+      v11 = *(char **)(*v9 + 4 * v10);
+      if ( v11 != nullptr )
+      {
+        sub_B9C340(v11 + 8);
+        if ( *(_DWORD *)v11 != 0 )
+        {
+          v12 = *(_DWORD **)(*(_DWORD *)v11 + 28);
+          if ( v12 != nullptr )
+            --*v12;
+        }
+        if ( g_MemoryTrackingEnabled != 0 )
+          MemoryManager_UnregisterAllocation(v11);
+        free(v11);
+        v9 = this + 18;
+      }
+      ++v10;
+    }
+    while ( v10 < (v9[1] - *v9) >> 2 );
+  }
+  v9[1] = *v9;
+  (*(void (__thiscall **)(int *, char *))(*a2 + 44))(a2, v55);
+  (*(void (__thiscall **)(int *, unsigned __int16 *))(*a2 + 40))(a2, &v58);
+  v13 = this + 15;
+  sub_ADC510(v58);
+  v14 = calloc;
+  LOWORD(v15) = 0;
+  v52 = nullptr;
+  if ( v58 != 0 )
+  {
+    do
+    {
+      v16 = v14(0x28u, 1u);
+      v17 = v16;
+      if ( g_MemoryTrackingEnabled != 0 && v16 != nullptr )
+        sub_D9EBF0((int)v16, 0x28u);
+      ++dword_13C4094;
+      ++dword_13C4180[35 * dword_13C4228];
+      if ( v17 != nullptr )
+      {
+        v17[1] = 0;
+        v15 = &stru_1263270._Mypair._Myval2._Bx._Buf[8];
+        v18 = 40;
+        do
+        {
+          if ( *(_DWORD *)&v15[4 * (v18 / 2)] >= 0xBu )
+          {
+            v18 /= 2;
+          }
+          else
+          {
+            v15 += 4 * (v18 / 2) + 4;
+            v18 += -1 - v18 / 2;
+          }
+        }
+        while ( v18 > 0 );
+        if ( v15 == "INSIDE" )
+          v15 -= 4;
+        v19 = *(_DWORD *)v15;
+        LOWORD(v15) = (_WORD)v52;
+        v17[2] = 0;
+        v17[3] = v19;
+        v17[4] = 0;
+        *((_BYTE *)v17 + 24) = 0;
+        v17[7] = 1065353216;
+        v17[8] = 0;
+      }
+      else
+      {
+        v17 = nullptr;
+      }
+      sub_D9E980(a2);
+      *(_DWORD *)(*v13 + 4 * (unsigned __int16)v15) = v17;
+      v20 = sub_D0E670(v17 + 1);
+      v14 = calloc;
+      *(_DWORD *)(v20 + 4) = (unsigned __int16)v15;
+      v15 = v52 + 1;
+      v52 = v15;
+    }
+    while ( (unsigned __int16)v15 < v58 );
+  }
+  v21 = a2;
+  (*(void (__thiscall **)(int *, unsigned __int16 *))(*a2 + 40))(a2, &v59);
+  sub_ADC510(v59);
+  for ( i = 0; i < v59; ++i )
+  {
+    v23 = v14(0x18u, 1u);
+    v24 = v23;
+    if ( g_MemoryTrackingEnabled != 0 && v23 != nullptr )
+      sub_D9EBF0((int)v23, 0x18u);
+    ++dword_13C4094;
+    ++dword_13C4180[35 * dword_13C4228];
+    if ( v24 != nullptr )
+    {
+      v25 = dword_13C3C84;
+      *v24 = 0;
+      v24[2] = 0;
+      v24[3] = 0;
+      v24[4] = 0;
+      *v24 = 0;
+      v24[1] = ++*(_DWORD *)(v25 + 240);
+      v24[2] = 0;
+      v24[3] = 0;
+      v24[4] = 0;
+      *((_BYTE *)v24 + 20) = 0;
+    }
+    else
+    {
+      v24 = nullptr;
+    }
+    sub_D9A050(v21);
+    *(_DWORD *)(*(this + 18) + 4 * i) = v24;
+    v26 = sub_D0E670(v24);
+    v14 = calloc;
+    *(_DWORD *)(v26 + 4) = i;
+    v21 = a2;
+  }
+  v27 = a2;
+  *(this + 58) = a3;
+  (*(void (__thiscall **)(int *, unsigned __int16 *))(*a2 + 40))(a2, &v57);
+  v51 = 0;
+  if ( v57 != 0 )
+  {
+    v28 = this + 21;
+    do
+    {
+      v29 = calloc(0x64u, 1u);
+      v30 = (int)v29;
+      if ( g_MemoryTrackingEnabled != 0 && v29 != nullptr )
+        sub_D9EBF0((int)v29, 0x64u);
+      ++dword_13C4094;
+      ++dword_13C4180[35 * dword_13C4228];
+      if ( v30 != 0 )
+      {
+        *(_DWORD *)(v30 + 4) = 0;
+        *(_DWORD *)(v30 + 12) = 0;
+        *(_DWORD *)(v30 + 24) = 0;
+        *(_DWORD *)(v30 + 40) = 0;
+        *(_DWORD *)(v30 + 56) = 0;
+        *(_DWORD *)(v30 + 72) = 0;
+        *(_DWORD *)(v30 + 88) = 0;
+        *(_DWORD *)v30 = &clara::ClaraFile::`vftable';
+        *(_DWORD *)(v30 + 4) = 0;
+        *(_BYTE *)(v30 + 8) = 1;
+        sub_D89230();
+      }
+      else
+      {
+        v30 = 0;
+      }
+      v31 = *v27;
+      v53 = v30;
+      dword_13C4088 = v30;
+      (*(void (__thiscall **)(int *, char *))(v31 + 44))(v27, v54);
+      v32 = *(_DWORD *)sub_DAB210();
+      if ( v32 != 0 )
+      {
+        v33 = *(_DWORD **)(v32 + 28);
+        if ( v33 != nullptr )
+          ++*v33;
+      }
+      v34 = *(_DWORD *)(v30 + 4);
+      *(_DWORD *)(v30 + 4) = v32;
+      if ( v34 != 0 )
+      {
+        v35 = *(_DWORD **)(v34 + 28);
+        if ( v35 != nullptr )
+          --*v35;
+      }
+      if ( v52 != nullptr )
+      {
+        v36 = *((_DWORD **)v52 + 7);
+        if ( v36 != nullptr )
+          --*v36;
+      }
+      (*(void (__thiscall **)(int *, char *))(*v27 + 36))(v27, &v56);
+      Folder_ReadClaraFolder((_DWORD *)(v30 + 12), v27);
+      v37 = *(this + 22);
+      dword_13C4088 = 0;
+      if ( (unsigned int)&v53 >= v37 || *v28 > (unsigned int)&v53 )
+      {
+        v44 = *(this + 23);
+        if ( v37 == v44 && (int)(v44 - v37) >> 2 == 0 )
+        {
+          v45 = (int)(v37 - *v28) >> 2;
+          if ( v45 == 0x3FFFFFFF )
+LABEL_87:
+            std::_Xlength_error(&thatonestringthing[4]);
+          v46 = (v44 - *v28) >> 2;
+          if ( 0x3FFFFFFF - (v46 >> 1) >= v46 )
+            v47 = (v46 >> 1) + v46;
+          else
+            v47 = 0;
+          if ( v47 < v45 + 1 )
+            v47 = v45 + 1;
+          sub_9EA0D0(v47);
+        }
+        v48 = (int *)*(this + 22);
+        if ( v48 != nullptr )
+          *v48 = v30;
+      }
+      else
+      {
+        v38 = *(this + 23);
+        v39 = (int)&v54[-*v28 - 4] >> 2;
+        if ( v37 == v38 && (int)(v38 - v37) >> 2 == 0 )
+        {
+          v40 = (int)(v37 - *v28) >> 2;
+          if ( v40 == 0x3FFFFFFF )
+            goto LABEL_87;
+          v41 = (v38 - *v28) >> 2;
+          if ( 0x3FFFFFFF - (v41 >> 1) >= v41 )
+            v42 = (v41 >> 1) + v41;
+          else
+            v42 = 0;
+          if ( v42 < v40 + 1 )
+            v42 = v40 + 1;
+          sub_9EA0D0(v42);
+        }
+        v43 = (_DWORD *)*(this + 22);
+        if ( v43 != nullptr )
+          *v43 = *(_DWORD *)(*v28 + 4 * v39);
+      }
+      *(this + 22) += 4;
+      sub_D92340(v30, v30 + 12);
+      v27 = a2;
+      ++v51;
+    }
+    while ( v51 < v57 );
+  }
+  v60 = -1;
+  result = (*(int (__thiscall **)(int *))(*v27 + 28))(v27);
+  if ( (_BYTE)result != 0 )
+    return (*(int (__thiscall **)(int *))(*v27 + 24))(v27);
+  return result;
+}
+
+==========================================================================================
+FUNC sub_D915C0 0xd915c0..0xd915f6
+void *__thiscall sub_D915C0(void *Block, char a2)
+{
+  sub_D91600();
+  if ( (a2 & 1) != 0 && Block != nullptr )
+  {
+    if ( g_MemoryTrackingEnabled != 0 )
+      MemoryManager_UnregisterAllocation(Block);
+    free(Block);
+  }
+  return Block;
+}
+
+==========================================================================================
+FUNC sub_D98F10 0xd98f10..0xd990b0
+char *__thiscall sub_D98F10(char *this, _DWORD *a2, int a3)
+{
+  int v4; // eax
+  char *Value_0; // eax
+  char *v7; // esi
+  _DWORD *v8; // eax
+  PlayerProfile *v9; // ecx
+  char *v10; // eax
+  bool v11; // zf
+  int v12; // eax
+  char *v13; // eax
+  _DWORD *v14; // ecx
+  _DWORD *v15; // eax
+  _BYTE v16[12]; // [esp+10h] [ebp-68h] BYREF
+  int v17; // [esp+1Ch] [ebp-5Ch]
+  char *v18; // [esp+2Ch] [ebp-4Ch]
+  _DWORD v19[3]; // [esp+30h] [ebp-48h] BYREF
+  int v20; // [esp+3Ch] [ebp-3Ch]
+  _DWORD v21[3]; // [esp+4Ch] [ebp-2Ch] BYREF
+  int v22; // [esp+58h] [ebp-20h]
+  int v23; // [esp+74h] [ebp-4h]
+
+  v4 = a2[1];
+  if ( *a2 == v4 )
+    return this + 88;
+  if ( ((v4 - *a2) & 0xFFFFFFFC) == 4 )
+  {
+    memset(v21, 0, sizeof(v21));
+    v22 = 0;
+    sub_BF9E90(v21, 0, 1);
+    v23 = 0;
+    if ( (unsigned __int8)sub_D98840(v21) != 0 )
+      Value_0 = SettingsDocument_GetValue_0(this, v21);
+    else
+      Value_0 = (char *)sub_D98BD0(v21, a3);
+    v7 = Value_0;
+    v23 = -1;
+    if ( v22 != 0 )
+    {
+      v8 = *(_DWORD **)(v22 + 28);
+      if ( v8 != nullptr )
+        --*v8;
+    }
+    v9 = (PlayerProfile *)v21;
+  }
   else
-    return 0;
+  {
+    memset(v19, 0, sizeof(v19));
+    v20 = 0;
+    sub_BF9E90(v19, 0, 1);
+    v23 = 1;
+    if ( (unsigned __int8)sub_D98840(v19) != 0 )
+    {
+      v10 = SettingsDocument_GetValue_0(this, v19);
+      v11 = *((_DWORD *)v10 + 1) == 8;
+      v18 = v10;
+      if ( v11 )
+      {
+        v12 = sub_BF9E90(v16, 1, 0);
+        LOBYTE(v23) = 2;
+        v13 = (char *)sub_D98F10(v12, a3);
+        LOBYTE(v23) = 1;
+        v7 = v13;
+        if ( v17 != 0 )
+        {
+          v14 = *(_DWORD **)(v17 + 28);
+          if ( v14 != nullptr )
+            --*v14;
+        }
+        sub_9E6380((PlayerProfile *)v16);
+      }
+      else
+      {
+        v7 = this + 88;
+      }
+    }
+    else
+    {
+      v7 = (char *)sub_D98BD0(a2, a3);
+    }
+    v23 = -1;
+    if ( v20 != 0 )
+    {
+      v15 = *(_DWORD **)(v20 + 28);
+      if ( v15 != nullptr )
+        --*v15;
+    }
+    v9 = (PlayerProfile *)v19;
+  }
+  sub_9E6380(v9);
+  return v7;
 }
 
 SEG '.text' 0x9e1000..0x1236000
@@ -264,7 +834,42 @@ SEG 'minATL' 0x13ce000..0x13cf000
 SEG '.tls' 0x13cf000..0x13d0000
 SEG '_RDATA' 0x13d0000..0x13d1000
 ==========================================================================================
-NAMES
-  0x9e6100 GetStingLength
-  0xd98310 PlayerProfile::SetSerializationMode
-  0xdaa730 String_AssignCString
+DISASM 0xd92d00..0xd92d50
+0xd92d00: shr     eax, 2
+0xd92d03: lea     ecx, [ebx+70h]
+0xd92d06: cmp     esi, eax
+0xd92d08: jb      short loc_D92CE4
+0xd92d0a: mov     eax, 38E38E39h
+0xd92d0f: mul     dword ptr [edi+20h]
+0xd92d12: shr     edx, 3
+0xd92d15: xor     ebx, ebx
+0xd92d17: test    edx, edx
+0xd92d19: jz      short loc_D92D52
+0xd92d1b: mov     ecx, [esp+18h+var_C]
+0xd92d1f: add     ecx, 0A0h
+0xd92d25: mov     [esp+18h+var_4], ecx
+0xd92d29: xor     esi, esi
+0xd92d2b: jmp     short loc_D92D30
+0xd92d2d: align 10h
+0xd92d30: mov     eax, [edi+1Ch]
+0xd92d33: add     eax, esi
+0xd92d35: push    eax; Block
+0xd92d36: call    sub_D94B40
+0xd92d3b: mov     ecx, [esp+18h+var_4]
+0xd92d3f: mov     eax, 38E38E39h
+0xd92d44: mul     dword ptr [edi+20h]
+0xd92d47: inc     ebx
+0xd92d48: shr     edx, 3
+0xd92d4b: add     esi, 24h ; '$'
+0xd92d4e: cmp     ebx, edx
+--- XREFS TO 0xd92c60 (sub_D92C60)
+  0xd92c60 from 0xd921dd () type=17
+  0xd92c60 from 0xd92ca8 () type=17
+--- XREFS TO 0xd92a50 (sub_D92A50)
+  0xd92a50 from 0xd92582 () type=17
+  0xd92a50 from 0xd92b70 () type=17
+--- XREFS TO 0xd91e20 (sub_D91E20)
+  0xd91e20 from 0xaaab04 () type=17
+--- XREFS TO 0xd98f10 (sub_D98F10)
+  0xd98f10 from 0xd98d58 () type=17
+  0xd98f10 from 0xd9904e () type=17
