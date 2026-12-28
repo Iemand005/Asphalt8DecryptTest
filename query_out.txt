@@ -1,508 +1,3 @@
-==========================================================================================
-FUNC ProfileDocument_CheckStoredToken 0xb89db0..0xb8a395
-char __thiscall ProfileDocument_CheckStoredToken(PlayerProfile *this)
-{
-  _DWORD *v2; // eax
-  PlayerProfile *v3; // eax
-  _DWORD *v4; // ecx
-  HSTRING v5; // esi
-  HSTRING v6; // eax
-  HSTRING v7; // ebx
-  HSTRING v8; // eax
-  HSTRING v9; // edi
-  std::string *v10; // edx
-  const char *v11; // ecx
-  int v12; // eax
-  HSTRING v13; // esi
-  HRESULT v14; // eax
-  HSTRING v15; // eax
-  void *v16; // esi
-  void *v17; // esi
-  HSTRING v18; // esi
-  int v19; // eax
-  int v20; // eax
-  HSTRING v21; // esi
-  int v22; // eax
-  HSTRING v23; // eax
-  HRESULT v24; // eax
-  HSTRING v25; // eax
-  HSTRING v26; // esi
-  const WCHAR *StringRawBuffer; // eax
-  int v28; // eax
-  void *v29; // esi
-  void *v30; // esi
-  char *v31; // eax
-  GameStringData *data; // esi
-  char *chars2; // ecx
-  int *refCount; // eax
-  _DWORD *v35; // ecx
-  LPBOOL v37[6]; // [esp+38h] [ebp-E8h] BYREF
-  HSTRING v38; // [esp+50h] [ebp-D0h]
-  HSTRING v39; // [esp+54h] [ebp-CCh]
-  HSTRING v40; // [esp+58h] [ebp-C8h]
-  HSTRING string; // [esp+5Ch] [ebp-C4h]
-  HSTRING v42; // [esp+60h] [ebp-C0h]
-  HSTRING v43; // [esp+64h] [ebp-BCh]
-  void *v44[4]; // [esp+68h] [ebp-B8h] BYREF
-  int v45; // [esp+78h] [ebp-A8h]
-  unsigned int v46; // [esp+7Ch] [ebp-A4h]
-  void *Block[3]; // [esp+80h] [ebp-A0h] BYREF
-  int v48; // [esp+8Ch] [ebp-94h]
-  int v49; // [esp+90h] [ebp-90h]
-  unsigned int v50; // [esp+94h] [ebp-8Ch]
-  HSTRING v51; // [esp+9Ch] [ebp-84h]
-  HSTRING v52; // [esp+A0h] [ebp-80h]
-  HSTRING v53; // [esp+A4h] [ebp-7Ch]
-  void *v54[5]; // [esp+A8h] [ebp-78h] BYREF
-  unsigned int v55; // [esp+BCh] [ebp-64h]
-  HSTRING v56; // [esp+C0h] [ebp-60h] BYREF
-  HSTRING v57; // [esp+C4h] [ebp-5Ch] BYREF
-  HSTRING newString; // [esp+C8h] [ebp-58h] BYREF
-  int v59; // [esp+CCh] [ebp-54h] BYREF
-  int v60; // [esp+D0h] [ebp-50h] BYREF
-  GameString v61; // [esp+D4h] [ebp-4Ch] BYREF
-  CHAR MultiByteStr[16]; // [esp+D8h] [ebp-48h] BYREF
-  void *v63; // [esp+E8h] [ebp-38h]
-  unsigned int v64; // [esp+FCh] [ebp-24h]
-  int v65; // [esp+11Ch] [ebp-4h]
-
-  v40 = (HSTRING)this;
-  v60 = 0;
-  v38 = (HSTRING)v37;
-  v37[0] = (LPBOOL)dword_13C65AC[0];
-  if ( dword_13C65AC[0] != 0 )
-  {
-    v2 = *(_DWORD **)(dword_13C65AC[0] + 28);
-    if ( v2 != nullptr )
-      ++*v2;
-  }
-  v65 = 0;
-  v3 = LooksLikeDestroyFileStream((PlayerProfile *)Block, (GameString *)&dword_13C5D68);
-  LOBYTE(v65) = 1;
-  SettingsDocument_GetValue_0((char *)this, v3);
-  LOBYTE(v65) = 0;
-  if ( v48 != 0 )
-  {
-    v4 = *(_DWORD **)(v48 + 28);
-    if ( v4 != nullptr )
-      --*v4;
-  }
-  sub_9E6380((PlayerProfile *)Block);
-  v65 = -1;
-  sub_D96610(&v60, v37[0]);
-  v65 = 3;
-  v61.data = nullptr;
-  v5 = (HSTRING)sub_A2E7D0();
-  v38 = v5;
-  LOBYTE(v65) = 4;
-  v6 = (HSTRING)sub_A31670(v5);
-  v7 = v6;
-  string = v6;
-  LOBYTE(v65) = 5;
-  if ( v6 != nullptr )
-    (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v6 + 4))(v6);
-  v52 = v7;
-  LOBYTE(v65) = 4;
-  if ( v7 != nullptr )
-    (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v7 + 8))(v7);
-  LOBYTE(v65) = 3;
-  if ( v5 != nullptr )
-    (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v5 + 8))(v5);
-  LOBYTE(v65) = 6;
-  v8 = (HSTRING)sub_A31790(v7);
-  v9 = v8;
-  v38 = v8;
-  LOBYTE(v65) = 7;
-  if ( v8 != nullptr )
-    (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v8 + 4))(v8);
-  v51 = v9;
-  LOBYTE(v65) = 6;
-  if ( v9 != nullptr )
-    (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v9 + 8))(v9);
-  v38 = nullptr;
-  LOBYTE(v65) = 9;
-  if ( *(_DWORD *)v40 != 0 )
-    v10 = *(std::string **)(*(_DWORD *)v40 + 12);
-  else
-    v10 = (std::string *)thatonestringthing;
-  v46 = 15;
-  v45 = 0;
-  LOBYTE(v44[0]) = 0;
-  if ( v10->_Mypair._Myval2._Bx._Buf[0] != 0 )
-    v11 = (const char *)strlen(v10->_Mypair._Myval2._Bx._Buf);
-  else
-    v11 = nullptr;
-  std::string::some_thing(v44, v10, v11, (size_t)v37[1]);
-  LOBYTE(v65) = 10;
-  v12 = sub_D51500(Block, v44);
-  LOBYTE(v65) = 11;
-  if ( *(_DWORD *)(v12 + 20) >= 8u )
-    v12 = *(_DWORD *)v12;
-  v13 = (HSTRING)sub_9E1780(0, (wchar_t *)v12);
-  v38 = v13;
-  LOBYTE(v65) = 15;
-  if ( v13 != nullptr )
-  {
-    v14 = WindowsDuplicateString(v13, &newString);
-    if ( v14 < 0 )
-      ((void (__stdcall *)(HRESULT))loc_9E1460)(v14);
-    v15 = newString;
-  }
-  else
-  {
-    v15 = nullptr;
-  }
-  v43 = v15;
-  v39 = v15;
-  WindowsDeleteString(v13);
-  LOBYTE(v65) = 13;
-  if ( v50 >= 8 )
-  {
-    v16 = Block[0];
-    if ( Block[0] != nullptr )
-    {
-      if ( g_MemoryTrackingEnabled != 0 )
-        MemoryManager_UnregisterAllocation(Block[0]);
-      free(v16);
-    }
-  }
-  LOBYTE(v65) = 8;
-  v50 = 7;
-  v49 = 0;
-  LOWORD(Block[0]) = 0;
-  if ( v46 >= 0x10 )
-  {
-    v17 = v44[0];
-    if ( v44[0] != nullptr )
-    {
-      if ( g_MemoryTrackingEnabled != 0 )
-        MemoryManager_UnregisterAllocation(v44[0]);
-      free(v17);
-    }
-  }
-  v46 = 15;
-  v45 = 0;
-  LOBYTE(v44[0]) = 0;
-  v18 = nullptr;
-  LOBYTE(v65) = 16;
-  v56 = nullptr;
-  if ( v9 != nullptr )
-  {
-    v19 = (**(int (__stdcall ***)(HSTRING, char *, HSTRING *))v9)(v9, &stru_1262530._Mypair._Myval2._Bx._Buf[8], &v56);
-    if ( v19 < 0 )
-      ((void (__stdcall *)(int))loc_9E1460)(v19);
-    v18 = v56;
-  }
-  v38 = v18;
-  LOBYTE(v65) = 17;
-  v20 = (*(int (__stdcall **)(HSTRING, HSTRING, char *))(*(_DWORD *)v18 + 32))(v18, v39, (char *)&v59 + 3);
-  if ( v20 < 0 )
-    ((void (__stdcall *)(int))loc_9E1460)(v20);
-  LOBYTE(v65) = 16;
-  (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v18 + 8))(v18);
-  if ( HIBYTE(v59) != 0 )
-  {
-    v21 = nullptr;
-    v56 = nullptr;
-    if ( v9 != nullptr )
-    {
-      v22 = (**(int (__stdcall ***)(HSTRING, char *, HSTRING *))v9)(v9, &stru_1262530._Mypair._Myval2._Bx._Buf[8], &v56);
-      if ( v22 < 0 )
-        ((void (__stdcall *)(int))loc_9E1460)(v22);
-      v21 = v56;
-    }
-    v53 = v21;
-    LOBYTE(v65) = 18;
-    v38 = (HSTRING)sub_A31820(v21, v39);
-    LOBYTE(v65) = 19;
-    v23 = (HSTRING)__abi_details::__abi_cast_Object_to_String(0, v38);
-    string = v23;
-    LOBYTE(v65) = 20;
-    if ( v23 != nullptr )
-    {
-      v24 = WindowsDuplicateString(v23, &v57);
-      if ( v24 < 0 )
-        ((void (__stdcall *)(HRESULT))loc_9E1460)(v24);
-      v25 = v57;
-    }
-    else
-    {
-      v25 = nullptr;
-    }
-    v42 = v25;
-    v40 = v25;
-    WindowsDeleteString(string);
-    LOBYTE(v65) = 18;
-    if ( v38 != nullptr )
-      (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v38 + 8))(v38);
-    LOBYTE(v65) = 16;
-    if ( v21 != nullptr )
-      (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v21 + 8))(v21);
-    v37[0] = nullptr;
-    LOBYTE(v65) = 21;
-    v26 = v40;
-    StringRawBuffer = WindowsGetStringRawBuffer(v40, nullptr);
-    WideCharToMultiByte(0xFDE9u, 0, StringRawBuffer, -1, MultiByteStr, 50, nullptr, v37[0]);
-    String_AssignCString(&v61, MultiByteStr);
-    WindowsDeleteString(v26);
-  }
-  else
-  {
-    sub_ED1DF0(MultiByteStr);
-    LOBYTE(v65) = 22;
-    v28 = sub_B8AB10(v54);
-    LOBYTE(v65) = 23;
-    if ( *(_DWORD *)(v28 + 20) >= 0x10u )
-      v28 = *(_DWORD *)v28;
-    String_AssignCString(&v61, (char *)v28);
-    LOBYTE(v65) = 22;
-    if ( v55 >= 0x10 )
-    {
-      v29 = v54[0];
-      if ( v54[0] != nullptr )
-      {
-        if ( g_MemoryTrackingEnabled != 0 )
-          MemoryManager_UnregisterAllocation(v54[0]);
-        free(v29);
-      }
-    }
-    LOBYTE(v65) = 16;
-    v55 = 15;
-    v54[4] = nullptr;
-    LOBYTE(v54[0]) = 0;
-    if ( v64 >= 0x10 )
-    {
-      v30 = v63;
-      if ( v63 != nullptr )
-      {
-        if ( g_MemoryTrackingEnabled != 0 )
-          MemoryManager_UnregisterAllocation(v63);
-        free(v30);
-      }
-    }
-  }
-  if ( v60 != 0 )
-    v31 = *(char **)(v60 + 8);
-  else
-    v31 = nullptr;
-  data = v61.data;
-  if ( v61.data != nullptr )
-    chars2 = v61.data->chars2;
-  else
-    chars2 = nullptr;
-  HIBYTE(v59) = v31 == chars2;
-  WindowsDeleteString(v39);
-  LOBYTE(v65) = 6;
-  if ( v9 != nullptr )
-    (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v9 + 8))(v9);
-  LOBYTE(v65) = 3;
-  if ( v7 != nullptr )
-    (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v7 + 8))(v7);
-  if ( data != nullptr )
-  {
-    refCount = data->refCount;
-    if ( refCount != nullptr )
-      --*refCount;
-  }
-  if ( v60 != 0 )
-  {
-    v35 = *(_DWORD **)(v60 + 28);
-    if ( v35 != nullptr )
-      --*v35;
-  }
-  return HIBYTE(v59);
-}
-
-==========================================================================================
-FUNC PlayerProfile::InitProfile 0xb7c310..0xb7c83f
-PlayerProfile *__thiscall PlayerProfile::InitProfile(PlayerProfile *this)
-{
-  PlayerProfile *v1; // esi
-  uint8_t **p_bufferCapacityEnd; // ebx
-  _DWORD *v3; // eax
-  int v4; // eax
-  int v5; // eax
-  int v6; // eax
-  int v7; // eax
-  int v8; // eax
-  PlayerProfile *profile; // edi
-  int v10; // ecx
-  int v11; // ecx
-  int v12; // eax
-  int v14; // [esp+14h] [ebp-34h] BYREF
-  __int64 v15; // [esp+18h] [ebp-30h]
-  __int64 v16; // [esp+20h] [ebp-28h]
-  PlayerProfile *v17; // [esp+28h] [ebp-20h]
-  __int64 v18; // [esp+2Ch] [ebp-1Ch]
-  __int64 v19; // [esp+34h] [ebp-14h] BYREF
-  int v20; // [esp+44h] [ebp-4h]
-
-  v1 = this;
-  HIDWORD(v19) = this;
-  this->sourceString.data = nullptr;
-  this->fileStream.vftable = nullptr;
-  this->fileStream.unk_04 = nullptr;
-  v17 = this;
-  *(_WORD *)this->fileStream.unk_0r = 0;
-  v20 = 0;
-  *(Thingyblob **)((char *)&this->fileStream.aerk + 3) = (Thingyblob *)&Observable<PlayerProfileDataObserver>::`vftable';
-  this->fileStream.fileName.data = nullptr;
-  this->fileStream.data = nullptr;
-  this->fileStream.useCount = 0;
-  LOWORD(this->fileStream.bufferBegin) = 0;
-  p_bufferCapacityEnd = &this->fileStream.bufferCapacityEnd;
-  this->settingsFileName.data = (GameStringData *)&PlayerProfile::`vftable';
-  *(Thingyblob **)((char *)&this->fileStream.aerk + 3) = (Thingyblob *)&PlayerProfile::`vftable';
-  this->fileStream.bufferAddress = (uint8_t *)-1;
-  this->fileStream.bufferCapacityEnd = nullptr;
-  this->fileStream.mode = FileBufferMode_Unknown0;
-  this->fileStream.bufferCapacityEnd = (uint8_t *)sub_B86340();
-  v1->fileStream.field_2C = 0;
-  *((_DWORD *)&v1->fileStream + 12) = 0;
-  v1->fileStream.field_2C = ItsLikeAClearValue();
-  LOBYTE(v20) = 3;
-  *((_DWORD *)&v1->fileStream + 14) = 1;
-  *((_DWORD *)&v1->fileStream + 15) = 0;
-  *(_DWORD *)v1->unk_038 = 0;
-  *(_DWORD *)&v1->unk_038[4] = 0;
-  v1->unk_038[8] = 1;
-  *(_DWORD *)&v1->unk_038[12] = 0;
-  *(&v1->unk_04Cunta + 2) = 0;
-  v3 = (_DWORD *)sub_A66BF0(8);
-  v1->unk_04Cunt = v3;
-  *((_DWORD *)&v1->unk_04Cunt + 1) = v3 + 16;
-  *(&v1->unk_04Cunta + 1) = (int)v3;
-  v1->unk_04Cunta = (int)v3;
-  *(_QWORD *)&v1->hashNext = 0;
-  v1->hashNext = (void *)-1163005939;
-  *(_DWORD *)&v1->unk_04C[4] = -1163005939;
-  *(_DWORD *)&v1->unk_04C[8] = *(_DWORD *)v1->unk_04C;
-  sub_9EC880(&v1->hashNext);
-  v1->dword158 = 0;
-  v1->dword15C = 0;
-  v1->dword160 = 0;
-  LOBYTE(v20) = 5;
-  *(_DWORD *)v1->gap184 = 0;
-  v4 = sub_A66BF0(8);
-  v1->dword174 = v4;
-  v1->dword178 = v4 + 64;
-  v1->dword180 = v4;
-  v1->dword17C = v4;
-  *(_QWORD *)v1->gap164 = 0;
-  *(_DWORD *)v1->gap164 = -1163005939;
-  *(_DWORD *)&v1->gap164[8] = -1163005939;
-  *(_DWORD *)&v1->gap164[12] = *(_DWORD *)&v1->gap164[4];
-  sub_9EC880(v1->gap164);
-  LOBYTE(v20) = 6;
-  *(_DWORD *)v1->gap1AC = 0;
-  v5 = sub_A66BF0(8);
-  v1->dword19C = v5;
-  v1->dword1A0 = v5 + 64;
-  v1->dword1A8 = v5;
-  v1->dword1A4 = v5;
-  *(_QWORD *)&v1->gap184[8] = 0;
-  *(_DWORD *)&v1->gap184[8] = -1163268083;
-  *(_DWORD *)&v1->gap184[16] = -1163268083;
-  *(_DWORD *)&v1->gap184[20] = *(_DWORD *)&v1->gap184[12];
-  sub_9EC880(&v1->gap184[8]);
-  LOBYTE(v20) = 7;
-  *(_DWORD *)v1->gap1D4 = 0;
-  v6 = sub_A66BF0(8);
-  v1->dword1C4 = v6;
-  v1->dword1C8 = v6 + 64;
-  v1->dword1D0 = v6;
-  v1->dword1CC = v6;
-  *(_QWORD *)&v1->gap1AC[8] = 0;
-  *(_DWORD *)&v1->gap1AC[8] = -1163005939;
-  *(_DWORD *)&v1->gap1AC[16] = -1163005939;
-  *(_DWORD *)&v1->gap1AC[20] = *(_DWORD *)&v1->gap1AC[12];
-  sub_9EC880(&v1->gap1AC[8]);
-  LOBYTE(v20) = 8;
-  *(_DWORD *)v1->gap1FC = 0;
-  v7 = sub_A66BF0(8);
-  v1->dword1EC = v7;
-  v1->dword1F0 = v7 + 64;
-  v1->dword1F8 = v7;
-  v1->dword1F4 = v7;
-  *(_QWORD *)&v1->gap1D4[8] = 0;
-  *(_DWORD *)&v1->gap1D4[8] = -1163005939;
-  *(_DWORD *)&v1->gap1D4[16] = -1163005939;
-  *(_DWORD *)&v1->gap1D4[20] = *(_DWORD *)&v1->gap1D4[12];
-  sub_9EC880(&v1->gap1D4[8]);
-  v1->dword204 = 0;
-  v1->dword208 = 0;
-  v1->dword20C = 0;
-  sub_BDD420(v1->gap210);
-  v1->dword28C = 0;
-  v1->dword290 = 0;
-  v1->dword294 = 0;
-  v1->dword298 = 0;
-  v1->dword29C = 0;
-  v1->dword2A0 = 0;
-  *(_DWORD *)&v1->gap2A4[4] = 0;
-  *(_DWORD *)&v1->gap2A4[8] = 0;
-  v1->dword2B0 = 0;
-  *(&v1->dword2B0 + 1) = 0;
-  v1->dword2B0 = ItsLikeAClearValue();
-  v1->dword2B8 = 0;
-  *(&v1->dword2B8 + 1) = 0;
-  v1->dword2B8 = ItsLikeAClearValue();
-  v1->dword2C0 = 0;
-  *(&v1->dword2C0 + 1) = 0;
-  v1->dword2C0 = ItsLikeAClearValue();
-  v1->dword2C8 = 0;
-  *(_DWORD *)v1->gap2CC = 0;
-  v1->dword2C8 = ItsLikeAClearValue();
-  *(_DWORD *)&v1->gap2CC[4] = 0;
-  v1->dword2E0 = 0;
-  LOBYTE(v20) = 17;
-  *(_DWORD *)v1->gap304 = 0;
-  v8 = sub_A66BF0(8);
-  v1->dword2F4 = v8;
-  v1->dword2F8 = v8 + 64;
-  v1->dword300 = v8;
-  v1->dword2FC = v8;
-  *(_QWORD *)v1->gap2E4 = 0;
-  *(_DWORD *)v1->gap2E4 = 1163005938;
-  *(_DWORD *)&v1->gap2E4[8] = 1163005938;
-  *(_DWORD *)&v1->gap2E4[12] = *(_DWORD *)&v1->gap2E4[4];
-  sub_9EC880(v1->gap2E4);
-  profile = v1;
-  v1->gap304[8] = 1;
-  *(_DWORD *)&v1->gap304[32] = 15;
-  *(_DWORD *)&v1->gap304[28] = 0;
-  v1->gap304[12] = 0;
-  v1 = (PlayerProfile *)((char *)v1 + 816);
-  *(_DWORD *)&profile->gap304[36] = 16777473;
-  profile->gap304[40] = 0;
-  v1->settingsFileName.data = (GameStringData *)-1;
-  v1->sourceString.data = (GameStringData *)-1;
-  v1->fileStream.vftable = (FileBuffer_vftable *)-1;
-  v1->fileStream.unk_04 = (_DWORD *)-1;
-  *(_DWORD *)v1->fileStream.unk_0r = -1;
-  *(Thingyblob **)((char *)&v1->fileStream.aerk + 3) = (Thingyblob *)-1;
-  LOWORD(v1->fileStream.fileName.data) = 0;
-  sub_9EC700(&profile->gap304[76], v10);
-  sub_9EC700(&profile->gap370[8], v11);
-  LOBYTE(v20) = 21;
-  time64(&profile->?heyr@@3HA);
-  v18 = 0;
-  v19 = 0;
-  v15 = 0;
-  v14 = 1;
-  v16 = 0;
-  sub_B865B0(p_bufferCapacityEnd, (int)&v19, (int)&v14);
-  profile->fileStream.bufferAddress = (uint8_t *)1;
-  sub_B7BB20(v1);
-  v12 = sub_B7BB90();
-  sub_B7BA90(v12 + 86400);
-  *(_DWORD *)&profile->gap304[72] = 4 * (*((_BYTE *)dword_13C434C + 12) == 0) + 3;
-  return profile;
-}
-
-==========================================================================================
-FUNC sub_B8AB10 0xb8ab10..0xb8ac56
-DECOMPILE FAILED
 SEG '.text' 0x9e1000..0x1236000
 SEG '.idata' 0x1236000..0x123688c
 SEG '.rdata' 0x123688c..0x137a000
@@ -510,30 +5,287 @@ SEG '.data' 0x137a000..0x13ce000
 SEG 'minATL' 0x13ce000..0x13cf000
 SEG '.tls' 0x13cf000..0x13d0000
 SEG '_RDATA' 0x13d0000..0x13d1000
---- XREFS TO 0x128cb18 (aWindowsSecurit_2)
-  0x128cb18 from 0xed2a56 () type=1
---- XREFS TO 0x128cb78 ()
---- XREFS TO 0x128cb98 ()
---- XREFS TO 0x128cf58 (stru_128CF58)
-  0x128cf58 from 0xee03c5 () type=1
-  0x128cf58 from 0xf0fc62 () type=1
-  0x128cf58 from 0xf16679 () type=1
---- XREFS TO 0x128af98 ()
---- XREFS TO 0x1262408 (aLdapWinCredent)
-  0x1262408 from 0xa2af18 () type=1
---- XREFS TO 0x1262424 (aSWinldapCreden)
-  0x1262424 from 0xa2b151 () type=1
---- XREFS TO 0x126243c (aSWindldapPassw)
-  0x126243c from 0xa2b15f () type=1
---- XREFS TO 0x12a3830 (aGluid)
-  0x12a3830 from 0x10d63ff () type=1
-  0x12a3830 from 0x10d6b73 () type=1
-  0x12a3830 from 0x10d7f7e () type=1
-  0x12a3830 from 0x10d7fb0 () type=1
-  0x12a3830 from 0x10d802c () type=1
-  0x12a3830 from 0x10d8072 () type=1
-  0x12a3830 from 0x10d80ba () type=1
-  0x12a3830 from 0x10d89ce () type=1
-  0x12a3830 from 0x10d89fc () type=1
-  0x12a3830 from 0x10d8a35 () type=1
-  0x12a3830 from 0x10d8a80 () type=1
+==========================================================================================
+DISASM 0xed1df0..0xed1ecc
+0xed1df0: push    ebp
+0xed1df1: mov     ebp, esp
+0xed1df3: push    0FFFFFFFFh
+0xed1df5: push    offset SEH_8F1DF0
+0xed1dfa: mov     eax, large fs:0
+0xed1e00: push    eax
+0xed1e01: sub     esp, 0Ch
+0xed1e04: push    esi
+0xed1e05: mov     eax, ___security_cookie
+0xed1e0a: xor     eax, ebp
+0xed1e0c: push    eax; Size
+0xed1e0d: lea     eax, [ebp+var_C]
+0xed1e10: mov     large fs:0, eax
+0xed1e16: mov     esi, ecx
+0xed1e18: mov     [ebp+var_10], esi
+0xed1e1b: mov     eax, dword_13CC174
+0xed1e20: mov     [ebp+var_14], 0
+0xed1e27: test    eax, eax
+0xed1e29: jz      short loc_ED1E48
+0xed1e2b: lea     ecx, [esi+10h]
+0xed1e2e: mov     dword ptr [ecx+14h], 0Fh
+0xed1e35: mov     dword ptr [ecx+10h], 0
+0xed1e3c: mov     byte ptr [ecx], 0
+0xed1e3f: mov     [ebp+var_4], 0
+0xed1e46: jmp     short loc_ED1E77
+0xed1e48: call    sub_ED1B20
+0xed1e4d: mov     dword_13CC174, eax
+0xed1e52: call    sub_ED18B0
+0xed1e57: lea     ecx, [esi+10h]; this
+0xed1e5a: mov     dword ptr [ecx+14h], 0Fh
+0xed1e61: mov     dword ptr [ecx+10h], 0
+0xed1e68: mov     byte ptr [ecx], 0
+0xed1e6b: mov     [ebp+var_4], 1
+0xed1e72: mov     eax, dword_13CC174
+0xed1e77: movq    xmm0, qword ptr [eax]
+0xed1e7b: movq    qword ptr [esi], xmm0
+0xed1e7f: movq    xmm0, qword ptr [eax+8]
+0xed1e84: add     eax, 10h
+0xed1e87: movq    qword ptr [esi+8], xmm0
+0xed1e8c: cmp     ecx, eax
+0xed1e8e: jz      short loc_ED1E9A
+0xed1e90: push    0FFFFFFFFh; a3
+0xed1e92: push    0; a2
+0xed1e94: push    eax; retstr
+0xed1e95: call    std__string__assign_substr
+0xed1e9a: mov     eax, esi
+0xed1e9c: mov     ecx, [ebp+var_C]
+0xed1e9f: mov     large fs:0, ecx
+0xed1ea6: pop     ecx
+0xed1ea7: pop     esi
+0xed1ea8: mov     esp, ebp
+0xed1eaa: pop     ebp
+0xed1eab: retn
+0xed1eac: align 10h
+0xed1eb0: push    ebp
+0xed1eb1: mov     ebp, esp
+0xed1eb3: push    0FFFFFFFFh
+0xed1eb5: push    offset SEH_8F1EB0
+0xed1eba: mov     eax, large fs:0
+0xed1ec0: push    eax
+0xed1ec1: sub     esp, 44Ch
+0xed1ec7: mov     eax, ___security_cookie
+==========================================================================================
+DISASM 0xb8ab10..0xb8abec
+0xb8ab10: push    ebp
+0xb8ab11: mov     ebp, esp
+0xb8ab13: push    0FFFFFFFFh
+0xb8ab15: push    offset SEH_5AAB10
+0xb8ab1a: mov     eax, large fs:0
+0xb8ab20: push    eax
+0xb8ab21: sub     esp, 0A4h
+0xb8ab27: mov     eax, ___security_cookie
+0xb8ab2c: xor     eax, ebp
+0xb8ab2e: mov     [ebp+var_14], eax
+0xb8ab31: push    esi
+0xb8ab32: push    edi
+0xb8ab33: push    eax
+0xb8ab34: lea     eax, [ebp+var_C]
+0xb8ab37: mov     large fs:0, eax
+0xb8ab3d: mov     esi, ecx
+0xb8ab3f: mov     edi, [ebp+arg_0]
+0xb8ab42: sub     esp, 8
+0xb8ab45: lea     ecx, [ebp+var_AC]
+0xb8ab4b: mov     [ebp+var_B0], 0
+0xb8ab55: mov     [ebp+var_70], 0
+0xb8ab5c: call    sub_B31B00
+0xb8ab61: mov     [ebp+var_4], 0
+0xb8ab68: push    dword ptr [esi+0Ch]
+0xb8ab6b: push    ecx
+0xb8ab6c: push    dword ptr [esi+8]
+0xb8ab6f: push    ecx
+0xb8ab70: push    dword ptr [esi+4]
+0xb8ab73: push    ecx
+0xb8ab74: push    dword ptr [esi]
+0xb8ab76: lea     ecx, [ebp+var_AC]
+0xb8ab7c: call    ds:??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@I@Z; MSVCP110
+0xb8ab82: mov     edx, offset asc_125F1C4; " "
+0xb8ab87: mov     ecx, eax
+0xb8ab89: call    sub_B31070
+0xb8ab8e: add     esp, 4
+0xb8ab91: mov     ecx, eax
+0xb8ab93: call    ds:??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@I@Z; MSVCP110
+0xb8ab99: mov     edx, offset asc_125F1C4; " "
+0xb8ab9e: mov     ecx, eax
+0xb8aba0: call    sub_B31070
+0xb8aba5: add     esp, 4
+0xb8aba8: mov     ecx, eax
+0xb8abaa: call    ds:??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@I@Z; MSVCP110
+0xb8abb0: mov     edx, offset asc_125F1C4; " "
+0xb8abb5: mov     ecx, eax
+0xb8abb7: call    sub_B31070
+0xb8abbc: add     esp, 4
+0xb8abbf: mov     ecx, eax
+0xb8abc1: call    ds:??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@I@Z; MSVCP110
+0xb8abc7: push    edi; void *
+0xb8abc8: lea     ecx, [ebp+var_AC]
+0xb8abce: call    sub_B31000
+0xb8abd3: mov     eax, [ebp+var_AC]
+0xb8abd9: mov     eax, [eax+4]
+0xb8abdc: mov     [ebp+eax+var_AC], offset ??_7?$basic_ostringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@6B@; const std::ostringstream::`vftable'
+0xb8abe7: mov     eax, [ebp+var_AC]
+==========================================================================================
+DISASM 0xed2e10..0xed2eec
+0xed2e10: push    ebp
+0xed2e11: mov     ebp, esp
+0xed2e13: push    0FFFFFFFFh
+0xed2e15: push    offset SEH_78C8A0
+0xed2e1a: mov     eax, large fs:0
+0xed2e20: push    eax
+0xed2e21: sub     esp, 0Ch
+0xed2e24: mov     eax, ___security_cookie
+0xed2e29: xor     eax, ebp
+0xed2e2b: mov     [ebp+var_10], eax
+0xed2e2e: push    esi
+0xed2e2f: push    eax
+0xed2e30: lea     eax, [ebp+var_C]
+0xed2e33: mov     large fs:0, eax
+0xed2e39: mov     edx, [ebp+arg_0]
+0xed2e3c: mov     ecx, [ebp+arg_4]
+0xed2e3f: mov     [ebp+string], 0
+0xed2e46: lea     esi, [ebp+string]
+0xed2e49: push    esi
+0xed2e4a: mov     [ebp+var_4], 0
+0xed2e51: mov     eax, [edx]
+0xed2e53: push    ecx
+0xed2e54: push    edx
+0xed2e55: call    dword ptr [eax+30h]
+0xed2e58: test    eax, eax
+0xed2e5a: jns     short loc_ED2E62
+0xed2e5c: push    eax
+0xed2e5d: call    loc_9E1460
+0xed2e62: mov     eax, [ebp+string]
+0xed2e65: test    eax, eax
+0xed2e67: jz      short loc_ED2E85
+0xed2e69: lea     ecx, [ebp+newString]
+0xed2e6c: push    ecx; newString
+0xed2e6d: push    eax; string
+0xed2e6e: call    WindowsDuplicateString
+0xed2e73: test    eax, eax
+0xed2e75: jns     short loc_ED2E7D
+0xed2e77: push    eax
+0xed2e78: call    loc_9E1460
+0xed2e7d: mov     esi, [ebp+newString]
+0xed2e80: mov     eax, [ebp+string]
+0xed2e83: jmp     short loc_ED2E87
+0xed2e85: xor     esi, esi
+0xed2e87: push    eax; string
+0xed2e88: call    WindowsDeleteString
+0xed2e8d: mov     eax, esi
+0xed2e8f: mov     ecx, [ebp+var_C]
+0xed2e92: mov     large fs:0, ecx
+0xed2e99: pop     ecx
+0xed2e9a: pop     esi
+0xed2e9b: mov     ecx, [ebp+var_10]
+0xed2e9e: xor     ecx, ebp; StackCookie
+0xed2ea0: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xed2ea5: mov     esp, ebp
+0xed2ea7: pop     ebp
+0xed2ea8: retn
+0xed2ea9: align 10h
+0xed2eb0: push    ebp
+0xed2eb1: mov     ebp, esp
+0xed2eb3: push    0FFFFFFFFh
+0xed2eb5: push    offset SEH_8F2EB0
+0xed2eba: mov     eax, large fs:0
+0xed2ec0: push    eax
+0xed2ec1: push    ecx
+0xed2ec2: push    esi
+0xed2ec3: push    edi
+0xed2ec4: mov     eax, ___security_cookie
+0xed2ec9: xor     eax, ebp
+0xed2ecb: push    eax
+0xed2ecc: lea     eax, [ebp+var_C]
+0xed2ecf: mov     large fs:0, eax
+0xed2ed5: mov     esi, edx
+0xed2ed7: mov     edi, ecx
+0xed2ed9: cmp     esi, [edi]
+0xed2edb: jz      short loc_ED2F28
+0xed2edd: test    esi, esi
+0xed2edf: jz      short loc_ED2F1A
+0xed2ee1: mov     al, [esi+28h]
+0xed2ee4: test    al, al
+0xed2ee6: jz      short loc_ED2F14
+0xed2ee8: push    48h ; 'H'
+0xed2eea: call    ds:__imp_?Allocate@Heap@Details@Platform@@SAPAXI@Z; vccorlib110
+==========================================================================================
+DISASM 0xa318c0..0xa3199c
+0xa318c0: push    ebp
+0xa318c1: mov     ebp, esp
+0xa318c3: push    0FFFFFFFFh
+0xa318c5: push    offset SEH_78C8A0
+0xa318ca: mov     eax, large fs:0
+0xa318d0: push    eax
+0xa318d1: sub     esp, 0Ch
+0xa318d4: mov     eax, ___security_cookie
+0xa318d9: xor     eax, ebp
+0xa318db: mov     [ebp+var_10], eax
+0xa318de: push    esi
+0xa318df: push    eax
+0xa318e0: lea     eax, [ebp+var_C]
+0xa318e3: mov     large fs:0, eax
+0xa318e9: mov     ecx, [ebp+arg_0]
+0xa318ec: mov     [ebp+string], 0
+0xa318f3: lea     edx, [ebp+string]
+0xa318f6: mov     [ebp+var_4], 0
+0xa318fd: mov     eax, [ecx]
+0xa318ff: push    edx
+0xa31900: push    ecx
+0xa31901: call    dword ptr [eax+18h]
+0xa31904: test    eax, eax
+0xa31906: jns     short loc_A3190E
+0xa31908: push    eax
+0xa31909: call    loc_9E1460
+0xa3190e: mov     eax, [ebp+string]
+0xa31911: test    eax, eax
+0xa31913: jz      short loc_A31931
+0xa31915: lea     ecx, [ebp+newString]
+0xa31918: push    ecx; newString
+0xa31919: push    eax; string
+0xa3191a: call    WindowsDuplicateString
+0xa3191f: test    eax, eax
+0xa31921: jns     short loc_A31929
+0xa31923: push    eax
+0xa31924: call    loc_9E1460
+0xa31929: mov     esi, [ebp+newString]
+0xa3192c: mov     eax, [ebp+string]
+0xa3192f: jmp     short loc_A31933
+0xa31931: xor     esi, esi
+0xa31933: push    eax; string
+0xa31934: call    WindowsDeleteString
+0xa31939: mov     eax, esi
+0xa3193b: mov     ecx, [ebp+var_C]
+0xa3193e: mov     large fs:0, ecx
+0xa31945: pop     ecx
+0xa31946: pop     esi
+0xa31947: mov     ecx, [ebp+var_10]
+0xa3194a: xor     ecx, ebp; StackCookie
+0xa3194c: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xa31951: mov     esp, ebp
+0xa31953: pop     ebp
+0xa31954: retn
+0xa31955: align 10h
+0xa31960: push    ebp
+0xa31961: mov     ebp, esp
+0xa31963: push    0FFFFFFFFh
+0xa31965: push    offset SEH_9AE410
+0xa3196a: mov     eax, large fs:0
+0xa31970: push    eax
+0xa31971: sub     esp, 8
+0xa31974: mov     eax, ___security_cookie
+0xa31979: xor     eax, ebp
+0xa3197b: mov     [ebp+var_10], eax
+0xa3197e: push    esi
+0xa3197f: push    eax
+0xa31980: lea     eax, [ebp+var_C]
+0xa31983: mov     large fs:0, eax
+0xa31989: mov     ecx, [ebp+arg_0]
+0xa3198c: mov     [ebp+var_14], 0
+0xa31993: lea     edx, [ebp+var_14]
+0xa31996: push    edx
+0xa31997: push    [ebp+arg_4]
+0xa3199a: mov     [ebp+var_4], 0
