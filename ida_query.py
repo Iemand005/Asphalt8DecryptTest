@@ -51,7 +51,7 @@ for item in q.get("decompile", []):
 
 for i in range(ida_segment.get_segm_qty()):
     seg = ida_segment.getnseg(i)
-    w("SEG %s %s..%s" % (seg.name, hex(seg.start_ea), hex(seg.end_ea)))
+    w("SEG %r %s..%s" % (seg.name, hex(seg.start_ea), hex(seg.end_ea)))
 
 for item in q.get("disasm", []):
     ea = ea_of(item)

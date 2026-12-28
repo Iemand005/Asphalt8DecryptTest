@@ -1,4 +1,5 @@
 {
-  "decompile": ["0xa2e7d0", "0xa31670", "0xa31790", "0xa31820", "0xd96610", "0xed1df0", "0xb8ab10", "0xd51500", "0xb8a3a0"],
-  "strings_like": ["passwordvault", "passwordcredential", "resource", "username", "retrieve", "windows.security.credentials", "hardwareidentification", "getpackageuniqueid", "asphalt", "gluid", "_gaia"]
+  "disasm": ["0xd97f20"],
+  "disasm_len": 16,
+  "scan_text": ["0A0h"]
 }
