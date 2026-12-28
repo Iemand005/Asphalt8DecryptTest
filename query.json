@@ -1,5 +1,6 @@
 {
-  "decompile": ["0xb89db0", "0xb7c310", "0xd97050", "0xd97140", "0xd92340", "0xd91600"],
-  "xrefs_to": ["0xd97050", "0xd97140", "0xd92340", "0xd91600", "0xe0d0e0"],
-  "strings_like": ["passwordvault", "vault", "gluid", "encryption", "xtea", "key"]
+  "decompile": ["0xd971e0", "0xd97ca0", "0xe0d0e0", "0xe0d140", "0xe0d1f0", "0xd96610", "0xd51500", "0xa2e7d0"],
+  "xrefs_to": ["0x12a3838", "0x12a38a4", "0x127c3dc", "0x1261e4c", "0x1262530", "0x13c5d68", "0x13c65ac"],
+  "disasm": ["0xb8ab10"],
+  "disasm_len": 128
 }
