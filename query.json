@@ -1,4 +1,3 @@
 {
-  "disasm": ["0xd97440", "0xd97f00"],
-  "disasm_len": 88
+  "scan_text": ["+0B0h", "+0A4h", "+0ACh"]
 }
