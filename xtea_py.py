@@ -26,14 +26,21 @@ def _ensure_key_words(k):
         raise ValueError(f"Key must be 16 bytes (4 uint32_t) or 4 uint32_t, got {len(k)} elements")
 
 
+def _uint32(v):
+    """Mask value to uint32_t range."""
+    return v & 0xFFFFFFFF
+
+
 def XTEA_EncryptBlock(v, k):
     """Encrypt 8 bytes (2 x uint32_t) with 32 rounds, delta 0x9E3779B9."""
     k = _ensure_key_words(k)
     v0, v1 = v
+    v0 = _uint32(v0)
+    v1 = _uint32(v1)
     sum_val = 0
     for _ in range(32):
-        v0 += ((v1 << 4) ^ (v1 >> 5)) + v1 ^ sum_val + k[sum_val & 3]
-        v1 += ((v0 << 4) ^ (v0 >> 5)) + v0 ^ sum_val + k[(sum_val >> 11) & 3]
+        v0 = _uint32(v0 + ((v1 << 4) ^ (v1 >> 5)) + v1 ^ sum_val + k[sum_val & 3])
+        v1 = _uint32(v1 + ((v0 << 4) ^ (v0 >> 5)) + v0 ^ sum_val + k[(sum_val >> 11) & 3])
         sum_val += 0x9E3779B9
     return [v0, v1]
 
@@ -42,10 +49,12 @@ def XTEA_DecryptBlock(v, k):
     """Decrypt 8 bytes (2 x uint32_t) with 32 rounds, delta 0x9E3779B9 (reverse)."""
     k = _ensure_key_words(k)
     v0, v1 = v
+    v0 = _uint32(v0)
+    v1 = _uint32(v1)
     sum_val = 0x9E3779B9 * 32  # = 0xC6EF3720
     for _ in range(32):
-        v1 -= ((v0 << 4) ^ (v0 >> 5)) + v0 ^ sum_val + k[(sum_val >> 11) & 3]
-        v0 -= ((v1 << 4) ^ (v1 >> 5)) + v1 ^ sum_val + k[sum_val & 3]
+        v1 = _uint32(v1 - (((v0 << 4) ^ (v0 >> 5)) + v0 ^ sum_val + k[(sum_val >> 11) & 3]))
+        v0 = _uint32(v0 - (((v1 << 4) ^ (v1 >> 5)) + v1 ^ sum_val + k[sum_val & 3]))
         sum_val -= 0x9E3779B9
     return [v0, v1]
 
