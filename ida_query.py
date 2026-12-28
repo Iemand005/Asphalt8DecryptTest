@@ -49,6 +49,13 @@ def dump_func(ea, maxlen=40000):
 for item in q.get("decompile", []):
     dump_func(ea_of(item))
 
+for item in q.get("decompile_names", []):
+    ea = idc.get_name_ea_simple(item)
+    if ea == idc.BADADDR or ea == 0:
+        w("NAME NOT FOUND %s" % item)
+    else:
+        dump_func(ea)
+
 for i in range(ida_segment.get_segm_qty()):
     seg = ida_segment.getnseg(i)
     w("SEG %r %s..%s" % (ida_segment.get_segm_name(seg), hex(seg.start_ea), hex(seg.end_ea)))
