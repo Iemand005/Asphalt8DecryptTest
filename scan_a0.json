@@ -1,0 +1,6236 @@
+[
+ [
+  "0x9eeb60",
+  "sub_9EEB60",
+  "0x9eebf5",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0x9f0400",
+  "sub_9F0400",
+  "0x9f05c6",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xa04f40",
+  "sub_A04F40",
+  "0xa05665",
+  "movss   xmm6, dword ptr [esi+0A0h]"
+ ],
+ [
+  "0xa07d10",
+  "sub_A07D10",
+  "0xa07ff8",
+  "mov     eax, [eax+0A0h]"
+ ],
+ [
+  "0xa08190",
+  "sub_A08190",
+  "0xa081f4",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xa08190",
+  "sub_A08190",
+  "0xa08567",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xa089c0",
+  "sub_A089C0",
+  "0xa08a29",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xa089c0",
+  "sub_A089C0",
+  "0xa08e14",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xa089c0",
+  "sub_A089C0",
+  "0xa0950c",
+  "mov     eax, [eax+0A0h]"
+ ],
+ [
+  "0xa1f0f0",
+  "sub_A1F0F0",
+  "0xa1f12f",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xa213d0",
+  "sub_A213D0",
+  "0xa21484",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xa21a80",
+  "Game::InitializeResources",
+  "0xa22bca",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xa287b0",
+  "sub_A287B0",
+  "0xa287ff",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xa30320",
+  "sub_A30320",
+  "0xa30396",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xa30b80",
+  "sub_A30B80",
+  "0xa30bf6",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xa30e00",
+  "sub_A30E00",
+  "0xa30e76",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xa31080",
+  "sub_A31080",
+  "0xa310a7",
+  "lea     edx, [ecx+0A0h]"
+ ],
+ [
+  "0xa32b80",
+  "sub_A32B80",
+  "0xa32c48",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xa344b0",
+  "sub_A344B0",
+  "0xa34526",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xa356f0",
+  "sub_A356F0",
+  "0xa35739",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xa37380",
+  "sub_A37380",
+  "0xa373c9",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xa37410",
+  "sub_A37410",
+  "0xa3744d",
+  "lea     edx, [esi+0A0h]"
+ ],
+ [
+  "0xa38e60",
+  "sub_A38E60",
+  "0xa38eb3",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xa38ef0",
+  "sub_A38EF0",
+  "0xa38f50",
+  "lea     edx, [esi+0A0h]"
+ ],
+ [
+  "0xa38fe0",
+  "sub_A38FE0",
+  "0xa39033",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xa39070",
+  "sub_A39070",
+  "0xa390e7",
+  "lea     edx, [esi+0A0h]"
+ ],
+ [
+  "0xa3dc90",
+  "sub_A3DC90",
+  "0xa3dd3c",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xa3ddb0",
+  "sub_A3DDB0",
+  "0xa3de52",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xa3de90",
+  "sub_A3DE90",
+  "0xa3df3c",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xa3df90",
+  "sub_A3DF90",
+  "0xa3e03c",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xa3e180",
+  "sub_A3E180",
+  "0xa3e22c",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xa3e3c0",
+  "sub_A3E3C0",
+  "0xa3e40e",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xa3e610",
+  "sub_A3E610",
+  "0xa3e68d",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xa3e8d0",
+  "sub_A3E8D0",
+  "0xa3e961",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xa3e980",
+  "sub_A3E980",
+  "0xa3f168",
+  "mov     [edi+0A0h], eax"
+ ],
+ [
+  "0xa400f0",
+  "sub_A400F0",
+  "0xa405ac",
+  "mov     ebx, [esi+0A0h]"
+ ],
+ [
+  "0xa41b60",
+  "sub_A41B60",
+  "0xa41ba8",
+  "mov     ecx, [edi+0A0h]"
+ ],
+ [
+  "0xa41b60",
+  "sub_A41B60",
+  "0xa41bae",
+  "push    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xa42260",
+  "sub_A42260",
+  "0xa4250e",
+  "mov     ecx, [ebx+0A0h]"
+ ],
+ [
+  "0xa429f0",
+  "sub_A429F0",
+  "0xa42ae3",
+  "movss   xmm2, dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xa497e0",
+  "sub_A497E0",
+  "0xa498c2",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xa497e0",
+  "sub_A497E0",
+  "0xa498fe",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xa4ca50",
+  "GS_AboutScreen::SetupThings",
+  "0xa4ca8f",
+  "mov     esi, [edi+0A0h]"
+ ],
+ [
+  "0xa51650",
+  "sub_A51650",
+  "0xa5166e",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xa53630",
+  "sub_A53630",
+  "0xa53a39",
+  "mov     eax, [edi+0A0h]"
+ ],
+ [
+  "0xa54590",
+  "sub_A54590",
+  "0xa54e86",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xa584c0",
+  "sub_A584C0",
+  "0xa5875b",
+  "cmp     dword ptr [eax+0A0h], 0"
+ ],
+ [
+  "0xa5a100",
+  "sub_A5A100",
+  "0xa5a3ef",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xa5b110",
+  "IAPSeasonPagesUI",
+  "0xa5b188",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xa5e110",
+  "sub_A5E110",
+  "0xa5e17a",
+  "mov     byte ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xa5f0b0",
+  "sub_A5F0B0",
+  "0xa5f0db",
+  "mov     [esi+0A0h], al"
+ ],
+ [
+  "0xa5f460",
+  "sub_A5F460",
+  "0xa5fc92",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xa63e50",
+  "sub_A63E50",
+  "0xa63fc7",
+  "mov     al, [edi+0A0h]"
+ ],
+ [
+  "0xa63e50",
+  "sub_A63E50",
+  "0xa63fcd",
+  "mov     [esi+0A0h], al"
+ ],
+ [
+  "0xa68b4e",
+  "sub_A68B4E",
+  "0xa68b51",
+  "jmp     dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xa6dea0",
+  "sub_A6DEA0",
+  "0xa6e300",
+  "mov     eax, [eax+0A0h]"
+ ],
+ [
+  "0xa715d0",
+  "sub_A715D0",
+  "0xa7163d",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xa71f50",
+  "sub_A71F50",
+  "0xa71f9d",
+  "ucomiss xmm0, dword ptr [esi+0A0h]"
+ ],
+ [
+  "0xa73510",
+  "sub_A73510",
+  "0xa74aa0",
+  "mov     eax, [eax+0A0h]"
+ ],
+ [
+  "0xa81970",
+  "sub_A81970",
+  "0xa81a2a",
+  "call    dword ptr [edx+0A0h]"
+ ],
+ [
+  "0xa84120",
+  "sub_A84120",
+  "0xa8418a",
+  "mov     dword ptr [esi+0A0h], 3F800000h"
+ ],
+ [
+  "0xa84920",
+  "sub_A84920",
+  "0xa8498b",
+  "movss   xmm0, dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xa8c480",
+  "sub_A8C480",
+  "0xa8c4bc",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xa8c5a0",
+  "sub_A8C5A0",
+  "0xa8c6cf",
+  "mov     edi, [esi+0A0h]"
+ ],
+ [
+  "0xa8c820",
+  "sub_A8C820",
+  "0xa8d06a",
+  "mov     edi, [esi+0A0h]"
+ ],
+ [
+  "0xa8c820",
+  "sub_A8C820",
+  "0xa8d070",
+  "mov     [esi+0A0h], edx"
+ ],
+ [
+  "0xa8efa0",
+  "sub_A8EFA0",
+  "0xa8f00a",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xa8f3a0",
+  "sub_A8F3A0",
+  "0xa8f598",
+  "mov     edi, [esi+0A0h]"
+ ],
+ [
+  "0xa90210",
+  "sub_A90210",
+  "0xa9047f",
+  "mov     edi, [esi+0A0h]"
+ ],
+ [
+  "0xa90210",
+  "sub_A90210",
+  "0xa90485",
+  "mov     [esi+0A0h], edx"
+ ],
+ [
+  "0xa92e20",
+  "sub_A92E20",
+  "0xa92e88",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xa93020",
+  "sub_A93020",
+  "0xa932cd",
+  "mov     edi, [esi+0A0h]"
+ ],
+ [
+  "0xa937c0",
+  "sub_A937C0",
+  "0xa93dd4",
+  "mov     edi, [esi+0A0h]"
+ ],
+ [
+  "0xa937c0",
+  "sub_A937C0",
+  "0xa93dda",
+  "mov     [esi+0A0h], edx"
+ ],
+ [
+  "0xa94530",
+  "sub_A94530",
+  "0xa94c12",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xa97480",
+  "sub_A97480",
+  "0xa974bc",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xa97550",
+  "sub_A97550",
+  "0xa975db",
+  "mov     esi, [edi+0A0h]"
+ ],
+ [
+  "0xa97eb0",
+  "sub_A97EB0",
+  "0xa9817e",
+  "mov     esi, [ebx+0A0h]"
+ ],
+ [
+  "0xa97eb0",
+  "sub_A97EB0",
+  "0xa98184",
+  "mov     [ebx+0A0h], edx"
+ ],
+ [
+  "0xa98a80",
+  "sub_A98A80",
+  "0xa98c75",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xa99880",
+  "sub_A99880",
+  "0xa99d93",
+  "cmp     dword ptr [eax+0A0h], 0"
+ ],
+ [
+  "0xaa1f70",
+  "sub_AA1F70",
+  "0xaa2039",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xaa4030",
+  "sub_AA4030",
+  "0xaa4218",
+  "mov     ecx, [edx+0A0h]"
+ ],
+ [
+  "0xaa5720",
+  "sub_AA5720",
+  "0xaa575c",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xaa5880",
+  "sub_AA5880",
+  "0xaa5a21",
+  "mov     edi, [esi+0A0h]"
+ ],
+ [
+  "0xaa5b90",
+  "sub_AA5B90",
+  "0xaa628f",
+  "mov     edi, [esi+0A0h]"
+ ],
+ [
+  "0xaa5b90",
+  "sub_AA5B90",
+  "0xaa6295",
+  "mov     [esi+0A0h], edx"
+ ],
+ [
+  "0xaa7a20",
+  "sub_AA7A20",
+  "0xaa7a80",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xaa99a0",
+  "sub_AA99A0",
+  "0xaa9c8b",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xaaaab0",
+  "sub_AAAAB0",
+  "0xaaac97",
+  "mov     eax, [edi+0A0h]"
+ ],
+ [
+  "0xaac1b0",
+  "sub_AAC1B0",
+  "0xaac1f8",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xaae690",
+  "sub_AAE690",
+  "0xaae798",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xaaf120",
+  "sub_AAF120",
+  "0xaaf611",
+  "mov     [ecx+0A0h], eax"
+ ],
+ [
+  "0xaaf900",
+  "sub_AAF900",
+  "0xaafa00",
+  "mov     eax, [ebx+0A0h]"
+ ],
+ [
+  "0xab0510",
+  "sub_AB0510",
+  "0xab09a7",
+  "mov     [esi+0A0h], ecx"
+ ],
+ [
+  "0xab2280",
+  "sub_AB2280",
+  "0xab2743",
+  "mov     ecx, [ebx+0A0h]"
+ ],
+ [
+  "0xabd5a0",
+  "sub_ABD5A0",
+  "0xabd60e",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xabd9e0",
+  "sub_ABD9E0",
+  "0xabdb42",
+  "mov     edi, [esi+0A0h]"
+ ],
+ [
+  "0xabdc00",
+  "sub_ABDC00",
+  "0xabdc44",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xac0140",
+  "sub_AC0140",
+  "0xac0197",
+  "mov     dword ptr [ebx+0A0h], 0"
+ ],
+ [
+  "0xac2990",
+  "MUltiplyaerLoadMenuNameIthink",
+  "0xac29d4",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xac2990",
+  "MUltiplyaerLoadMenuNameIthink",
+  "0xac2a1d",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xac2990",
+  "MUltiplyaerLoadMenuNameIthink",
+  "0xac2a6d",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xac2990",
+  "MUltiplyaerLoadMenuNameIthink",
+  "0xac2abb",
+  "mov     edx, [ecx+0A0h]"
+ ],
+ [
+  "0xacc320",
+  "sub_ACC320",
+  "0xacc348",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xacc520",
+  "sub_ACC520",
+  "0xacc52b",
+  "cmp     byte ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xacc520",
+  "sub_ACC520",
+  "0xacc54d",
+  "mov     byte ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xacc620",
+  "sub_ACC620",
+  "0xacc624",
+  "cmp     byte ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xacc620",
+  "sub_ACC620",
+  "0xacc62d",
+  "mov     byte ptr [ecx+0A0h], 1"
+ ],
+ [
+  "0xacde50",
+  "sub_ACDE50",
+  "0xacde75",
+  "mov     byte ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xacf610",
+  "sub_ACF610",
+  "0xacf65f",
+  "mov     byte ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xacfa60",
+  "sub_ACFA60",
+  "0xacfab9",
+  "mov     byte ptr [ebx+0A0h], 0"
+ ],
+ [
+  "0xad8450",
+  "sub_AD8450",
+  "0xad849b",
+  "mov     byte ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xae17d0",
+  "sub_AE17D0",
+  "0xae180c",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xae1910",
+  "sub_AE1910",
+  "0xae1a65",
+  "mov     edi, [esi+0A0h]"
+ ],
+ [
+  "0xae1ad0",
+  "sub_AE1AD0",
+  "0xae1da3",
+  "mov     eax, [edi+0A0h]"
+ ],
+ [
+  "0xae1e60",
+  "sub_AE1E60",
+  "0xae22fa",
+  "mov     edi, [esi+0A0h]"
+ ],
+ [
+  "0xae1e60",
+  "sub_AE1E60",
+  "0xae2300",
+  "mov     [esi+0A0h], edx"
+ ],
+ [
+  "0xae67b0",
+  "sub_AE67B0",
+  "0xae68cf",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xae6a40",
+  "sub_AE6A40",
+  "0xae6b5d",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xae6c90",
+  "sub_AE6C90",
+  "0xae6d6e",
+  "mov     edi, [esi+0A0h]"
+ ],
+ [
+  "0xae73e0",
+  "sub_AE73E0",
+  "0xae7fc6",
+  "mov     edi, [ebx+0A0h]"
+ ],
+ [
+  "0xae73e0",
+  "sub_AE73E0",
+  "0xae7fcc",
+  "mov     [ebx+0A0h], edx"
+ ],
+ [
+  "0xae9da0",
+  "sub_AE9DA0",
+  "0xaea03c",
+  "lea     eax, [edx+0A0h]"
+ ],
+ [
+  "0xae9da0",
+  "sub_AE9DA0",
+  "0xaea4bc",
+  "lea     eax, [edx+0A0h]"
+ ],
+ [
+  "0xaeb3c0",
+  "sub_AEB3C0",
+  "0xaeb41c",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xaf6ff0",
+  "MenuProfileCarTemplate",
+  "0xaf748a",
+  "mov     eax, [edi+0A0h]"
+ ],
+ [
+  "0xb038d0",
+  "sub_B038D0",
+  "0xb03941",
+  "mov     [esi+0A0h], eax"
+ ],
+ [
+  "0xb03b00",
+  "sub_B03B00",
+  "0xb03d21",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xb04e20",
+  "sub_B04E20",
+  "0xb0587c",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xb06780",
+  "sub_B06780",
+  "0xb07acd",
+  "mov     eax, [edx+0A0h]"
+ ],
+ [
+  "0xb06780",
+  "sub_B06780",
+  "0xb07f9f",
+  "mov     eax, [edx+0A0h]"
+ ],
+ [
+  "0xb09a20",
+  "sub_B09A20",
+  "0xb09a5c",
+  "lea     eax, [esi+0A0h]"
+ ],
+ [
+  "0xb09e60",
+  "sub_B09E60",
+  "0xb09e88",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xb0ed00",
+  "sub_B0ED00",
+  "0xb0fd85",
+  "mov     eax, [edx+0A0h]"
+ ],
+ [
+  "0xb0ed00",
+  "sub_B0ED00",
+  "0xb10304",
+  "mov     eax, [edx+0A0h]"
+ ],
+ [
+  "0xb10710",
+  "sub_B10710",
+  "0xb10eed",
+  "lea     eax, [edx+0A0h]"
+ ],
+ [
+  "0xb11060",
+  "sub_B11060",
+  "0xb113ec",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xb11780",
+  "sub_B11780",
+  "0xb11792",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xb132d0",
+  "sub_B132D0",
+  "0xb133cf",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xb13500",
+  "sub_B13500",
+  "0xb135e9",
+  "mov     edi, [esi+0A0h]"
+ ],
+ [
+  "0xb14f10",
+  "sub_B14F10",
+  "0xb15032",
+  "mov     esi, [edi+0A0h]"
+ ],
+ [
+  "0xb14f10",
+  "sub_B14F10",
+  "0xb15038",
+  "mov     [edi+0A0h], edx"
+ ],
+ [
+  "0xb159e0",
+  "sub_B159E0",
+  "0xb15a4b",
+  "mov     dword ptr [esi+0A0h], offset ??_7?$CarVisualEntity@VCarEntity@@@@6B@_0; const CarVisualEntity<CarEntity>::`vftable'"
+ ],
+ [
+  "0xb15b50",
+  "sub_B15B50",
+  "0xb15b99",
+  "mov     dword ptr [esi+0A0h], offset ??_7?$CarVisualEntity@VCarEntity@@@@6B@_0; const CarVisualEntity<CarEntity>::`vftable'"
+ ],
+ [
+  "0xb20d00",
+  "sub_B20D00",
+  "0xb214f5",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xb33690",
+  "sub_B33690",
+  "0xb3422a",
+  "mov     eax, [eax+0A0h]"
+ ],
+ [
+  "0xb33690",
+  "sub_B33690",
+  "0xb34584",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xb33690",
+  "sub_B33690",
+  "0xb34823",
+  "mov     eax, [edi+0A0h]"
+ ],
+ [
+  "0xb350f0",
+  "sub_B350F0",
+  "0xb3601a",
+  "call    dword ptr [edx+0A0h]"
+ ],
+ [
+  "0xb38180",
+  "sub_B38180",
+  "0xb3854a",
+  "call    dword ptr [edx+0A0h]"
+ ],
+ [
+  "0xb38180",
+  "sub_B38180",
+  "0xb38751",
+  "lea     edx, [eax+0A0h]"
+ ],
+ [
+  "0xb38e40",
+  "sub_B38E40",
+  "0xb39210",
+  "call    dword ptr [edx+0A0h]"
+ ],
+ [
+  "0xb38e40",
+  "sub_B38E40",
+  "0xb39420",
+  "lea     edx, [eax+0A0h]"
+ ],
+ [
+  "0xb39da0",
+  "sub_B39DA0",
+  "0xb3a310",
+  "call    dword ptr [edx+0A0h]"
+ ],
+ [
+  "0xb39da0",
+  "sub_B39DA0",
+  "0xb3a74f",
+  "mov     eax, [eax+0A0h]"
+ ],
+ [
+  "0xb39da0",
+  "sub_B39DA0",
+  "0xb3ab1f",
+  "mov     eax, [eax+0A0h]"
+ ],
+ [
+  "0xb3af60",
+  "sub_B3AF60",
+  "0xb3b32a",
+  "call    dword ptr [edx+0A0h]"
+ ],
+ [
+  "0xb3af60",
+  "sub_B3AF60",
+  "0xb3b534",
+  "lea     edx, [eax+0A0h]"
+ ],
+ [
+  "0xb3bbe0",
+  "sub_B3BBE0",
+  "0xb3bf9a",
+  "call    dword ptr [edx+0A0h]"
+ ],
+ [
+  "0xb3bbe0",
+  "sub_B3BBE0",
+  "0xb3c1aa",
+  "lea     edx, [eax+0A0h]"
+ ],
+ [
+  "0xb3c920",
+  "sub_B3C920",
+  "0xb3ccda",
+  "call    dword ptr [edx+0A0h]"
+ ],
+ [
+  "0xb3c920",
+  "sub_B3C920",
+  "0xb3ceea",
+  "lea     edx, [eax+0A0h]"
+ ],
+ [
+  "0xb40ab0",
+  "sub_B40AB0",
+  "0xb41412",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xb56d20",
+  "sub_B56D20",
+  "0xb56de2",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xb56d20",
+  "sub_B56D20",
+  "0xb56e87",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xb56d20",
+  "sub_B56D20",
+  "0xb56f52",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xb56d20",
+  "sub_B56D20",
+  "0xb56ff7",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xb56d20",
+  "sub_B56D20",
+  "0xb570c2",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xb56d20",
+  "sub_B56D20",
+  "0xb5716c",
+  "mov     edx, [ecx+0A0h]"
+ ],
+ [
+  "0xb5e900",
+  "sub_B5E900",
+  "0xb5ea15",
+  "mov     esi, [edi+0A0h]"
+ ],
+ [
+  "0xb5e900",
+  "sub_B5E900",
+  "0xb5ebc8",
+  "mov     eax, [edi+0A0h]"
+ ],
+ [
+  "0xb5fdf0",
+  "sub_B5FDF0",
+  "0xb605b8",
+  "mov     esi, [esi+0A0h]"
+ ],
+ [
+  "0xb608e0",
+  "sub_B608E0",
+  "0xb60954",
+  "mov     esi, [esi+0A0h]"
+ ],
+ [
+  "0xb64f60",
+  "sub_B64F60",
+  "0xb65034",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xb64f60",
+  "sub_B64F60",
+  "0xb65142",
+  "mov     ecx, [edi+0A0h]"
+ ],
+ [
+  "0xb64f60",
+  "sub_B64F60",
+  "0xb651ce",
+  "mov     ecx, [edi+0A0h]"
+ ],
+ [
+  "0xb64f60",
+  "sub_B64F60",
+  "0xb651f0",
+  "mov     ecx, [edi+0A0h]"
+ ],
+ [
+  "0xb64f60",
+  "sub_B64F60",
+  "0xb65215",
+  "mov     edx, [edi+0A0h]"
+ ],
+ [
+  "0xb64f60",
+  "sub_B64F60",
+  "0xb65257",
+  "add     dword ptr [edi+0A0h], 0FFFFFFE8h"
+ ],
+ [
+  "0xb64f60",
+  "sub_B64F60",
+  "0xb6546a",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xb67870",
+  "sub_B67870",
+  "0xb6793a",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xb6cbe0",
+  "sub_B6CBE0",
+  "0xb6cdf6",
+  "mov     dword ptr [edi+0A0h], 0FFFFFFFFh"
+ ],
+ [
+  "0xb6e180",
+  "sub_B6E180",
+  "0xb6e277",
+  "mov     dword ptr [esi+0A0h], 0FFFFFFFFh"
+ ],
+ [
+  "0xb7aef0",
+  "sub_B7AEF0",
+  "0xb7afac",
+  "mov     eax, [edx+0A0h]"
+ ],
+ [
+  "0xb8c080",
+  "sub_B8C080",
+  "0xb8c2a2",
+  "mov     al, [edi+0A0h]"
+ ],
+ [
+  "0xb8c080",
+  "sub_B8C080",
+  "0xb8c2a8",
+  "mov     [esi+0A0h], al"
+ ],
+ [
+  "0xb95c60",
+  "sub_B95C60",
+  "0xb95d97",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xb95e50",
+  "sub_B95E50",
+  "0xb95f3f",
+  "mov     edi, [ebx+0A0h]"
+ ],
+ [
+  "0xb95fc0",
+  "sub_B95FC0",
+  "0xb96042",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xb95fc0",
+  "sub_B95FC0",
+  "0xb9604d",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xb960b0",
+  "sub_B960B0",
+  "0xb97a62",
+  "mov     eax, [edi+0A0h]"
+ ],
+ [
+  "0xb960b0",
+  "sub_B960B0",
+  "0xb97ae2",
+  "mov     eax, [edi+0A0h]"
+ ],
+ [
+  "0xb97c00",
+  "sub_B97C00",
+  "0xb9804d",
+  "mov     esi, [edi+0A0h]"
+ ],
+ [
+  "0xb97c00",
+  "sub_B97C00",
+  "0xb980e9",
+  "mov     [edi+0A0h], esi"
+ ],
+ [
+  "0xb97c00",
+  "sub_B97C00",
+  "0xb980f8",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xb9d8b0",
+  "sub_B9D8B0",
+  "0xb9d9d8",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xba5bf0",
+  "sub_BA5BF0",
+  "0xba5f9c",
+  "mov     [ecx+0A0h], eax"
+ ],
+ [
+  "0xbb1c50",
+  "sub_BB1C50",
+  "0xbb1cb7",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xbb1d50",
+  "sub_BB1D50",
+  "0xbb2654",
+  "movss   dword ptr [edi+0A0h], xmm0"
+ ],
+ [
+  "0xbb3570",
+  "sub_BB3570",
+  "0xbb3621",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xbb3790",
+  "sub_BB3790",
+  "0xbb37ee",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xbb3870",
+  "sub_BB3870",
+  "0xbb392e",
+  "mov     ecx, [edi+0A0h]"
+ ],
+ [
+  "0xbb3870",
+  "sub_BB3870",
+  "0xbb3934",
+  "mov     [edi+0A0h], eax"
+ ],
+ [
+  "0xbb75e0",
+  "sub_BB75E0",
+  "0xbb7622",
+  "mov     dword ptr [esi+0A0h], offset ??_7CarEntity@@6B@_1; const CarEntity::`vftable'"
+ ],
+ [
+  "0xbb7ab0",
+  "sub_BB7AB0",
+  "0xbb7b02",
+  "mov     dword ptr [esi+0A0h], offset ??_7CarEntity@@6B@_1; const CarEntity::`vftable'"
+ ],
+ [
+  "0xbb8060",
+  "sub_BB8060",
+  "0xbb8b77",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xbb9150",
+  "sub_BB9150",
+  "0xbb9171",
+  "mov     ecx, [edx+0A0h]"
+ ],
+ [
+  "0xbb9ed0",
+  "sub_BB9ED0",
+  "0xbb9f47",
+  "movss   xmm0, dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xbbab20",
+  "sub_BBAB20",
+  "0xbbac09",
+  "mov     eax, [eax+0A0h]"
+ ],
+ [
+  "0xbbacb0",
+  "sub_BBACB0",
+  "0xbbb046",
+  "mov     eax, [eax+0A0h]"
+ ],
+ [
+  "0xbc35d0",
+  "sub_BC35D0",
+  "0xbc3681",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xbc3880",
+  "sub_BC3880",
+  "0xbc3d68",
+  "movss   dword ptr [esi+0A0h], xmm1"
+ ],
+ [
+  "0xbc4190",
+  "sub_BC4190",
+  "0xbc445d",
+  "mov     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xbc4190",
+  "sub_BC4190",
+  "0xbc4573",
+  "movss   xmm2, dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xbc7500",
+  "sub_BC7500",
+  "0xbc7953",
+  "fld     dword ptr [ebx+0A0h]"
+ ],
+ [
+  "0xbcabb0",
+  "sub_BCABB0",
+  "0xbcac61",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xbcb830",
+  "sub_BCB830",
+  "0xbcb86d",
+  "cmp     eax, [esi+0A0h]"
+ ],
+ [
+  "0xbcc890",
+  "sub_BCC890",
+  "0xbccaa1",
+  "mov     dword ptr [eax+0A0h], 3F800000h"
+ ],
+ [
+  "0xbccec0",
+  "sub_BCCEC0",
+  "0xbcd09e",
+  "mov     [ecx+0A0h], eax"
+ ],
+ [
+  "0xbd0850",
+  "sub_BD0850",
+  "0xbd0abc",
+  "mov     [ebx+0A0h], eax"
+ ],
+ [
+  "0xbd7d10",
+  "sub_BD7D10",
+  "0xbd7e74",
+  "movss   xmm0, dword ptr [ebx+0A0h]"
+ ],
+ [
+  "0xbd9450",
+  "sub_BD9450",
+  "0xbd946a",
+  "mov     dword ptr [esi+0A0h], 0FFFFF448h"
+ ],
+ [
+  "0xbdad50",
+  "sub_BDAD50",
+  "0xbdb053",
+  "mov     [esi+0A0h], al"
+ ],
+ [
+  "0xbdbd00",
+  "sub_BDBD00",
+  "0xbdbd40",
+  "inc     dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xbdcb40",
+  "sub_BDCB40",
+  "0xbdcca3",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xbdcfc0",
+  "sub_BDCFC0",
+  "0xbdd062",
+  "mov     dword ptr [esi+0A0h], offset ??_7?$Observable@VRacerRespawnObserver@@@@6B@; const Observable<RacerRespawnObserver>::`vftable'"
+ ],
+ [
+  "0xbdcfc0",
+  "sub_BDCFC0",
+  "0xbdd0b1",
+  "mov     dword ptr [esi+0A0h], offset ??_7RacerEntity@@6B@_2; const RacerEntity::`vftable'"
+ ],
+ [
+  "0xbdd110",
+  "sub_BDD110",
+  "0xbdd13a",
+  "mov     dword ptr [esi+0A0h], offset ??_7?$Observable@VRacerRespawnObserver@@@@6B@; const Observable<RacerRespawnObserver>::`vftable'"
+ ],
+ [
+  "0xbe0460",
+  "sub_BE0460",
+  "0xbe0506",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xbe0670",
+  "sub_BE0670",
+  "0xbe08c9",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xbe0670",
+  "sub_BE0670",
+  "0xbe08e9",
+  "mov     [esi+0A0h], eax"
+ ],
+ [
+  "0xbe1400",
+  "sub_BE1400",
+  "0xbe18a7",
+  "movss   dword ptr [edi+0A0h], xmm0"
+ ],
+ [
+  "0xbe1ff0",
+  "sub_BE1FF0",
+  "0xbe2967",
+  "cmp     byte ptr [ebx+0A0h], 0"
+ ],
+ [
+  "0xbe1ff0",
+  "sub_BE1FF0",
+  "0xbe29fe",
+  "cmp     byte ptr [ebx+0A0h], 0"
+ ],
+ [
+  "0xbe1ff0",
+  "sub_BE1FF0",
+  "0xbe2a59",
+  "cmp     byte ptr [ebx+0A0h], 0"
+ ],
+ [
+  "0xbe1ff0",
+  "sub_BE1FF0",
+  "0xbe2b07",
+  "mov     esi, [eax+0A0h]"
+ ],
+ [
+  "0xbe4840",
+  "sub_BE4840",
+  "0xbe4925",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xbe4dd0",
+  "sub_BE4DD0",
+  "0xbe4df6",
+  "movss   xmm0, dword ptr [esi+0A0h]"
+ ],
+ [
+  "0xbe4eb0",
+  "sub_BE4EB0",
+  "0xbe51a8",
+  "lea     eax, [esi+0A0h]"
+ ],
+ [
+  "0xbe5f60",
+  "sub_BE5F60",
+  "0xbe628b",
+  "movss   dword ptr [esi+0A0h], xmm0"
+ ],
+ [
+  "0xbe6e00",
+  "sub_BE6E00",
+  "0xbe6e86",
+  "mov     eax, [edi+0A0h]"
+ ],
+ [
+  "0xbe6e00",
+  "sub_BE6E00",
+  "0xbe6e8c",
+  "mov     [esi+0A0h], eax"
+ ],
+ [
+  "0xbe73f0",
+  "sub_BE73F0",
+  "0xbe74bf",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xbe73f0",
+  "sub_BE73F0",
+  "0xbe74c5",
+  "mov     [edi+0A0h], eax"
+ ],
+ [
+  "0xbe7b90",
+  "sub_BE7B90",
+  "0xbe83b8",
+  "lea     eax, [edi+0A0h]"
+ ],
+ [
+  "0xbe7b90",
+  "sub_BE7B90",
+  "0xbe84c8",
+  "lea     eax, [edi+0A0h]"
+ ],
+ [
+  "0xbe8e90",
+  "sub_BE8E90",
+  "0xbe9116",
+  "movss   xmm1, dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xbe8e90",
+  "sub_BE8E90",
+  "0xbe9126",
+  "movss   xmm0, dword ptr [ecx+0A0h]"
+ ],
+ [
+  "0xbe8e90",
+  "sub_BE8E90",
+  "0xbe9142",
+  "movss   dword ptr [edi+0A0h], xmm0"
+ ],
+ [
+  "0xbec420",
+  "sub_BEC420",
+  "0xbec4db",
+  "mov     byte ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xbec5a0",
+  "sub_BEC5A0",
+  "0xbec922",
+  "lea     edi, [esi+0A0h]"
+ ],
+ [
+  "0xbee9d0",
+  "sub_BEE9D0",
+  "0xbeeaa3",
+  "mov     dword ptr [esi+0A0h], 1F4h"
+ ],
+ [
+  "0xbeec20",
+  "sub_BEEC20",
+  "0xbeee4c",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xbeec20",
+  "sub_BEEC20",
+  "0xbeee6d",
+  "mov     [esi+0A0h], ecx"
+ ],
+ [
+  "0xbeec20",
+  "sub_BEEC20",
+  "0xbeefd1",
+  "push    dword ptr [esi+0A0h]"
+ ],
+ [
+  "0xbef220",
+  "sub_BEF220",
+  "0xbef823",
+  "lea     ecx, [ebx+0A0h]"
+ ],
+ [
+  "0xbf0650",
+  "sub_BF0650",
+  "0xbf08f3",
+  "mov     esi, [esi+0A0h]"
+ ],
+ [
+  "0xbf0e80",
+  "sub_BF0E80",
+  "0xbf0f02",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xbf0f60",
+  "sub_BF0F60",
+  "0xbf0f84",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xbf0fd0",
+  "sub_BF0FD0",
+  "0xbf12fe",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xbf0fd0",
+  "sub_BF0FD0",
+  "0xbf1304",
+  "mov     [esi+0A0h], eax"
+ ],
+ [
+  "0xbf2c40",
+  "sub_BF2C40",
+  "0xbf2ed5",
+  "mov     eax, [edi+0A0h]"
+ ],
+ [
+  "0xbf2c40",
+  "sub_BF2C40",
+  "0xbf2ef1",
+  "mov     [edi+0A0h], eax"
+ ],
+ [
+  "0xbf38c0",
+  "sub_BF38C0",
+  "0xbf3bea",
+  "movss   dword ptr [ebx+0A0h], xmm0"
+ ],
+ [
+  "0xbf3de0",
+  "sub_BF3DE0",
+  "0xbf3eea",
+  "movss   xmm0, dword ptr [esi+0A0h]"
+ ],
+ [
+  "0xbf4040",
+  "sub_BF4040",
+  "0xbf4104",
+  "movss   dword ptr [esi+0A0h], xmm0"
+ ],
+ [
+  "0xbf5c20",
+  "sub_BF5C20",
+  "0xbf5c8e",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xbf5e80",
+  "sub_BF5E80",
+  "0xbf6044",
+  "movss   dword ptr [ebx+0A0h], xmm1"
+ ],
+ [
+  "0xbf8510",
+  "sub_BF8510",
+  "0xbf8585",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xbf89e0",
+  "sub_BF89E0",
+  "0xbf9171",
+  "mov     [ebx+0A0h], eax"
+ ],
+ [
+  "0xbfbb00",
+  "sub_BFBB00",
+  "0xbfbbd3",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xbfbdd0",
+  "sub_BFBDD0",
+  "0xbfbed3",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xbfc790",
+  "sub_BFC790",
+  "0xbfc8db",
+  "mov     [edi+0A0h], eax"
+ ],
+ [
+  "0xc00050",
+  "sub_C00050",
+  "0xc0016c",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xc003e0",
+  "sub_C003E0",
+  "0xc00673",
+  "movss   dword ptr [esi+0A0h], xmm0"
+ ],
+ [
+  "0xc05080",
+  "sub_C05080",
+  "0xc05131",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xc06b60",
+  "sub_C06B60",
+  "0xc06c15",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xc06d80",
+  "sub_C06D80",
+  "0xc06fa0",
+  "mov     [edi+0A0h], ecx"
+ ],
+ [
+  "0xc07010",
+  "sub_C07010",
+  "0xc07079",
+  "subss   xmm3, dword ptr [esi+0A0h]"
+ ],
+ [
+  "0xc07010",
+  "sub_C07010",
+  "0xc070bc",
+  "mov     [esi+0A0h], ecx"
+ ],
+ [
+  "0xc09cb0",
+  "sub_C09CB0",
+  "0xc09d05",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xc09d70",
+  "sub_C09D70",
+  "0xc09e7c",
+  "mov     [esi+0A0h], ecx"
+ ],
+ [
+  "0xc0a240",
+  "sub_C0A240",
+  "0xc0a2e7",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xc0a380",
+  "sub_C0A380",
+  "0xc0a41e",
+  "mov     edi, [esi+0A0h]"
+ ],
+ [
+  "0xc0afc0",
+  "sub_C0AFC0",
+  "0xc0b1d1",
+  "mov     esi, [esi+0A0h]"
+ ],
+ [
+  "0xc0afc0",
+  "sub_C0AFC0",
+  "0xc0b1d7",
+  "mov     [eax+0A0h], edx"
+ ],
+ [
+  "0xc0afc0",
+  "sub_C0AFC0",
+  "0xc0b248",
+  "movss   xmm3, dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xc0b3b0",
+  "sub_C0B3B0",
+  "0xc0b4aa",
+  "mov     word ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xc0c1f0",
+  "sub_C0C1F0",
+  "0xc0c412",
+  "movss   xmm1, dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xc0c1f0",
+  "sub_C0C1F0",
+  "0xc0c91e",
+  "mov     [edi+0A0h], ecx"
+ ],
+ [
+  "0xc0e4f0",
+  "sub_C0E4F0",
+  "0xc0e6bc",
+  "subss   xmm0, dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xc0e4f0",
+  "sub_C0E4F0",
+  "0xc0ec16",
+  "mov     [edx+0A0h], eax"
+ ],
+ [
+  "0xc0e4f0",
+  "sub_C0E4F0",
+  "0xc0edaa",
+  "addss   xmm0, dword ptr [esi+0A0h]"
+ ],
+ [
+  "0xc105c0",
+  "sub_C105C0",
+  "0xc106a8",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xc10c40",
+  "sub_C10C40",
+  "0xc10d29",
+  "mov     [ebx+0A0h], eax"
+ ],
+ [
+  "0xc13fd0",
+  "sub_C13FD0",
+  "0xc13fec",
+  "mov     ebx, [esi+0A0h]"
+ ],
+ [
+  "0xc16780",
+  "sub_C16780",
+  "0xc16856",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xc17d90",
+  "sub_C17D90",
+  "0xc1833d",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xc17d90",
+  "sub_C17D90",
+  "0xc183f4",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xc17d90",
+  "sub_C17D90",
+  "0xc184ab",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xc17d90",
+  "sub_C17D90",
+  "0xc18569",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xc17d90",
+  "sub_C17D90",
+  "0xc18611",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xc17d90",
+  "sub_C17D90",
+  "0xc186c4",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xc17d90",
+  "sub_C17D90",
+  "0xc18772",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xc1ad80",
+  "sub_C1AD80",
+  "0xc1ae18",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xc1af70",
+  "sub_C1AF70",
+  "0xc1af75",
+  "mov     edi, [esi+0A0h]"
+ ],
+ [
+  "0xc1af70",
+  "sub_C1AF70",
+  "0xc1afad",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xc1afe0",
+  "sub_C1AFE0",
+  "0xc1b2ca",
+  "mov     edi, [esi+0A0h]"
+ ],
+ [
+  "0xc1afe0",
+  "sub_C1AFE0",
+  "0xc1b36e",
+  "mov     [esi+0A0h], edi"
+ ],
+ [
+  "0xc1d500",
+  "sub_C1D500",
+  "0xc1d650",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xc1d500",
+  "sub_C1D500",
+  "0xc1d6b4",
+  "mov     [esi+0A0h], eax"
+ ],
+ [
+  "0xc1d500",
+  "sub_C1D500",
+  "0xc1d71f",
+  "mov     [esi+0A0h], eax"
+ ],
+ [
+  "0xc1d8a0",
+  "sub_C1D8A0",
+  "0xc1d8cc",
+  "lea     eax, [esi+0A0h]"
+ ],
+ [
+  "0xc1d950",
+  "sub_C1D950",
+  "0xc1d97c",
+  "lea     eax, [esi+0A0h]"
+ ],
+ [
+  "0xc1df20",
+  "sub_C1DF20",
+  "0xc1e142",
+  "mov     [edi+0A0h], eax"
+ ],
+ [
+  "0xc1df20",
+  "sub_C1DF20",
+  "0xc1e195",
+  "mov     [edi+0A0h], eax"
+ ],
+ [
+  "0xc1df20",
+  "sub_C1DF20",
+  "0xc1e1b4",
+  "mov     [edi+0A0h], eax"
+ ],
+ [
+  "0xc1df20",
+  "sub_C1DF20",
+  "0xc1e1f6",
+  "mov     [edi+0A0h], ecx"
+ ],
+ [
+  "0xc1df20",
+  "sub_C1DF20",
+  "0xc1e261",
+  "mov     eax, [edi+0A0h]"
+ ],
+ [
+  "0xc1df20",
+  "sub_C1DF20",
+  "0xc1e34a",
+  "mov     [edi+0A0h], ecx"
+ ],
+ [
+  "0xc1df20",
+  "sub_C1DF20",
+  "0xc1e437",
+  "movss   xmm6, dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xc1df20",
+  "sub_C1DF20",
+  "0xc1e60d",
+  "mov     eax, [edi+0A0h]"
+ ],
+ [
+  "0xc1e6c0",
+  "sub_C1E6C0",
+  "0xc1e6e7",
+  "lea     eax, [esi+0A0h]"
+ ],
+ [
+  "0xc1e770",
+  "sub_C1E770",
+  "0xc1e793",
+  "lea     eax, [esi+0A0h]"
+ ],
+ [
+  "0xc1e770",
+  "sub_C1E770",
+  "0xc1e81d",
+  "lea     eax, [esi+0A0h]"
+ ],
+ [
+  "0xc1e770",
+  "sub_C1E770",
+  "0xc1e965",
+  "lea     eax, [esi+0A0h]"
+ ],
+ [
+  "0xc1f5f0",
+  "sub_C1F5F0",
+  "0xc1f6ea",
+  "mov     dword ptr [edi+0A0h], offset ??_7CameraTargetForCrashCamera@@6B@; const CameraTargetForCrashCamera::`vftable'"
+ ],
+ [
+  "0xc1f5f0",
+  "sub_C1F5F0",
+  "0xc1f7d8",
+  "mov     dword ptr [ecx+0A0h], 3E800000h"
+ ],
+ [
+  "0xc1f800",
+  "sub_C1F800",
+  "0xc1f83a",
+  "mov     dword ptr [esi+0A0h], offset ??_7CameraTarget@@6B@; const CameraTarget::`vftable'"
+ ],
+ [
+  "0xc1fcd0",
+  "sub_C1FCD0",
+  "0xc200c4",
+  "lea     eax, [edi+0A0h]"
+ ],
+ [
+  "0xc22cf0",
+  "sub_C22CF0",
+  "0xc22db2",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xc22e10",
+  "sub_C22E10",
+  "0xc22eaa",
+  "mov     edi, [ebx+0A0h]"
+ ],
+ [
+  "0xc22e10",
+  "sub_C22E10",
+  "0xc230e1",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xc23520",
+  "sub_C23520",
+  "0xc23644",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xc23e00",
+  "sub_C23E00",
+  "0xc23e1a",
+  "mov     [edi+0A0h], esi"
+ ],
+ [
+  "0xc24050",
+  "sub_C24050",
+  "0xc240ae",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xc24050",
+  "sub_C24050",
+  "0xc24106",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xc24050",
+  "sub_C24050",
+  "0xc24110",
+  "cmp     edx, [edi+0A0h]"
+ ],
+ [
+  "0xc24050",
+  "sub_C24050",
+  "0xc24216",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xc24050",
+  "sub_C24050",
+  "0xc24248",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xc24050",
+  "sub_C24050",
+  "0xc24276",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xc24050",
+  "sub_C24050",
+  "0xc24283",
+  "cmp     ecx, [edi+0A0h]"
+ ],
+ [
+  "0xc24450",
+  "sub_C24450",
+  "0xc244c4",
+  "cmp     eax, [edi+0A0h]"
+ ],
+ [
+  "0xc24450",
+  "sub_C24450",
+  "0xc244d8",
+  "cmp     eax, [edi+0A0h]"
+ ],
+ [
+  "0xc24520",
+  "sub_C24520",
+  "0xc246ac",
+  "mov     ecx, [edi+0A0h]"
+ ],
+ [
+  "0xc24520",
+  "sub_C24520",
+  "0xc2472b",
+  "push    dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xc24520",
+  "sub_C24520",
+  "0xc24741",
+  "push    dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xc24520",
+  "sub_C24520",
+  "0xc247c0",
+  "mov     ecx, [edi+0A0h]"
+ ],
+ [
+  "0xc24850",
+  "sub_C24850",
+  "0xc2487e",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xc24850",
+  "sub_C24850",
+  "0xc24889",
+  "cmp     ecx, [edi+0A0h]"
+ ],
+ [
+  "0xc249b0",
+  "sub_C249B0",
+  "0xc249de",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xc249b0",
+  "sub_C249B0",
+  "0xc249e9",
+  "cmp     ecx, [edi+0A0h]"
+ ],
+ [
+  "0xc26110",
+  "sub_C26110",
+  "0xc26138",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xc26150",
+  "sub_C26150",
+  "0xc2615a",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xc26230",
+  "sub_C26230",
+  "0xc26258",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xc26270",
+  "sub_C26270",
+  "0xc26298",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xc27310",
+  "sub_C27310",
+  "0xc27414",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xc275e0",
+  "sub_C275E0",
+  "0xc27752",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xc27dd0",
+  "sub_C27DD0",
+  "0xc27f8c",
+  "mov     edi, [esi+0A0h]"
+ ],
+ [
+  "0xc28f90",
+  "sub_C28F90",
+  "0xc2907b",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xc2a9e0",
+  "sub_C2A9E0",
+  "0xc2ae8f",
+  "mov     edi, [esi+0A0h]"
+ ],
+ [
+  "0xc2a9e0",
+  "sub_C2A9E0",
+  "0xc2ae95",
+  "mov     [esi+0A0h], edx"
+ ],
+ [
+  "0xc2fc30",
+  "sub_C2FC30",
+  "0xc2fc9d",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xc30e10",
+  "sub_C30E10",
+  "0xc30e7d",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xc31650",
+  "sub_C31650",
+  "0xc3168e",
+  "mov     word ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xc31ad0",
+  "sub_C31AD0",
+  "0xc31d08",
+  "cmp     byte ptr [ebx+0A0h], 0"
+ ],
+ [
+  "0xc31ad0",
+  "sub_C31AD0",
+  "0xc31d62",
+  "mov     byte ptr [ebx+0A0h], 0"
+ ],
+ [
+  "0xc31ad0",
+  "sub_C31AD0",
+  "0xc31eb6",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xc31ad0",
+  "sub_C31AD0",
+  "0xc3212a",
+  "cmp     byte ptr [ebx+0A0h], 0"
+ ],
+ [
+  "0xc31ad0",
+  "sub_C31AD0",
+  "0xc3218a",
+  "mov     byte ptr [ebx+0A0h], 0"
+ ],
+ [
+  "0xc31ad0",
+  "sub_C31AD0",
+  "0xc3223d",
+  "cmp     byte ptr [ebx+0A0h], 0"
+ ],
+ [
+  "0xc31ad0",
+  "sub_C31AD0",
+  "0xc32294",
+  "mov     byte ptr [ebx+0A0h], 0"
+ ],
+ [
+  "0xc31ad0",
+  "sub_C31AD0",
+  "0xc322fd",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xc32cb0",
+  "sub_C32CB0",
+  "0xc32ce7",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xc32ee0",
+  "sub_C32EE0",
+  "0xc32f17",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xc33e50",
+  "sub_C33E50",
+  "0xc33ebd",
+  "mov     [esi+0A0h], eax"
+ ],
+ [
+  "0xc33ff0",
+  "sub_C33FF0",
+  "0xc340a8",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xc33ff0",
+  "sub_C33FF0",
+  "0xc34528",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xc345a0",
+  "sub_C345A0",
+  "0xc3465e",
+  "cmp     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xc345a0",
+  "sub_C345A0",
+  "0xc3483b",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xc345a0",
+  "sub_C345A0",
+  "0xc34892",
+  "push    dword ptr [esi+0A0h]"
+ ],
+ [
+  "0xc34b60",
+  "sub_C34B60",
+  "0xc34b97",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xc34d30",
+  "sub_C34D30",
+  "0xc34d67",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xc383f0",
+  "sub_C383F0",
+  "0xc3841f",
+  "lea     ecx, [ebx+0A0h]"
+ ],
+ [
+  "0xc53dd0",
+  "sub_C53DD0",
+  "0xc53e0e",
+  "mov     word ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xc547b0",
+  "sub_C547B0",
+  "0xc547e9",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xc547b0",
+  "sub_C547B0",
+  "0xc54836",
+  "call    dword ptr [edx+0A0h]"
+ ],
+ [
+  "0xc54870",
+  "sub_C54870",
+  "0xc548c6",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xc54870",
+  "sub_C54870",
+  "0xc5494b",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xc54870",
+  "sub_C54870",
+  "0xc549ee",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xc54d70",
+  "sub_C54D70",
+  "0xc54de8",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xc55790",
+  "sub_C55790",
+  "0xc55868",
+  "cmp     byte ptr [ebx+0A0h], 0"
+ ],
+ [
+  "0xc55790",
+  "sub_C55790",
+  "0xc558c4",
+  "mov     byte ptr [ebx+0A0h], 0"
+ ],
+ [
+  "0xc56310",
+  "sub_C56310",
+  "0xc5631a",
+  "mov     edx, [ecx+0A0h]"
+ ],
+ [
+  "0xc56350",
+  "sub_C56350",
+  "0xc5635a",
+  "mov     edx, [ecx+0A0h]"
+ ],
+ [
+  "0xc563a0",
+  "sub_C563A0",
+  "0xc563c6",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xc56430",
+  "sub_C56430",
+  "0xc56456",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xc5f810",
+  "sub_C5F810",
+  "0xc5f87b",
+  "mov     dword ptr [esi+0A0h], offset ??_7?$CarVisualEntity@VGhostCarEntity@@@@6B@; const CarVisualEntity<GhostCarEntity>::`vftable'"
+ ],
+ [
+  "0xc5f980",
+  "sub_C5F980",
+  "0xc5f9c9",
+  "mov     dword ptr [esi+0A0h], offset ??_7?$CarVisualEntity@VGhostCarEntity@@@@6B@; const CarVisualEntity<GhostCarEntity>::`vftable'"
+ ],
+ [
+  "0xc604d0",
+  "sub_C604D0",
+  "0xc6053b",
+  "mov     dword ptr [esi+0A0h], offset ??_7?$CarVisualEntity@VGhostRecorderCarEntity@@@@6B@_1; const CarVisualEntity<GhostRecorderCarEntity>::`vftable'"
+ ],
+ [
+  "0xc60650",
+  "sub_C60650",
+  "0xc60699",
+  "mov     dword ptr [esi+0A0h], offset ??_7?$CarVisualEntity@VGhostRecorderCarEntity@@@@6B@_1; const CarVisualEntity<GhostRecorderCarEntity>::`vftable'"
+ ],
+ [
+  "0xc615d0",
+  "sub_C615D0",
+  "0xc61653",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xc621d0",
+  "sub_C621D0",
+  "0xc6275b",
+  "mov     eax, [eax+0A0h]"
+ ],
+ [
+  "0xc63160",
+  "sub_C63160",
+  "0xc631e3",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xc63c80",
+  "sub_C63C80",
+  "0xc6420b",
+  "mov     eax, [eax+0A0h]"
+ ],
+ [
+  "0xc64d20",
+  "sub_C64D20",
+  "0xc64d7d",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xc66310",
+  "sub_C66310",
+  "0xc663a0",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xc684b0",
+  "sub_C684B0",
+  "0xc68abd",
+  "mov     eax, [eax+0A0h]"
+ ],
+ [
+  "0xc6bed0",
+  "sub_C6BED0",
+  "0xc6bf53",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xc6ca30",
+  "sub_C6CA30",
+  "0xc6ce9a",
+  "mov     eax, [eax+0A0h]"
+ ],
+ [
+  "0xc6d560",
+  "sub_C6D560",
+  "0xc6d5e3",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xc6e0c0",
+  "sub_C6E0C0",
+  "0xc6e52a",
+  "mov     eax, [eax+0A0h]"
+ ],
+ [
+  "0xc6ee20",
+  "sub_C6EE20",
+  "0xc6ee7d",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xc6fa70",
+  "sub_C6FA70",
+  "0xc6fb00",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xc70bd0",
+  "sub_C70BD0",
+  "0xc71154",
+  "mov     eax, [eax+0A0h]"
+ ],
+ [
+  "0xc73880",
+  "sub_C73880",
+  "0xc73899",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xc73900",
+  "sub_C73900",
+  "0xc73a28",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xc74a90",
+  "sub_C74A90",
+  "0xc74b13",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xc755f0",
+  "sub_C755F0",
+  "0xc75a57",
+  "mov     eax, [eax+0A0h]"
+ ],
+ [
+  "0xc76a90",
+  "sub_C76A90",
+  "0xc776ff",
+  "mov     eax, [edi+0A0h]"
+ ],
+ [
+  "0xc76a90",
+  "sub_C76A90",
+  "0xc77735",
+  "mov     ebx, [edi+0A0h]"
+ ],
+ [
+  "0xc76a90",
+  "sub_C76A90",
+  "0xc7777d",
+  "mov     eax, [edi+0A0h]"
+ ],
+ [
+  "0xc76a90",
+  "sub_C76A90",
+  "0xc777d8",
+  "mov     ebx, [edi+0A0h]"
+ ],
+ [
+  "0xc79a50",
+  "sub_C79A50",
+  "0xc79ad3",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xc7a5b0",
+  "sub_C7A5B0",
+  "0xc7aa17",
+  "mov     eax, [eax+0A0h]"
+ ],
+ [
+  "0xc7b3a0",
+  "sub_C7B3A0",
+  "0xc7b412",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xc807b0",
+  "sub_C807B0",
+  "0xc80812",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xc81690",
+  "sub_C81690",
+  "0xc81a01",
+  "lea     eax, [edx+0A0h]"
+ ],
+ [
+  "0xc81690",
+  "sub_C81690",
+  "0xc81dbf",
+  "lea     eax, [edx+0A0h]"
+ ],
+ [
+  "0xc82fb0",
+  "sub_C82FB0",
+  "0xc83033",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xc844b0",
+  "sub_C844B0",
+  "0xc84af0",
+  "mov     eax, [eax+0A0h]"
+ ],
+ [
+  "0xc84f60",
+  "sub_C84F60",
+  "0xc8542f",
+  "mov     eax, [edx+0A0h]"
+ ],
+ [
+  "0xc84f60",
+  "sub_C84F60",
+  "0xc857ff",
+  "mov     eax, [edx+0A0h]"
+ ],
+ [
+  "0xc86f40",
+  "sub_C86F40",
+  "0xc86fbd",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xc86f40",
+  "sub_C86F40",
+  "0xc87205",
+  "mov     eax, [eax+0A0h]"
+ ],
+ [
+  "0xc87590",
+  "sub_C87590",
+  "0xc875b5",
+  "mov     dword ptr [esi+0A0h], offset ??_7GhostRacerEntity@@6B@_0; const GhostRacerEntity::`vftable'"
+ ],
+ [
+  "0xc87740",
+  "sub_C87740",
+  "0xc877ae",
+  "mov     dword ptr [esi+0A0h], offset ??_7GhostCarEntity@@6B@_2; const GhostCarEntity::`vftable'"
+ ],
+ [
+  "0xc87b10",
+  "sub_C87B10",
+  "0xc87b62",
+  "mov     dword ptr [edi+0A0h], offset ??_7GhostCarEntity@@6B@_2; const GhostCarEntity::`vftable'"
+ ],
+ [
+  "0xc87b10",
+  "sub_C87B10",
+  "0xc87e2a",
+  "mov     dword ptr [edi+0A0h], offset ??_7GhostRacerEntity@@6B@_0; const GhostRacerEntity::`vftable'"
+ ],
+ [
+  "0xc885d0",
+  "sub_C885D0",
+  "0xc88733",
+  "movss   xmm3, dword ptr [ecx+0A0h]"
+ ],
+ [
+  "0xc885d0",
+  "sub_C885D0",
+  "0xc88d27",
+  "mov     [edx+0A0h], eax"
+ ],
+ [
+  "0xc890f0",
+  "sub_C890F0",
+  "0xc891e8",
+  "movss   xmm1, dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xc89480",
+  "sub_C89480",
+  "0xc894e9",
+  "mov     [ebx+0A0h], eax"
+ ],
+ [
+  "0xc8b6d0",
+  "sub_C8B6D0",
+  "0xc8b7bc",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xc8c9e0",
+  "sub_C8C9E0",
+  "0xc8cb03",
+  "lea     eax, [edi+0A0h]"
+ ],
+ [
+  "0xc937f0",
+  "sub_C937F0",
+  "0xc9386a",
+  "mov     dword ptr [esi+0A0h], offset ??_7GhostRecorderCarEntity@@6B@_2; const GhostRecorderCarEntity::`vftable'"
+ ],
+ [
+  "0xc93c40",
+  "sub_C93C40",
+  "0xc93c4d",
+  "movq    qword ptr [ecx+0A0h], xmm0"
+ ],
+ [
+  "0xc93c70",
+  "sub_C93C70",
+  "0xc93c71",
+  "lea     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xca2820",
+  "sub_CA2820",
+  "0xca2962",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xca4d10",
+  "sub_CA4D10",
+  "0xca4dcd",
+  "lea     esi, [edi+0A0h]"
+ ],
+ [
+  "0xca76b0",
+  "sub_CA76B0",
+  "0xca76fb",
+  "lea     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xca7730",
+  "sub_CA7730",
+  "0xca7803",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xca79a0",
+  "sub_CA79A0",
+  "0xca79de",
+  "mov     dword ptr [esi+0A0h], offset ??_7GameModeMP@@6B@; const GameModeMP::`vftable'"
+ ],
+ [
+  "0xca79a0",
+  "sub_CA79A0",
+  "0xca7a21",
+  "mov     dword ptr [esi+0A0h], offset ??_7GameModeEliminationMP@@6B@_4; const GameModeEliminationMP::`vftable'"
+ ],
+ [
+  "0xca7ae0",
+  "sub_CA7AE0",
+  "0xca7b19",
+  "mov     dword ptr [esi+0A0h], offset ??_7GameModeEliminationMP@@6B@_4; const GameModeEliminationMP::`vftable'"
+ ],
+ [
+  "0xca7ae0",
+  "sub_CA7AE0",
+  "0xca7bbf",
+  "mov     dword ptr [esi+0A0h], offset ??_7GameModeMP@@6B@; const GameModeMP::`vftable'"
+ ],
+ [
+  "0xca7fa0",
+  "sub_CA7FA0",
+  "0xca8105",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xca9800",
+  "sub_CA9800",
+  "0xca984c",
+  "mov     dword ptr [esi+0A0h], offset ??_7GameModeEliminationMPWithRewards@@6B@_0; const GameModeEliminationMPWithRewards::`vftable'"
+ ],
+ [
+  "0xca9860",
+  "sub_CA9860",
+  "0xca989a",
+  "mov     dword ptr [esi+0A0h], offset ??_7GameModeEliminationMPWithRewards@@6B@_0; const GameModeEliminationMPWithRewards::`vftable'"
+ ],
+ [
+  "0xcaaf90",
+  "sub_CAAF90",
+  "0xcaafa0",
+  "lea     eax, [edi+0A0h]"
+ ],
+ [
+  "0xcab210",
+  "sub_CAB210",
+  "0xcab380",
+  "lea     edx, [ecx+0A0h]"
+ ],
+ [
+  "0xcabbb0",
+  "sub_CABBB0",
+  "0xcabbc0",
+  "lea     eax, [edi+0A0h]"
+ ],
+ [
+  "0xcabce0",
+  "sub_CABCE0",
+  "0xcabe0c",
+  "lea     edx, [ecx+0A0h]"
+ ],
+ [
+  "0xcac490",
+  "sub_CAC490",
+  "0xcac4a0",
+  "lea     eax, [edi+0A0h]"
+ ],
+ [
+  "0xcac970",
+  "sub_CAC970",
+  "0xcaca2c",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xcad760",
+  "sub_CAD760",
+  "0xcad866",
+  "movq    qword ptr [ebx+0A0h], xmm0"
+ ],
+ [
+  "0xcad760",
+  "sub_CAD760",
+  "0xcad8cb",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xcae5f0",
+  "sub_CAE5F0",
+  "0xcae63b",
+  "lea     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xcae670",
+  "sub_CAE670",
+  "0xcae73a",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xcae8e0",
+  "sub_CAE8E0",
+  "0xcae91e",
+  "mov     dword ptr [esi+0A0h], offset ??_7GameModeMP@@6B@; const GameModeMP::`vftable'"
+ ],
+ [
+  "0xcae8e0",
+  "sub_CAE8E0",
+  "0xcae95b",
+  "mov     dword ptr [esi+0A0h], offset ??_7GameModeNormalMP@@6B@_0; const GameModeNormalMP::`vftable'"
+ ],
+ [
+  "0xcaea10",
+  "sub_CAEA10",
+  "0xcaea49",
+  "mov     dword ptr [esi+0A0h], offset ??_7GameModeNormalMP@@6B@_0; const GameModeNormalMP::`vftable'"
+ ],
+ [
+  "0xcaea10",
+  "sub_CAEA10",
+  "0xcaeaef",
+  "mov     dword ptr [esi+0A0h], offset ??_7GameModeMP@@6B@; const GameModeMP::`vftable'"
+ ],
+ [
+  "0xcaeea0",
+  "sub_CAEEA0",
+  "0xcaefb0",
+  "movq    qword ptr [ebx+0A0h], xmm0"
+ ],
+ [
+  "0xcaeea0",
+  "sub_CAEEA0",
+  "0xcaf008",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xcaf560",
+  "sub_CAF560",
+  "0xcaf5ac",
+  "mov     dword ptr [esi+0A0h], offset ??_7GameModeNormalMPWithRewards@@6B@_0; const GameModeNormalMPWithRewards::`vftable'"
+ ],
+ [
+  "0xcaf5c0",
+  "sub_CAF5C0",
+  "0xcaf5fa",
+  "mov     dword ptr [esi+0A0h], offset ??_7GameModeNormalMPWithRewards@@6B@_0; const GameModeNormalMPWithRewards::`vftable'"
+ ],
+ [
+  "0xcafa00",
+  "sub_CAFA00",
+  "0xcafad0",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xcafdc0",
+  "sub_CAFDC0",
+  "0xcafee2",
+  "cmp     byte ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xcafdc0",
+  "sub_CAFDC0",
+  "0xcaff3c",
+  "mov     byte ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xcb03d0",
+  "sub_CB03D0",
+  "0xcb04f0",
+  "movq    qword ptr [ebx+0A0h], xmm0"
+ ],
+ [
+  "0xcb03d0",
+  "sub_CB03D0",
+  "0xcb0532",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xcb0cb0",
+  "sub_CB0CB0",
+  "0xcb0d36",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xcb24d0",
+  "sub_CB24D0",
+  "0xcb250a",
+  "mov     dword ptr [esi+0A0h], offset ??_7GameModeVersusMP@@6B@_4; const GameModeVersusMP::`vftable'"
+ ],
+ [
+  "0xcb2680",
+  "sub_CB2680",
+  "0xcb26cc",
+  "mov     dword ptr [esi+0A0h], offset ??_7GameModeVersusMPWithRewards@@6B@_2; const GameModeVersusMPWithRewards::`vftable'"
+ ],
+ [
+  "0xcb2a20",
+  "sub_CB2A20",
+  "0xcb2a51",
+  "mov     dword ptr [esi+0A0h], offset ??_7NetworkCarEntity@@6B@_3; const NetworkCarEntity::`vftable'"
+ ],
+ [
+  "0xcb2ac0",
+  "sub_CB2AC0",
+  "0xcb2ae0",
+  "mov     dword ptr [ecx+0A0h], offset ??_7NetworkCarEntity@@6B@_3; const NetworkCarEntity::`vftable'"
+ ],
+ [
+  "0xcb2d40",
+  "sub_CB2D40",
+  "0xcb2e69",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xcb2f90",
+  "sub_CB2F90",
+  "0xcb30dc",
+  "mov     dword ptr [esi+0A0h], 0FFFFFFFFh"
+ ],
+ [
+  "0xcb5c50",
+  "sub_CB5C50",
+  "0xcb5ca1",
+  "movss   xmm7, dword ptr [esi+0A0h]"
+ ],
+ [
+  "0xcb6620",
+  "sub_CB6620",
+  "0xcb666e",
+  "mov     [ecx+0A0h], eax"
+ ],
+ [
+  "0xcb6720",
+  "sub_CB6720",
+  "0xcb678d",
+  "lea     eax, [edi+0A0h]"
+ ],
+ [
+  "0xcb8170",
+  "sub_CB8170",
+  "0xcb821f",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xcb8400",
+  "sub_CB8400",
+  "0xcb8873",
+  "movss   dword ptr [esi+0A0h], xmm0"
+ ],
+ [
+  "0xcb88b0",
+  "sub_CB88B0",
+  "0xcb88e7",
+  "mov     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xcb88b0",
+  "sub_CB88B0",
+  "0xcb8946",
+  "mov     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xcb9420",
+  "sub_CB9420",
+  "0xcb9451",
+  "mov     dword ptr [esi+0A0h], offset ??_7NetworkLocalCarEntity@@6B@_1; const NetworkLocalCarEntity::`vftable'"
+ ],
+ [
+  "0xcb94c0",
+  "sub_CB94C0",
+  "0xcb94e0",
+  "mov     dword ptr [ecx+0A0h], offset ??_7NetworkLocalCarEntity@@6B@_1; const NetworkLocalCarEntity::`vftable'"
+ ],
+ [
+  "0xcbd6e0",
+  "sub_CBD6E0",
+  "0xcbd717",
+  "mov     dword ptr [esi+0A0h], offset ??_7NetworkRemoteCarEntity@@6B@_0; const NetworkRemoteCarEntity::`vftable'"
+ ],
+ [
+  "0xcbd7c0",
+  "sub_CBD7C0",
+  "0xcbd7e0",
+  "mov     dword ptr [ecx+0A0h], offset ??_7NetworkRemoteCarEntity@@6B@_0; const NetworkRemoteCarEntity::`vftable'"
+ ],
+ [
+  "0xcbd810",
+  "sub_CBD810",
+  "0xcbd933",
+  "mov     eax, [eax+0A0h]"
+ ],
+ [
+  "0xcbe190",
+  "sub_CBE190",
+  "0xcbe2f4",
+  "lea     eax, [edi+0A0h]"
+ ],
+ [
+  "0xcbe700",
+  "sub_CBE700",
+  "0xcbe807",
+  "lea     eax, [esi+0A0h]"
+ ],
+ [
+  "0xcc3200",
+  "sub_CC3200",
+  "0xcc34a7",
+  "movss   xmm0, dword ptr [ebx+0A0h]"
+ ],
+ [
+  "0xcc3200",
+  "sub_CC3200",
+  "0xcc3555",
+  "movss   dword ptr [ebx+0A0h], xmm0"
+ ],
+ [
+  "0xcc46b0",
+  "sub_CC46B0",
+  "0xcc4809",
+  "mov     esi, [ebx+esi*4+0A0h]"
+ ],
+ [
+  "0xcce600",
+  "sub_CCE600",
+  "0xcce66b",
+  "mov     dword ptr [esi+0A0h], offset ??_7?$CarVisualEntity@VNetworkLocalCarEntity@@@@6B@_4; const CarVisualEntity<NetworkLocalCarEntity>::`vftable'"
+ ],
+ [
+  "0xcce770",
+  "sub_CCE770",
+  "0xcce7b9",
+  "mov     dword ptr [esi+0A0h], offset ??_7?$CarVisualEntity@VNetworkLocalCarEntity@@@@6B@_4; const CarVisualEntity<NetworkLocalCarEntity>::`vftable'"
+ ],
+ [
+  "0xccec50",
+  "sub_CCEC50",
+  "0xccecbb",
+  "mov     dword ptr [esi+0A0h], offset ??_7?$CarVisualEntity@VNetworkRemoteCarEntity@@@@6B@_2; const CarVisualEntity<NetworkRemoteCarEntity>::`vftable'"
+ ],
+ [
+  "0xccedc0",
+  "sub_CCEDC0",
+  "0xccee09",
+  "mov     dword ptr [esi+0A0h], offset ??_7?$CarVisualEntity@VNetworkRemoteCarEntity@@@@6B@_2; const CarVisualEntity<NetworkRemoteCarEntity>::`vftable'"
+ ],
+ [
+  "0xcd00d0",
+  "sub_CD00D0",
+  "0xcd01fd",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xcd55f0",
+  "sub_CD55F0",
+  "0xcd562c",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xcd56a0",
+  "sub_CD56A0",
+  "0xcd56dc",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xcdab80",
+  "sub_CDAB80",
+  "0xcdabd1",
+  "lea     ecx, [edi+0A0h]"
+ ],
+ [
+  "0xcdab80",
+  "sub_CDAB80",
+  "0xcdaefc",
+  "lea     esi, [edi+0A0h]"
+ ],
+ [
+  "0xcdda90",
+  "sub_CDDA90",
+  "0xcddf69",
+  "lea     eax, [esi+0A0h]"
+ ],
+ [
+  "0xce0ad0",
+  "sub_CE0AD0",
+  "0xce0b0f",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xce0f10",
+  "sub_CE0F10",
+  "0xce0ffa",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xce1c20",
+  "sub_CE1C20",
+  "0xce1d9a",
+  "inc     dword ptr [esi+0A0h]"
+ ],
+ [
+  "0xce1dc0",
+  "sub_CE1DC0",
+  "0xce1eee",
+  "inc     dword ptr [ebx+0A0h]"
+ ],
+ [
+  "0xce2530",
+  "sub_CE2530",
+  "0xce2743",
+  "inc     dword ptr [ebx+0A0h]"
+ ],
+ [
+  "0xce51e0",
+  "sub_CE51E0",
+  "0xce52f0",
+  "mov     byte ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xce5670",
+  "CloudSaveGameMgr_Update",
+  "0xce574f",
+  "cmp     byte ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xce5db0",
+  "sub_CE5DB0",
+  "0xce5df6",
+  "mov     byte ptr [ebx+0A0h], 1"
+ ],
+ [
+  "0xce5db0",
+  "sub_CE5DB0",
+  "0xce5f53",
+  "mov     byte ptr [ebx+0A0h], 0"
+ ],
+ [
+  "0xce63d0",
+  "sub_CE63D0",
+  "0xce65f2",
+  "mov     byte ptr [esi+0A0h], 1"
+ ],
+ [
+  "0xce6e10",
+  "sub_CE6E10",
+  "0xce6f25",
+  "mov     word ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xce7440",
+  "sub_CE7440",
+  "0xce7775",
+  "mov     byte ptr [ebx+0A0h], 1"
+ ],
+ [
+  "0xce77c0",
+  "sub_CE77C0",
+  "0xce7b34",
+  "mov     byte ptr [esi+0A0h], 1"
+ ],
+ [
+  "0xce7d70",
+  "sub_CE7D70",
+  "0xce7e0a",
+  "mov     word ptr [edi+0A0h], 100h"
+ ],
+ [
+  "0xce7d70",
+  "sub_CE7D70",
+  "0xce7e57",
+  "mov     byte ptr [edi+0A0h], 1"
+ ],
+ [
+  "0xce7d70",
+  "sub_CE7D70",
+  "0xce7fa4",
+  "mov     byte ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xceaf40",
+  "sub_CEAF40",
+  "0xceafed",
+  "mov     byte ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xcee470",
+  "sub_CEE470",
+  "0xcee50f",
+  "mov     [esi+0A0h], al"
+ ],
+ [
+  "0xceecd0",
+  "sub_CEECD0",
+  "0xceed6f",
+  "lea     ebx, [edi+0A0h]"
+ ],
+ [
+  "0xceecd0",
+  "sub_CEECD0",
+  "0xceed75",
+  "lea     eax, [esi+0A0h]"
+ ],
+ [
+  "0xcef0c0",
+  "sub_CEF0C0",
+  "0xcef1f5",
+  "lea     ebx, [esi+0A0h]"
+ ],
+ [
+  "0xcef0c0",
+  "sub_CEF0C0",
+  "0xcef20f",
+  "lea     eax, [edi+0A0h]"
+ ],
+ [
+  "0xcef0c0",
+  "sub_CEF0C0",
+  "0xcef22f",
+  "lea     eax, [edi+0A0h]"
+ ],
+ [
+  "0xcef470",
+  "sub_CEF470",
+  "0xcef5df",
+  "mov     byte ptr [ebx+0A0h], 0"
+ ],
+ [
+  "0xcf0940",
+  "sub_CF0940",
+  "0xcf0a56",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xcf1cb0",
+  "sub_CF1CB0",
+  "0xcf226b",
+  "mov     byte ptr [edx+0A0h], 1"
+ ],
+ [
+  "0xcf1cb0",
+  "sub_CF1CB0",
+  "0xcf233e",
+  "inc     dword ptr [edx+0A0h]"
+ ],
+ [
+  "0xcf2420",
+  "sub_CF2420",
+  "0xcf251b",
+  "mov     al, [esi+0A0h]"
+ ],
+ [
+  "0xcf2420",
+  "sub_CF2420",
+  "0xcf2525",
+  "cmp     byte ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xd09260",
+  "sub_D09260",
+  "0xd092d6",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xd09be0",
+  "sub_D09BE0",
+  "0xd09c29",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xd09c70",
+  "sub_D09C70",
+  "0xd09cad",
+  "lea     edx, [esi+0A0h]"
+ ],
+ [
+  "0xd0ab80",
+  "sub_D0AB80",
+  "0xd0aca7",
+  "sub     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xd0c3d0",
+  "sub_D0C3D0",
+  "0xd0c4dc",
+  "sub     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xd0c550",
+  "sub_D0C550",
+  "0xd0c57c",
+  "sub     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xd0c550",
+  "sub_D0C550",
+  "0xd0c5d0",
+  "sub     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xd0c950",
+  "sub_D0C950",
+  "0xd0c9a6",
+  "sub     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xd0c9f0",
+  "sub_D0C9F0",
+  "0xd0ca5d",
+  "sub     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xd0c9f0",
+  "sub_D0C9F0",
+  "0xd0cb0d",
+  "sub     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xd0c9f0",
+  "sub_D0C9F0",
+  "0xd0cb60",
+  "sub     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xd0f1a0",
+  "sub_D0F1A0",
+  "0xd0f284",
+  "lea     ecx, [ecx+0A0h]"
+ ],
+ [
+  "0xd0f1a0",
+  "sub_D0F1A0",
+  "0xd0f2d5",
+  "lea     ecx, [ecx+0A0h]"
+ ],
+ [
+  "0xd2a6a0",
+  "sub_D2A6A0",
+  "0xd2a71c",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xd2a730",
+  "sub_D2A730",
+  "0xd2a76f",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xd30f40",
+  "sub_D30F40",
+  "0xd30fb0",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xd355d0",
+  "sub_D355D0",
+  "0xd35640",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xd36840",
+  "sub_D36840",
+  "0xd368b0",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xd3b980",
+  "sub_D3B980",
+  "0xd3b9f0",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xd40010",
+  "sub_D40010",
+  "0xd40080",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xd41280",
+  "sub_D41280",
+  "0xd412f0",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xd45c60",
+  "sub_D45C60",
+  "0xd45cce",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xd46bb0",
+  "sub_D46BB0",
+  "0xd46c1e",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xd471e0",
+  "sub_D471E0",
+  "0xd4724e",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xd57110",
+  "sub_D57110",
+  "0xd5718d",
+  "call    dword ptr [ecx+0A0h]"
+ ],
+ [
+  "0xd5c4c0",
+  "sub_D5C4C0",
+  "0xd5c530",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xd60b50",
+  "sub_D60B50",
+  "0xd60bc0",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xd639b0",
+  "sub_D639B0",
+  "0xd63a20",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xd68040",
+  "sub_D68040",
+  "0xd680b0",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xd6a320",
+  "sub_D6A320",
+  "0xd6a3cd",
+  "mov     byte ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xd6a5c0",
+  "sub_D6A5C0",
+  "0xd6a833",
+  "lea     edx, [eax+0A0h]"
+ ],
+ [
+  "0xd6a5c0",
+  "sub_D6A5C0",
+  "0xd6abb0",
+  "lea     edx, [eax+0A0h]"
+ ],
+ [
+  "0xd6a5c0",
+  "sub_D6A5C0",
+  "0xd6aec0",
+  "lea     edx, [eax+0A0h]"
+ ],
+ [
+  "0xd6a5c0",
+  "sub_D6A5C0",
+  "0xd6b1d0",
+  "lea     edx, [eax+0A0h]"
+ ],
+ [
+  "0xd6b8c0",
+  "sub_D6B8C0",
+  "0xd6b949",
+  "lea     edx, [eax+0A0h]"
+ ],
+ [
+  "0xd6bb00",
+  "sub_D6BB00",
+  "0xd6bb89",
+  "lea     edx, [eax+0A0h]"
+ ],
+ [
+  "0xd91390",
+  "sub_D91390",
+  "0xd914b4",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xd91600",
+  "sub_D91600",
+  "0xd916f0",
+  "lea     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xd91e20",
+  "sub_D91E20",
+  "0xd91f5f",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xd92340",
+  "sub_D92340",
+  "0xd925b9",
+  "lea     esi, [ebx+0A0h]"
+ ],
+ [
+  "0xd932e0",
+  "sub_D932E0",
+  "0xd9331c",
+  "sub     eax, [esi+0A0h]"
+ ],
+ [
+  "0xd932e0",
+  "sub_D932E0",
+  "0xd93331",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xd932e0",
+  "sub_D932E0",
+  "0xd93345",
+  "sub     eax, [esi+0A0h]"
+ ],
+ [
+  "0xd97050",
+  "sub_D97050",
+  "0xd970e9",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xd97140",
+  "sub_D97140",
+  "0xd97171",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xd97ca0",
+  "ProfileDocument_SaveToStream",
+  "0xd97f27",
+  "lea     eax, [edi+0A0h]"
+ ],
+ [
+  "0xda0260",
+  "sub_DA0260",
+  "0xda02e0",
+  "mov     dword ptr [esi+0A0h], 3F800000h"
+ ],
+ [
+  "0xda0260",
+  "sub_DA0260",
+  "0xda0734",
+  "sub     ebx, [eax+0A0h]"
+ ],
+ [
+  "0xda0260",
+  "sub_DA0260",
+  "0xda07da",
+  "mov     eax, [eax+0A0h]"
+ ],
+ [
+  "0xda1380",
+  "sub_DA1380",
+  "0xda13b6",
+  "sub     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xda1380",
+  "sub_DA1380",
+  "0xda14e6",
+  "sub     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xda1380",
+  "sub_DA1380",
+  "0xda1619",
+  "mov     [esi+0A0h], eax"
+ ],
+ [
+  "0xda18a0",
+  "sub_DA18A0",
+  "0xda18b0",
+  "sub     eax, [edx+0A0h]"
+ ],
+ [
+  "0xda18a0",
+  "sub_DA18A0",
+  "0xda18e1",
+  "sub     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xda3fc0",
+  "sub_DA3FC0",
+  "0xda3fdb",
+  "sub     eax, [edx+0A0h]"
+ ],
+ [
+  "0xda3fc0",
+  "sub_DA3FC0",
+  "0xda4089",
+  "sub     ecx, [edx+0A0h]"
+ ],
+ [
+  "0xda40c0",
+  "sub_DA40C0",
+  "0xda40d1",
+  "sub     eax, [edx+0A0h]"
+ ],
+ [
+  "0xda40c0",
+  "sub_DA40C0",
+  "0xda4166",
+  "sub     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xda4190",
+  "sub_DA4190",
+  "0xda41a1",
+  "sub     eax, [esi+0A0h]"
+ ],
+ [
+  "0xda4190",
+  "sub_DA4190",
+  "0xda41b5",
+  "sub     ebx, [esi+0A0h]"
+ ],
+ [
+  "0xda4210",
+  "sub_DA4210",
+  "0xda4237",
+  "sub     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xda4210",
+  "sub_DA4210",
+  "0xda42de",
+  "sub     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xda4300",
+  "sub_DA4300",
+  "0xda4315",
+  "sub     eax, [edx+0A0h]"
+ ],
+ [
+  "0xda4300",
+  "sub_DA4300",
+  "0xda4382",
+  "sub     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xda43b0",
+  "sub_DA43B0",
+  "0xda43de",
+  "sub     eax, [edx+0A0h]"
+ ],
+ [
+  "0xda43b0",
+  "sub_DA43B0",
+  "0xda44b0",
+  "sub     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xda4840",
+  "sub_DA4840",
+  "0xda487d",
+  "lea     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xda48c0",
+  "sub_DA48C0",
+  "0xda4929",
+  "lea     eax, [esi+0A0h]"
+ ],
+ [
+  "0xda4a70",
+  "sub_DA4A70",
+  "0xda4adc",
+  "lea     eax, [ebx+0A0h]"
+ ],
+ [
+  "0xda4a70",
+  "sub_DA4A70",
+  "0xda4ae3",
+  "lea     ecx, [edi+0A0h]"
+ ],
+ [
+  "0xda4fe0",
+  "sub_DA4FE0",
+  "0xda5087",
+  "lea     ecx, [ebx+0A0h]"
+ ],
+ [
+  "0xda79a0",
+  "sub_DA79A0",
+  "0xda7a11",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xda7c20",
+  "sub_DA7C20",
+  "0xda7ffa",
+  "sub     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xda7c20",
+  "sub_DA7C20",
+  "0xda8021",
+  "sub     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xda7c20",
+  "sub_DA7C20",
+  "0xda8047",
+  "mov     eax, [edx+0A0h]"
+ ],
+ [
+  "0xda7c20",
+  "sub_DA7C20",
+  "0xda834d",
+  "sub     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xdab7c0",
+  "sub_DAB7C0",
+  "0xdab825",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xdab880",
+  "sub_DAB880",
+  "0xdab9d5",
+  "mov     dword ptr [ebx+0A0h], 0"
+ ],
+ [
+  "0xdac0c0",
+  "sub_DAC0C0",
+  "0xdac0f5",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xdac0c0",
+  "sub_DAC0C0",
+  "0xdac135",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xdac0c0",
+  "sub_DAC0C0",
+  "0xdac17a",
+  "mov     edi, [esi+0A0h]"
+ ],
+ [
+  "0xdac0c0",
+  "sub_DAC0C0",
+  "0xdac1ed",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xdad3b0",
+  "sub_DAD3B0",
+  "0xdad400",
+  "cmp     eax, [edi+0A0h]"
+ ],
+ [
+  "0xdad3b0",
+  "sub_DAD3B0",
+  "0xdad516",
+  "mov     edx, [edi+0A0h]"
+ ],
+ [
+  "0xdad3b0",
+  "sub_DAD3B0",
+  "0xdad525",
+  "mov     esi, [edi+0A0h]"
+ ],
+ [
+  "0xdad3b0",
+  "sub_DAD3B0",
+  "0xdad573",
+  "add     dword ptr [edi+0A0h], 0FFFFFFF4h"
+ ],
+ [
+  "0xdad3b0",
+  "sub_DAD3B0",
+  "0xdad5c6",
+  "cmp     eax, [edi+0A0h]"
+ ],
+ [
+  "0xdad760",
+  "sub_DAD760",
+  "0xdad7fc",
+  "mov     ecx, [ebx+0A0h]"
+ ],
+ [
+  "0xdada50",
+  "sub_DADA50",
+  "0xdada94",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xdadae0",
+  "sub_DADAE0",
+  "0xdadb1b",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xdae9d0",
+  "sub_DAE9D0",
+  "0xdae9de",
+  "mov     edx, [ebx+0A0h]"
+ ],
+ [
+  "0xdae9d0",
+  "sub_DAE9D0",
+  "0xdaea17",
+  "mov     edx, [ebx+0A0h]"
+ ],
+ [
+  "0xdae9d0",
+  "sub_DAE9D0",
+  "0xdaea26",
+  "mov     esi, [ebx+0A0h]"
+ ],
+ [
+  "0xdae9d0",
+  "sub_DAE9D0",
+  "0xdaea6a",
+  "add     dword ptr [ebx+0A0h], 0FFFFFFF4h"
+ ],
+ [
+  "0xdb2b60",
+  "sub_DB2B60",
+  "0xdb2c38",
+  "mov     eax, [edx+0A0h]"
+ ],
+ [
+  "0xdb2b60",
+  "sub_DB2B60",
+  "0xdb2c3e",
+  "mov     [ebx+0A0h], eax"
+ ],
+ [
+  "0xdb8e20",
+  "sub_DB8E20",
+  "0xdb8eb9",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0xdc16c0",
+  "sub_DC16C0",
+  "0xdc1716",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xdc7e90",
+  "sub_DC7E90",
+  "0xdc7fb9",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xdc9280",
+  "sub_DC9280",
+  "0xdc9362",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xdc9490",
+  "sub_DC9490",
+  "0xdc9573",
+  "mov     dword ptr [ebx+0A0h], 0"
+ ],
+ [
+  "0xdc9490",
+  "sub_DC9490",
+  "0xdc9761",
+  "mov     eax, [edx+0A0h]"
+ ],
+ [
+  "0xdc9490",
+  "sub_DC9490",
+  "0xdc9767",
+  "mov     [ebx+0A0h], eax"
+ ],
+ [
+  "0xdca140",
+  "sub_DCA140",
+  "0xdca5e4",
+  "movss   dword ptr [esi+0A0h], xmm6"
+ ],
+ [
+  "0xdca140",
+  "sub_DCA140",
+  "0xdca656",
+  "movss   dword ptr [esi+0A0h], xmm0"
+ ],
+ [
+  "0xdca140",
+  "sub_DCA140",
+  "0xdca68d",
+  "mulss   xmm1, dword ptr [esi+0A0h]"
+ ],
+ [
+  "0xdcd750",
+  "sub_DCD750",
+  "0xdcd90e",
+  "mov     dword ptr [ebx+0A0h], 0"
+ ],
+ [
+  "0xdcef80",
+  "sub_DCEF80",
+  "0xdcefab",
+  "cmp     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xde36a0",
+  "sub_DE36A0",
+  "0xde3731",
+  "mov     [esi+0A0h], edx"
+ ],
+ [
+  "0xde36a0",
+  "sub_DE36A0",
+  "0xde392e",
+  "mov     [ebx+0A0h], esi"
+ ],
+ [
+  "0xdf5510",
+  "sub_DF5510",
+  "0xdf561d",
+  "mov     eax, [eax+0A0h]"
+ ],
+ [
+  "0xdf5510",
+  "sub_DF5510",
+  "0xdf57a3",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xdfc960",
+  "sub_DFC960",
+  "0xdfc995",
+  "call    dword ptr [esi+0A0h]"
+ ],
+ [
+  "0xe03240",
+  "sub_E03240",
+  "0xe03371",
+  "mov     dword ptr [edx+0A0h], 0"
+ ],
+ [
+  "0xe043b0",
+  "sub_E043B0",
+  "0xe043db",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xe04810",
+  "sub_E04810",
+  "0xe049ef",
+  "mov     [edi+ecx+0A0h], eax"
+ ],
+ [
+  "0xe04a80",
+  "sub_E04A80",
+  "0xe04aa5",
+  "mov     eax, [edx+0A0h]"
+ ],
+ [
+  "0xe0d680",
+  "sub_E0D680",
+  "0xe0d7b0",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xe0d880",
+  "sub_E0D880",
+  "0xe0da30",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xe0d880",
+  "sub_E0D880",
+  "0xe0da49",
+  "mov     edi, [esi+0A0h]"
+ ],
+ [
+  "0xe0d880",
+  "sub_E0D880",
+  "0xe0da6c",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xe0e000",
+  "sub_E0E000",
+  "0xe0e037",
+  "sub     ebx, [ecx+0A0h]"
+ ],
+ [
+  "0xe0e000",
+  "sub_E0E000",
+  "0xe0e052",
+  "mov     edx, [ecx+0A0h]"
+ ],
+ [
+  "0xe0e1b0",
+  "sub_E0E1B0",
+  "0xe0e562",
+  "lea     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xe0e1b0",
+  "sub_E0E1B0",
+  "0xe0e586",
+  "mov     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xe0f020",
+  "sub_E0F020",
+  "0xe0f052",
+  "sub     ebx, [ecx+0A0h]"
+ ],
+ [
+  "0xe0f020",
+  "sub_E0F020",
+  "0xe0f081",
+  "mov     ecx, [ecx+0A0h]"
+ ],
+ [
+  "0xe17d70",
+  "sub_E17D70",
+  "0xe17ecd",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xe17f80",
+  "sub_E17F80",
+  "0xe17ffa",
+  "mov     esi, [edi+0A0h]"
+ ],
+ [
+  "0xe17f80",
+  "sub_E17F80",
+  "0xe1801a",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xe18510",
+  "sub_E18510",
+  "0xe1852b",
+  "mov     edi, [esi+0A0h]"
+ ],
+ [
+  "0xe18590",
+  "sub_E18590",
+  "0xe186c3",
+  "push    dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xe18830",
+  "sub_E18830",
+  "0xe18ae7",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xe19000",
+  "sub_E19000",
+  "0xe1902d",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xe19000",
+  "sub_E19000",
+  "0xe19039",
+  "lea     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xe19930",
+  "sub_E19930",
+  "0xe19ce5",
+  "mov     edi, [esi+0A0h]"
+ ],
+ [
+  "0xe30fb0",
+  "sub_E30FB0",
+  "0xe30ff7",
+  "mov     eax, [ecx+eax+0A0h]"
+ ],
+ [
+  "0xe30fb0",
+  "sub_E30FB0",
+  "0xe31037",
+  "mov     eax, [eax+0A0h]"
+ ],
+ [
+  "0xe31080",
+  "sub_E31080",
+  "0xe312d5",
+  "mov     [esi+ecx+0A0h], eax"
+ ],
+ [
+  "0xe35a60",
+  "sub_E35A60",
+  "0xe35b8e",
+  "mov     [esi+0A0h], eax"
+ ],
+ [
+  "0xe42e60",
+  "sub_E42E60",
+  "0xe42ef0",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xe42e60",
+  "sub_E42E60",
+  "0xe42f36",
+  "movss   dword ptr [esi+0A0h], xmm0"
+ ],
+ [
+  "0xe42fa0",
+  "sub_E42FA0",
+  "0xe43023",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xe42fa0",
+  "sub_E42FA0",
+  "0xe43069",
+  "movss   dword ptr [edi+0A0h], xmm0"
+ ],
+ [
+  "0xe432f0",
+  "sub_E432F0",
+  "0xe4395e",
+  "movss   xmm4, dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xe432f0",
+  "sub_E432F0",
+  "0xe43a06",
+  "addss   xmm0, dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xe43de0",
+  "sub_E43DE0",
+  "0xe43e70",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xe43de0",
+  "sub_E43DE0",
+  "0xe43eb6",
+  "movss   dword ptr [esi+0A0h], xmm0"
+ ],
+ [
+  "0xe43f20",
+  "sub_E43F20",
+  "0xe43fa3",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xe43f20",
+  "sub_E43F20",
+  "0xe43fe9",
+  "movss   dword ptr [edi+0A0h], xmm0"
+ ],
+ [
+  "0xe44270",
+  "sub_E44270",
+  "0xe4456f",
+  "movss   xmm1, dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xe44270",
+  "sub_E44270",
+  "0xe4480d",
+  "movss   xmm5, dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xe44b90",
+  "sub_E44B90",
+  "0xe44c20",
+  "mov     dword ptr [esi+0A0h], 3F800000h"
+ ],
+ [
+  "0xe44c40",
+  "sub_E44C40",
+  "0xe44cd1",
+  "mov     dword ptr [edi+0A0h], 3F800000h"
+ ],
+ [
+  "0xe44c40",
+  "sub_E44C40",
+  "0xe44d67",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xe44c40",
+  "sub_E44C40",
+  "0xe44d6d",
+  "mov     [edi+0A0h], eax"
+ ],
+ [
+  "0xe44d80",
+  "sub_E44D80",
+  "0xe44ece",
+  "mov     [esi+0A0h], eax"
+ ],
+ [
+  "0xe44d80",
+  "sub_E44D80",
+  "0xe44eff",
+  "mov     [esi+0A0h], eax"
+ ],
+ [
+  "0xe44f10",
+  "sub_E44F10",
+  "0xe45478",
+  "movss   xmm0, dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xe44f10",
+  "sub_E44F10",
+  "0xe455d7",
+  "movss   xmm0, dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xe44f10",
+  "sub_E44F10",
+  "0xe456a0",
+  "movss   xmm0, dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xe44f10",
+  "sub_E44F10",
+  "0xe45801",
+  "movss   xmm0, dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xe47f30",
+  "sub_E47F30",
+  "0xe48066",
+  "mov     dword ptr [edi+0A0h], 0FFFFFFFFh"
+ ],
+ [
+  "0xe489d0",
+  "sub_E489D0",
+  "0xe48a73",
+  "cmp     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xe48ad0",
+  "sub_E48AD0",
+  "0xe48b73",
+  "cmp     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xe48ef0",
+  "sub_E48EF0",
+  "0xe49008",
+  "mov     eax, [edx+0A0h]"
+ ],
+ [
+  "0xe48ef0",
+  "sub_E48EF0",
+  "0xe4900e",
+  "mov     [ecx+0A0h], eax"
+ ],
+ [
+  "0xe495e0",
+  "sub_E495E0",
+  "0xe49892",
+  "cmp     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xe4a0f0",
+  "sub_E4A0F0",
+  "0xe4a17f",
+  "cmp     eax, [edi+0A0h]"
+ ],
+ [
+  "0xe4a250",
+  "sub_E4A250",
+  "0xe4a292",
+  "cmp     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xe4a300",
+  "sub_E4A300",
+  "0xe4a37a",
+  "cmp     ecx, [ebx+0A0h]"
+ ],
+ [
+  "0xe4a300",
+  "sub_E4A300",
+  "0xe4a4e4",
+  "cmp     ecx, [ebx+0A0h]"
+ ],
+ [
+  "0xe4aa70",
+  "sub_E4AA70",
+  "0xe4ab92",
+  "mov     eax, [edx+0A0h]"
+ ],
+ [
+  "0xe4aa70",
+  "sub_E4AA70",
+  "0xe4ab98",
+  "mov     [ecx+0A0h], eax"
+ ],
+ [
+  "0xe53b30",
+  "sub_E53B30",
+  "0xe53bc2",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xe54260",
+  "sub_E54260",
+  "0xe548a1",
+  "movss   xmm0, dword ptr [esi+0A0h]"
+ ],
+ [
+  "0xe54260",
+  "sub_E54260",
+  "0xe54ae1",
+  "movss   xmm2, dword ptr [esi+0A0h]"
+ ],
+ [
+  "0xe54be0",
+  "sub_E54BE0",
+  "0xe551f5",
+  "movss   xmm0, dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xe54be0",
+  "sub_E54BE0",
+  "0xe552ce",
+  "movss   xmm2, dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xe553c0",
+  "sub_E553C0",
+  "0xe55416",
+  "addss   xmm0, dword ptr [edx+0A0h]"
+ ],
+ [
+  "0xe56470",
+  "sub_E56470",
+  "0xe564a6",
+  "addss   xmm3, dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xe56470",
+  "sub_E56470",
+  "0xe565e6",
+  "addss   xmm2, dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xe56470",
+  "sub_E56470",
+  "0xe566a4",
+  "addss   xmm0, dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xe56470",
+  "sub_E56470",
+  "0xe567d2",
+  "addss   xmm0, dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xe57490",
+  "sub_E57490",
+  "0xe575bb",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xe57640",
+  "sub_E57640",
+  "0xe57764",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xe586e0",
+  "sub_E586E0",
+  "0xe5875d",
+  "movss   dword ptr [esi+0A0h], xmm3"
+ ],
+ [
+  "0xe586e0",
+  "sub_E586E0",
+  "0xe587f7",
+  "movss   dword ptr [esi+0A0h], xmm3"
+ ],
+ [
+  "0xe588c0",
+  "sub_E588C0",
+  "0xe58c38",
+  "movss   dword ptr [edi+0A0h], xmm0"
+ ],
+ [
+  "0xe588c0",
+  "sub_E588C0",
+  "0xe58c6a",
+  "lea     eax, [edi+0A0h]"
+ ],
+ [
+  "0xe5b850",
+  "sub_E5B850",
+  "0xe5b99e",
+  "lea     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xe5ba30",
+  "sub_E5BA30",
+  "0xe5ba5d",
+  "lea     esi, [edi+0A0h]"
+ ],
+ [
+  "0xe5baf0",
+  "sub_E5BAF0",
+  "0xe5bf33",
+  "lea     ecx, [edi+0A0h]"
+ ],
+ [
+  "0xe5baf0",
+  "sub_E5BAF0",
+  "0xe5bf49",
+  "lea     ecx, [edi+0A0h]"
+ ],
+ [
+  "0xe5e5f0",
+  "sub_E5E5F0",
+  "0xe5e640",
+  "mov     esi, [edi+0A0h]"
+ ],
+ [
+  "0xe5e690",
+  "sub_E5E690",
+  "0xe5e784",
+  "mov     edi, [ebx+0A0h]"
+ ],
+ [
+  "0xe5e690",
+  "sub_E5E690",
+  "0xe5e794",
+  "mov     [ebx+0A0h], ecx"
+ ],
+ [
+  "0xe5eca0",
+  "sub_E5ECA0",
+  "0xe5ed26",
+  "mov     esi, [edi+0A0h]"
+ ],
+ [
+  "0xe601e0",
+  "sub_E601E0",
+  "0xe601fd",
+  "mov     eax, [edi+0A0h]"
+ ],
+ [
+  "0xe60760",
+  "sub_E60760",
+  "0xe608aa",
+  "mov     dword ptr [esi+0A0h], 3F800000h"
+ ],
+ [
+  "0xe608d0",
+  "sub_E608D0",
+  "0xe6095f",
+  "movss   xmm0, dword ptr [ebx+0A0h]"
+ ],
+ [
+  "0xe608d0",
+  "sub_E608D0",
+  "0xe609af",
+  "mulss   xmm0, dword ptr [ebx+0A0h]"
+ ],
+ [
+  "0xe608d0",
+  "sub_E608D0",
+  "0xe60aab",
+  "mulss   xmm0, dword ptr [ebx+0A0h]"
+ ],
+ [
+  "0xe608d0",
+  "sub_E608D0",
+  "0xe60b29",
+  "movss   xmm0, dword ptr [ebx+0A0h]"
+ ],
+ [
+  "0xe608d0",
+  "sub_E608D0",
+  "0xe60b79",
+  "mulss   xmm0, dword ptr [ebx+0A0h]"
+ ],
+ [
+  "0xe608d0",
+  "sub_E608D0",
+  "0xe60cad",
+  "mulss   xmm0, dword ptr [ebx+0A0h]"
+ ],
+ [
+  "0xe61190",
+  "sub_E61190",
+  "0xe61234",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xe61fd0",
+  "sub_E61FD0",
+  "0xe620bf",
+  "mov     dword ptr [ebx+0A0h], 0"
+ ],
+ [
+  "0xe63940",
+  "sub_E63940",
+  "0xe6394b",
+  "mov     dword ptr [ebx+0A0h], 0"
+ ],
+ [
+  "0xe63940",
+  "sub_E63940",
+  "0xe63b32",
+  "lea     ecx, [ebx+0A0h]"
+ ],
+ [
+  "0xe63940",
+  "sub_E63940",
+  "0xe63ba5",
+  "mov     eax, [ebx+0A0h]"
+ ],
+ [
+  "0xe63c00",
+  "sub_E63C00",
+  "0xe63c1c",
+  "movss   xmm1, dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xe65990",
+  "sub_E65990",
+  "0xe65acc",
+  "mov     dword ptr [ecx+0A0h], 3F800000h"
+ ],
+ [
+  "0xe65db0",
+  "sub_E65DB0",
+  "0xe66172",
+  "mov     [esi+0A0h], eax"
+ ],
+ [
+  "0xe65db0",
+  "sub_E65DB0",
+  "0xe661e7",
+  "comiss  xmm1, dword ptr [esi+0A0h]"
+ ],
+ [
+  "0xe65db0",
+  "sub_E65DB0",
+  "0xe661f1",
+  "movss   dword ptr [esi+0A0h], xmm1"
+ ],
+ [
+  "0xe66aa0",
+  "sub_E66AA0",
+  "0xe66c00",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xe67270",
+  "sub_E67270",
+  "0xe6735d",
+  "cmp     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xe69610",
+  "sub_E69610",
+  "0xe69760",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xe69610",
+  "sub_E69610",
+  "0xe69b5e",
+  "mov     edx, [esi+0A0h]"
+ ],
+ [
+  "0xe69610",
+  "sub_E69610",
+  "0xe69b68",
+  "mov     [esi+0A0h], ecx"
+ ],
+ [
+  "0xe69e70",
+  "sub_E69E70",
+  "0xe69f0a",
+  "mov     esi, [edi+0A0h]"
+ ],
+ [
+  "0xe6a3a0",
+  "sub_E6A3A0",
+  "0xe6a436",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0xe75020",
+  "sub_E75020",
+  "0xe75030",
+  "mov     [ecx+0A0h], eax"
+ ],
+ [
+  "0xe78360",
+  "sub_E78360",
+  "0xe7841e",
+  "movq    qword ptr [esi+0A0h], xmm0"
+ ],
+ [
+  "0xe78360",
+  "sub_E78360",
+  "0xe78468",
+  "movss   xmm0, dword ptr [esi+0A0h]"
+ ],
+ [
+  "0xe790c0",
+  "sub_E790C0",
+  "0xe7bfbc",
+  "mov     ecx, [edi+0A0h]"
+ ],
+ [
+  "0xe7cce0",
+  "sub_E7CCE0",
+  "0xe7cd46",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xe85640",
+  "sub_E85640",
+  "0xe85a10",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xe85640",
+  "sub_E85640",
+  "0xe85a18",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xe85640",
+  "sub_E85640",
+  "0xe85ade",
+  "mov     edx, [ecx+esi+0A0h]"
+ ],
+ [
+  "0xe85640",
+  "sub_E85640",
+  "0xe85b40",
+  "mov     [ecx+esi+0A0h], edx"
+ ],
+ [
+  "0xe85d00",
+  "sub_E85D00",
+  "0xe85dca",
+  "mov     eax, [ebx+0A0h]"
+ ],
+ [
+  "0xe85d00",
+  "sub_E85D00",
+  "0xe85e00",
+  "mov     [edi+0A0h], eax"
+ ],
+ [
+  "0xe87b80",
+  "sub_E87B80",
+  "0xe88259",
+  "push    dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xe8d220",
+  "sub_E8D220",
+  "0xe8df8e",
+  "movq    qword ptr [edi+0A0h], xmm0"
+ ],
+ [
+  "0xe8e120",
+  "sub_E8E120",
+  "0xe8e1c3",
+  "mov     dword ptr [eax+ebx+0A0h], 0"
+ ],
+ [
+  "0xe8eeb0",
+  "sub_E8EEB0",
+  "0xe8ef8d",
+  "movq    qword ptr [ecx+0A0h], xmm0"
+ ],
+ [
+  "0xe8f7b0",
+  "sub_E8F7B0",
+  "0xe8ffea",
+  "movq    qword ptr [esi+0A0h], xmm4"
+ ],
+ [
+  "0xe8f7b0",
+  "sub_E8F7B0",
+  "0xe9004f",
+  "movq    qword ptr [esi+0A0h], xmm0"
+ ],
+ [
+  "0xea21e0",
+  "sub_EA21E0",
+  "0xea227c",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xea21e0",
+  "sub_EA21E0",
+  "0xea2367",
+  "mov     ecx, [esi+eax*4+0A0h]"
+ ],
+ [
+  "0xea21e0",
+  "sub_EA21E0",
+  "0xea28d0",
+  "mov     [esi+0A0h], ecx"
+ ],
+ [
+  "0xea21e0",
+  "sub_EA21E0",
+  "0xea2928",
+  "movss   dword ptr [esi+0A0h], xmm0"
+ ],
+ [
+  "0xea9d10",
+  "sub_EA9D10",
+  "0xeaa171",
+  "movq    qword ptr [edi+0A0h], xmm0"
+ ],
+ [
+  "0xeabb40",
+  "sub_EABB40",
+  "0xeabbb1",
+  "lea     edx, [edi+0A0h]"
+ ],
+ [
+  "0xeabb40",
+  "sub_EABB40",
+  "0xeabc48",
+  "lea     edx, [edi+0A0h]"
+ ],
+ [
+  "0xeb5570",
+  "sub_EB5570",
+  "0xeb5825",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xeb5a70",
+  "sub_EB5A70",
+  "0xeb5ada",
+  "movq    qword ptr [edx+0A0h], xmm0"
+ ],
+ [
+  "0xeb6730",
+  "sub_EB6730",
+  "0xeb67fc",
+  "movq    qword ptr [ecx+0A0h], xmm0"
+ ],
+ [
+  "0xf070c0",
+  "sub_F070C0",
+  "0xf0717f",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xf22650",
+  "sub_F22650",
+  "0xf2269e",
+  "mov     byte ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xf22650",
+  "sub_F22650",
+  "0xf226f5",
+  "lea     ecx, [edi+0A0h]; this"
+ ],
+ [
+  "0xf22650",
+  "sub_F22650",
+  "0xf2270c",
+  "lea     edx, [edi+0A0h]"
+ ],
+ [
+  "0xf227b0",
+  "sub_F227B0",
+  "0xf22831",
+  "mov     edi, [esi+0A0h]"
+ ],
+ [
+  "0xf227b0",
+  "sub_F227B0",
+  "0xf22865",
+  "mov     byte ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xf4a0f0",
+  "sub_F4A0F0",
+  "0xf4a150",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0xf4e4d0",
+  "sub_F4E4D0",
+  "0xf4e605",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xf63a20",
+  "sub_F63A20",
+  "0xf63ca3",
+  "lea     ebx, [edi+0A0h]"
+ ],
+ [
+  "0xf63f80",
+  "sub_F63F80",
+  "0xf63fbc",
+  "lea     ecx, [edi+0A0h]; void *"
+ ],
+ [
+  "0xf64050",
+  "sub_F64050",
+  "0xf641fd",
+  "lea     eax, [edi+0A0h]"
+ ],
+ [
+  "0xf64440",
+  "sub_F64440",
+  "0xf644f2",
+  "lea     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xf656e0",
+  "sub_F656E0",
+  "0xf65724",
+  "mov     byte ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xf657b0",
+  "sub_F657B0",
+  "0xf658d3",
+  "cmp     byte ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xf663c0",
+  "sub_F663C0",
+  "0xf66443",
+  "mov     dword ptr [ecx+0A0h], 0Fh"
+ ],
+ [
+  "0xf664a0",
+  "sub_F664A0",
+  "0xf664b2",
+  "cmp     dword ptr [esi+0A0h], 10h"
+ ],
+ [
+  "0xf664a0",
+  "sub_F664A0",
+  "0xf664db",
+  "mov     dword ptr [esi+0A0h], 0Fh"
+ ],
+ [
+  "0xf67710",
+  "sub_F67710",
+  "0xf67785",
+  "mov     byte ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xf67f20",
+  "sub_F67F20",
+  "0xf67fbe",
+  "mov     [esi+0A0h], al"
+ ],
+ [
+  "0xf687b0",
+  "sub_F687B0",
+  "0xf687f3",
+  "mov     byte ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xf7d8e0",
+  "sub_F7D8E0",
+  "0xf7d927",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xf7eab0",
+  "sub_F7EAB0",
+  "0xf7eaef",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xf7efa0",
+  "sub_F7EFA0",
+  "0xf7efc0",
+  "lea     eax, [esi+0A0h]"
+ ],
+ [
+  "0xf81f20",
+  "sub_F81F20",
+  "0xf82049",
+  "cmp     byte ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xf8d7c0",
+  "sub_F8D7C0",
+  "0xf8d836",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xf8da30",
+  "sub_F8DA30",
+  "0xf8daa6",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xf92930",
+  "sub_F92930",
+  "0xf92979",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xf929c0",
+  "sub_F929C0",
+  "0xf92a13",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xf9cae0",
+  "sub_F9CAE0",
+  "0xf9caf3",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xf9d1c0",
+  "sub_F9D1C0",
+  "0xf9d1c4",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xf9d230",
+  "sub_F9D230",
+  "0xf9d234",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xf9d2b0",
+  "sub_F9D2B0",
+  "0xf9d2b2",
+  "mov     esi, [ecx+0A0h]"
+ ],
+ [
+  "0xf9dc70",
+  "sub_F9DC70",
+  "0xf9dcb6",
+  "movss   dword ptr [esi+0A0h], xmm0"
+ ],
+ [
+  "0xf9def0",
+  "sub_F9DEF0",
+  "0xf9dff2",
+  "mov     dword ptr [esi+0A0h], 0FAh"
+ ],
+ [
+  "0xf9e5d0",
+  "sub_F9E5D0",
+  "0xf9e7c2",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xf9f7e0",
+  "sub_F9F7E0",
+  "0xf9f89b",
+  "lea     eax, [esi+0A0h]"
+ ],
+ [
+  "0xfa3020",
+  "sub_FA3020",
+  "0xfa306e",
+  "movss   dword ptr [esi+0A0h], xmm1"
+ ],
+ [
+  "0xfa3180",
+  "sub_FA3180",
+  "0xfa31a9",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xfa42e0",
+  "sub_FA42E0",
+  "0xfa440a",
+  "mov     dword ptr [esi+0A0h], 3F800000h"
+ ],
+ [
+  "0xfa42e0",
+  "sub_FA42E0",
+  "0xfa448d",
+  "mov     eax, [ecx+0A0h]"
+ ],
+ [
+  "0xfa5ee0",
+  "sub_FA5EE0",
+  "0xfa6091",
+  "mulss   xmm0, dword ptr [esi+0A0h]"
+ ],
+ [
+  "0xfa69a0",
+  "sub_FA69A0",
+  "0xfa69e5",
+  "movss   dword ptr [esi+0A0h], xmm3"
+ ],
+ [
+  "0xfb00e0",
+  "sub_FB00E0",
+  "0xfb02a4",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xfb0e70",
+  "sub_FB0E70",
+  "0xfb0f6f",
+  "mov     [esi+0A0h], eax"
+ ],
+ [
+  "0xfb1d10",
+  "sub_FB1D10",
+  "0xfb1d54",
+  "movss   xmm0, dword ptr [esi+0A0h]"
+ ],
+ [
+  "0xfb1d10",
+  "sub_FB1D10",
+  "0xfb1dd5",
+  "movss   xmm1, dword ptr [esi+0A0h]"
+ ],
+ [
+  "0xfbc980",
+  "sub_FBC980",
+  "0xfbcb54",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xfd2ae0",
+  "sub_FD2AE0",
+  "0xfd2fe9",
+  "movss   dword ptr [edx+0A0h], xmm0"
+ ],
+ [
+  "0xfd2ae0",
+  "sub_FD2AE0",
+  "0xfd38a9",
+  "mov     eax, [edx+0A0h]"
+ ],
+ [
+  "0xfd4210",
+  "sub_FD4210",
+  "0xfd43b2",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xfd45c0",
+  "sub_FD45C0",
+  "0xfd461e",
+  "lea     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xfd48d0",
+  "sub_FD48D0",
+  "0xfd49c2",
+  "mov     [esi+0A0h], eax"
+ ],
+ [
+  "0xfd5e00",
+  "sub_FD5E00",
+  "0xfd615d",
+  "mov     edx, [ebx+0A0h]"
+ ],
+ [
+  "0xfd68e0",
+  "sub_FD68E0",
+  "0xfd69bb",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xfd6ec0",
+  "sub_FD6EC0",
+  "0xfd735b",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0xfd6ec0",
+  "sub_FD6EC0",
+  "0xfd737b",
+  "push    dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xfd6ec0",
+  "sub_FD6EC0",
+  "0xfd7386",
+  "mov     [edi+0A0h], eax"
+ ],
+ [
+  "0xfd8180",
+  "sub_FD8180",
+  "0xfd827a",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xfd8620",
+  "sub_FD8620",
+  "0xfd88d3",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xfd8bb0",
+  "sub_FD8BB0",
+  "0xfd8d18",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xfe43f0",
+  "sub_FE43F0",
+  "0xfe447c",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xfe43f0",
+  "sub_FE43F0",
+  "0xfe44b6",
+  "mov     [eax+0A0h], esi"
+ ],
+ [
+  "0xfe44d0",
+  "sub_FE44D0",
+  "0xfe4540",
+  "mov     [edi+0A0h], ecx"
+ ],
+ [
+  "0xfe7060",
+  "sub_FE7060",
+  "0xfe7076",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0xfe7060",
+  "sub_FE7060",
+  "0xfe7097",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xfe7060",
+  "sub_FE7060",
+  "0xfe70a1",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0xfe70e0",
+  "sub_FE70E0",
+  "0xfe71c0",
+  "lea     eax, [ebx+0A0h]"
+ ],
+ [
+  "0xfe7990",
+  "sub_FE7990",
+  "0xfe7c12",
+  "mov     ecx, [ebx+0A0h]"
+ ],
+ [
+  "0xfe7de0",
+  "sub_FE7DE0",
+  "0xfe7e5a",
+  "add     esi, [ebx+0A0h]"
+ ],
+ [
+  "0xfe7de0",
+  "sub_FE7DE0",
+  "0xfe7ea9",
+  "mov     esi, [ebx+0A0h]"
+ ],
+ [
+  "0xfe83a0",
+  "sub_FE83A0",
+  "0xfe89df",
+  "movzx   eax, word ptr [edi+0A0h]"
+ ],
+ [
+  "0xfe8ed0",
+  "sub_FE8ED0",
+  "0xfe8eea",
+  "mov     [esi+0A0h], ecx"
+ ],
+ [
+  "0xfe8ed0",
+  "sub_FE8ED0",
+  "0xfe8f00",
+  "mov     [esi+0A0h], ecx"
+ ],
+ [
+  "0xfe8f10",
+  "sub_FE8F10",
+  "0xfe8f17",
+  "mov     ecx, [ecx+0A0h]"
+ ],
+ [
+  "0xfe9010",
+  "sub_FE9010",
+  "0xfe901c",
+  "mov     ecx, [edi+0A0h]"
+ ],
+ [
+  "0xfe9010",
+  "sub_FE9010",
+  "0xfe9040",
+  "push    dword ptr [edi+0A0h]"
+ ],
+ [
+  "0xfe9010",
+  "sub_FE9010",
+  "0xfe9055",
+  "mov     ecx, [edi+0A0h]"
+ ],
+ [
+  "0xff2520",
+  "sub_FF2520",
+  "0xff25bd",
+  "movsx   eax, word ptr [esi+0A0h]"
+ ],
+ [
+  "0xff2520",
+  "sub_FF2520",
+  "0xff25c8",
+  "mov     [esi+0A0h], dx"
+ ],
+ [
+  "0xff2610",
+  "sub_FF2610",
+  "0xff2765",
+  "cmp     [edi+0A0h], ax"
+ ],
+ [
+  "0xff2610",
+  "sub_FF2610",
+  "0xff276e",
+  "mov     [edi+0A0h], ax"
+ ],
+ [
+  "0xff8190",
+  "sub_FF8190",
+  "0xff8232",
+  "mov     [ebx+0A0h], eax"
+ ],
+ [
+  "0xff8190",
+  "sub_FF8190",
+  "0xff8286",
+  "push    dword ptr [ebx+0A0h]"
+ ],
+ [
+  "0xffaef0",
+  "sub_FFAEF0",
+  "0xffaefd",
+  "lea     ecx, [eax+0A0h]"
+ ],
+ [
+  "0xffaf10",
+  "sub_FFAF10",
+  "0xffaf17",
+  "lea     ecx, [ecx+0A0h]"
+ ],
+ [
+  "0xffaf30",
+  "sub_FFAF30",
+  "0xffafb4",
+  "lea     ecx, [esi+0A0h]"
+ ],
+ [
+  "0x1006b60",
+  "sub_1006B60",
+  "0x1006e1d",
+  "movzx   eax, word ptr [esi+0A0h]"
+ ],
+ [
+  "0x1006f70",
+  "sub_1006F70",
+  "0x100750c",
+  "mov     al, [ecx+0A0h]"
+ ],
+ [
+  "0x1006f70",
+  "sub_1006F70",
+  "0x100751b",
+  "movzx   eax, byte ptr [ecx+0A0h]; jumptable 01006F8D case 27"
+ ],
+ [
+  "0x1010350",
+  "sub_1010350",
+  "0x1010418",
+  "mov     dword ptr [ebx+0A0h], offset sub_100D980"
+ ],
+ [
+  "0x10113e0",
+  "sub_10113E0",
+  "0x10115a7",
+  "mov     eax, [ecx+0A0h]"
+ ],
+ [
+  "0x10113e0",
+  "sub_10113E0",
+  "0x10115c0",
+  "mov     eax, [eax+0A0h]"
+ ],
+ [
+  "0x1011a70",
+  "sub_1011A70",
+  "0x1011ad7",
+  "mov     edi, [ebx+0A0h]"
+ ],
+ [
+  "0x1011a70",
+  "sub_1011A70",
+  "0x1011af6",
+  "mov     eax, [ebx+0A0h]"
+ ],
+ [
+  "0x1011a70",
+  "sub_1011A70",
+  "0x1011b06",
+  "mov     eax, [ebx+0A0h]"
+ ],
+ [
+  "0x1011a70",
+  "sub_1011A70",
+  "0x1011b3a",
+  "mov     ecx, [ebx+0A0h]"
+ ],
+ [
+  "0x1011a70",
+  "sub_1011A70",
+  "0x1011b4c",
+  "mov     ecx, [ebx+0A0h]"
+ ],
+ [
+  "0x1011a70",
+  "sub_1011A70",
+  "0x1011ba1",
+  "mov     ecx, [ebx+0A0h]"
+ ],
+ [
+  "0x1011a70",
+  "sub_1011A70",
+  "0x1011bce",
+  "mov     eax, [ebx+0A0h]"
+ ],
+ [
+  "0x1011a70",
+  "sub_1011A70",
+  "0x1011bdd",
+  "mov     ecx, [ebx+0A0h]"
+ ],
+ [
+  "0x1011a70",
+  "sub_1011A70",
+  "0x1011c0f",
+  "movq    qword ptr [ecx+0A0h], xmm0"
+ ],
+ [
+  "0x1011a70",
+  "sub_1011A70",
+  "0x1011c31",
+  "mov     ecx, [ebx+0A0h]"
+ ],
+ [
+  "0x1011a70",
+  "sub_1011A70",
+  "0x1011c40",
+  "mov     ecx, [ebx+0A0h]"
+ ],
+ [
+  "0x1011a70",
+  "sub_1011A70",
+  "0x1011c53",
+  "mov     eax, [ebx+0A0h]"
+ ],
+ [
+  "0x1012210",
+  "sub_1012210",
+  "0x1012370",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0x1012210",
+  "sub_1012210",
+  "0x1012398",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0x1012210",
+  "sub_1012210",
+  "0x10123b2",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0x1012210",
+  "sub_1012210",
+  "0x10123d8",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0x1012eb0",
+  "sub_1012EB0",
+  "0x1013025",
+  "mov     [ebx+0A0h], edi"
+ ],
+ [
+  "0x1014840",
+  "sub_1014840",
+  "0x101494d",
+  "mov     eax, [edx+0A0h]"
+ ],
+ [
+  "0x1014840",
+  "sub_1014840",
+  "0x1014b70",
+  "movq    xmm0, qword ptr [ebx+0A0h]"
+ ],
+ [
+  "0x1014840",
+  "sub_1014840",
+  "0x1014baa",
+  "movq    xmm0, qword ptr [ebx+0A0h]"
+ ],
+ [
+  "0x1014840",
+  "sub_1014840",
+  "0x1014be1",
+  "movq    xmm0, qword ptr [ebx+0A0h]"
+ ],
+ [
+  "0x1014c20",
+  "sub_1014C20",
+  "0x1014c78",
+  "mov     [edx+0A0h], eax"
+ ],
+ [
+  "0x1014ca0",
+  "sub_1014CA0",
+  "0x1014ccf",
+  "movq    xmm0, qword ptr [ecx+0A0h]"
+ ],
+ [
+  "0x1014ca0",
+  "sub_1014CA0",
+  "0x1014d03",
+  "movq    xmm0, qword ptr [ecx+0A0h]"
+ ],
+ [
+  "0x1014ca0",
+  "sub_1014CA0",
+  "0x1014d37",
+  "movq    xmm0, qword ptr [ecx+0A0h]"
+ ],
+ [
+  "0x1016790",
+  "sub_1016790",
+  "0x10167d2",
+  "movq    xmm0, qword ptr [ecx+0A0h]"
+ ],
+ [
+  "0x1016840",
+  "sub_1016840",
+  "0x1016882",
+  "movq    xmm0, qword ptr [ecx+0A0h]"
+ ],
+ [
+  "0x10168f0",
+  "sub_10168F0",
+  "0x1016932",
+  "movq    xmm0, qword ptr [ecx+0A0h]"
+ ],
+ [
+  "0x10169a0",
+  "sub_10169A0",
+  "0x10169e2",
+  "movq    xmm0, qword ptr [ecx+0A0h]"
+ ],
+ [
+  "0x10180e0",
+  "sub_10180E0",
+  "0x1018101",
+  "mov     eax, [edx+0A0h]"
+ ],
+ [
+  "0x10180e0",
+  "sub_10180E0",
+  "0x101811a",
+  "mov     eax, [edx+0A0h]"
+ ],
+ [
+  "0x101b4f0",
+  "sub_101B4F0",
+  "0x101b55f",
+  "cmp     ecx, [eax+0A0h]"
+ ],
+ [
+  "0x101c9f0",
+  "sub_101C9F0",
+  "0x101ca1c",
+  "mov     eax, [ecx+0A0h]"
+ ],
+ [
+  "0x101d6d0",
+  "sub_101D6D0",
+  "0x101d6f5",
+  "lea     eax, [esi+0A0h]"
+ ],
+ [
+  "0x101d710",
+  "sub_101D710",
+  "0x101d735",
+  "lea     eax, [esi+0A0h]"
+ ],
+ [
+  "0x1029530",
+  "sub_1029530",
+  "0x10295a0",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0x102a4f0",
+  "sub_102A4F0",
+  "0x102a59e",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0x1034ff0",
+  "sub_1034FF0",
+  "0x103517b",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0x1034ff0",
+  "sub_1034FF0",
+  "0x10351ee",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0x1034ff0",
+  "sub_1034FF0",
+  "0x103552e",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0x1034ff0",
+  "sub_1034FF0",
+  "0x1035585",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0x1034ff0",
+  "sub_1034FF0",
+  "0x10356c5",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0x1034ff0",
+  "sub_1034FF0",
+  "0x1035738",
+  "call    dword ptr [eax+0A0h]"
+ ],
+ [
+  "0x1036090",
+  "sub_1036090",
+  "0x10360cf",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0x1036130",
+  "sub_1036130",
+  "0x1036169",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0x1036270",
+  "sub_1036270",
+  "0x1036284",
+  "mov     edx, [edi+0A0h]"
+ ],
+ [
+  "0x1036270",
+  "sub_1036270",
+  "0x103629d",
+  "mov     edx, [edi+0A0h]"
+ ],
+ [
+  "0x1036270",
+  "sub_1036270",
+  "0x10362af",
+  "add     dword ptr [edi+0A0h], 0FFFFFFE8h"
+ ],
+ [
+  "0x1036620",
+  "sub_1036620",
+  "0x1036630",
+  "mov     edx, [esi+0A0h]"
+ ],
+ [
+  "0x1036620",
+  "sub_1036620",
+  "0x103668e",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0x1036620",
+  "sub_1036620",
+  "0x10366c0",
+  "cmp     ecx, [esi+0A0h]"
+ ],
+ [
+  "0x1036730",
+  "sub_1036730",
+  "0x103676d",
+  "mov     edx, [edi+0A0h]"
+ ],
+ [
+  "0x1036bc0",
+  "sub_1036BC0",
+  "0x1036bc4",
+  "mov     edx, [ecx+0A0h]"
+ ],
+ [
+  "0x1036bf0",
+  "sub_1036BF0",
+  "0x1036c54",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0x103d1e0",
+  "sub_103D1E0",
+  "0x103d4f9",
+  "movss   xmm0, dword ptr [ecx+0A0h]"
+ ],
+ [
+  "0x103d1e0",
+  "sub_103D1E0",
+  "0x103d50a",
+  "movss   dword ptr [ecx+0A0h], xmm1"
+ ],
+ [
+  "0x1043f40",
+  "LoadUIResource",
+  "0x104416f",
+  "lea     eax, [edi+0A0h]"
+ ],
+ [
+  "0x1047260",
+  "sub_1047260",
+  "0x10472bb",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0x1047b70",
+  "sub_1047B70",
+  "0x1047bb9",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0x1047ca0",
+  "sub_1047CA0",
+  "0x1047d27",
+  "mov     esi, [edi+0A0h]"
+ ],
+ [
+  "0x104a600",
+  "sub_104A600",
+  "0x104a665",
+  "call    dword ptr [edx+0A0h]"
+ ],
+ [
+  "0x104ca30",
+  "sub_104CA30",
+  "0x104ca54",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0x104cd80",
+  "sub_104CD80",
+  "0x104cfa9",
+  "movss   xmm6, dword ptr [edi+0A0h]"
+ ],
+ [
+  "0x104dc00",
+  "sub_104DC00",
+  "0x104df58",
+  "movss   dword ptr [edi+0A0h], xmm0"
+ ],
+ [
+  "0x104fbb0",
+  "sub_104FBB0",
+  "0x104fbef",
+  "mov     dword ptr [ecx+0A0h], 3E4CCCCDh"
+ ],
+ [
+  "0x1050d10",
+  "sub_1050D10",
+  "0x1050ed4",
+  "movss   xmm0, dword ptr [esi+0A0h]"
+ ],
+ [
+  "0x1087500",
+  "sub_1087500",
+  "0x10875f5",
+  "mov     dword ptr [edx+0A0h], 0"
+ ],
+ [
+  "0x10a39f0",
+  "sub_10A39F0",
+  "0x10a3acb",
+  "call    dword ptr [edx+0A0h]"
+ ],
+ [
+  "0x10aaf90",
+  "sub_10AAF90",
+  "0x10ab0b9",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0x10abeb0",
+  "sub_10ABEB0",
+  "0x10abfe1",
+  "add     dword ptr [edi+0A0h], 0Dh"
+ ],
+ [
+  "0x10b9330",
+  "sub_10B9330",
+  "0x10b936f",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0x10be950",
+  "sub_10BE950",
+  "0x10be978",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0x10dbaf0",
+  "sub_10DBAF0",
+  "0x10dbbcf",
+  "mov     byte ptr [esi+0A0h], 0"
+ ],
+ [
+  "0x10dbbf0",
+  "sub_10DBBF0",
+  "0x10dbc38",
+  "mov     edi, [esi+0A0h]"
+ ],
+ [
+  "0x10dbbf0",
+  "sub_10DBBF0",
+  "0x10dbc72",
+  "mov     byte ptr [esi+0A0h], 0"
+ ],
+ [
+  "0x10dc1d0",
+  "sub_10DC1D0",
+  "0x10dc38f",
+  "lea     ecx, [ebx+0A0h]; void *"
+ ],
+ [
+  "0x10e20e0",
+  "sub_10E20E0",
+  "0x10e2133",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0x10e2220",
+  "sub_10E2220",
+  "0x10e2287",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0x10e23d0",
+  "sub_10E23D0",
+  "0x10e2437",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0x10e2470",
+  "sub_10E2470",
+  "0x10e24cf",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0x10e2ac0",
+  "sub_10E2AC0",
+  "0x10e2ae7",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0x10e31f0",
+  "sub_10E31F0",
+  "0x10e3223",
+  "cmp     dword ptr [esi+0A0h], 10h"
+ ],
+ [
+  "0x10e31f0",
+  "sub_10E31F0",
+  "0x10e3250",
+  "mov     dword ptr [esi+0A0h], 0Fh"
+ ],
+ [
+  "0x10e75c0",
+  "sub_10E75C0",
+  "0x10e760d",
+  "mov     dword ptr [ecx+0A0h], 0"
+ ],
+ [
+  "0x10e7a70",
+  "sub_10E7A70",
+  "0x10e7b69",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0x10e7bf0",
+  "sub_10E7BF0",
+  "0x10e7ce3",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0x10e7d10",
+  "sub_10E7D10",
+  "0x10e7e3a",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0x10e8140",
+  "sub_10E8140",
+  "0x10e8178",
+  "mov     ebx, [edi+0A0h]"
+ ],
+ [
+  "0x10e8140",
+  "sub_10E8140",
+  "0x10e81a7",
+  "mov     [edi+0A0h], eax"
+ ],
+ [
+  "0x10e8d70",
+  "sub_10E8D70",
+  "0x10e8eab",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0x10e9ea0",
+  "sub_10E9EA0",
+  "0x10ea6a3",
+  "mov     ecx, [eax+0A0h]"
+ ],
+ [
+  "0x10e9ea0",
+  "sub_10E9EA0",
+  "0x10ea6fb",
+  "mov     dword ptr [eax+0A0h], 0"
+ ],
+ [
+  "0x10ebaf0",
+  "sub_10EBAF0",
+  "0x10ebc2e",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0x10ff8c0",
+  "sub_10FF8C0",
+  "0x10ff995",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0x10ffa20",
+  "sub_10FFA20",
+  "0x10ffa8e",
+  "push    dword ptr [edi+0A0h]"
+ ],
+ [
+  "0x10ffa20",
+  "sub_10FFA20",
+  "0x10ffa99",
+  "mov     eax, [edi+0A0h]"
+ ],
+ [
+  "0x10ffa20",
+  "sub_10FFA20",
+  "0x10ffade",
+  "mov     eax, [edi+0A0h]"
+ ],
+ [
+  "0x10ffa20",
+  "sub_10FFA20",
+  "0x10ffafa",
+  "mov     ebx, [edi+0A0h]"
+ ],
+ [
+  "0x10ffa20",
+  "sub_10FFA20",
+  "0x10ffb1a",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0x10ffc20",
+  "sub_10FFC20",
+  "0x10ffcaa",
+  "mov     ecx, [esi+0A0h]"
+ ],
+ [
+  "0x10ffc20",
+  "sub_10FFC20",
+  "0x10ffd71",
+  "cmp     [esi+0A0h], ebx"
+ ],
+ [
+  "0x10fffb0",
+  "sub_10FFFB0",
+  "0x1100005",
+  "lea     ecx, [esi+0A0h]"
+ ],
+ [
+  "0x1101770",
+  "sub_1101770",
+  "0x11017e8",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0x1101770",
+  "sub_1101770",
+  "0x1101801",
+  "mov     [esi+0A0h], eax"
+ ],
+ [
+  "0x11018c0",
+  "sub_11018C0",
+  "0x1101974",
+  "mov     eax, [edi+0A0h]"
+ ],
+ [
+  "0x11018c0",
+  "sub_11018C0",
+  "0x1101981",
+  "lea     ecx, [edi+0A0h]"
+ ],
+ [
+  "0x11018c0",
+  "sub_11018C0",
+  "0x110198c",
+  "mov     esi, [edi+0A0h]"
+ ],
+ [
+  "0x1101fa0",
+  "sub_1101FA0",
+  "0x1102013",
+  "lea     ecx, [ebx+0A0h]"
+ ],
+ [
+  "0x1102140",
+  "sub_1102140",
+  "0x110216e",
+  "lea     eax, [esi+0A0h]"
+ ],
+ [
+  "0x11022f0",
+  "sub_11022F0",
+  "0x11022ff",
+  "lea     ebx, [ecx+0A0h]"
+ ],
+ [
+  "0x11041c0",
+  "sub_11041C0",
+  "0x11042f5",
+  "mov     dword ptr [edi+0A0h], 0"
+ ],
+ [
+  "0x1104370",
+  "sub_1104370",
+  "0x11043fb",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0x1105be0",
+  "sub_1105BE0",
+  "0x1105c2f",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0x1105dd0",
+  "sub_1105DD0",
+  "0x1105e20",
+  "mov     dword ptr [edi+0A0h], 3"
+ ],
+ [
+  "0x1105fe0",
+  "sub_1105FE0",
+  "0x110601a",
+  "cmp     dword ptr [esi+0A0h], 3"
+ ],
+ [
+  "0x11060f0",
+  "sub_11060F0",
+  "0x1106309",
+  "push    dword ptr [ebx+0A0h]; int"
+ ],
+ [
+  "0x1106500",
+  "sub_1106500",
+  "0x11065d8",
+  "push    dword ptr [esi+0A0h]"
+ ],
+ [
+  "0x110be80",
+  "sub_110BE80",
+  "0x110beba",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0x110c3c0",
+  "sub_110C3C0",
+  "0x110c72d",
+  "mov     [esi+0A0h], eax"
+ ],
+ [
+  "0x110d0a0",
+  "sub_110D0A0",
+  "0x110d1c1",
+  "cmp     esi, [ebx+0A0h]"
+ ],
+ [
+  "0x110d0a0",
+  "sub_110D0A0",
+  "0x110d64a",
+  "cmp     esi, [ebx+0A0h]"
+ ],
+ [
+  "0x110d0a0",
+  "sub_110D0A0",
+  "0x110d656",
+  "mov     eax, [ebx+0A0h]"
+ ],
+ [
+  "0x110d0a0",
+  "sub_110D0A0",
+  "0x110d68d",
+  "mov     [ebx+0A0h], eax"
+ ],
+ [
+  "0x1110e60",
+  "sub_1110E60",
+  "0x1110eb8",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0x1110f40",
+  "sub_1110F40",
+  "0x1110f7d",
+  "mov     edi, [esi+0A0h]"
+ ],
+ [
+  "0x1110f40",
+  "sub_1110F40",
+  "0x1110fa3",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0x11110a0",
+  "sub_11110A0",
+  "0x11110d5",
+  "sub     eax, [esi+0A0h]"
+ ],
+ [
+  "0x11110a0",
+  "sub_11110A0",
+  "0x1111142",
+  "sub     eax, [esi+0A0h]"
+ ],
+ [
+  "0x11110a0",
+  "sub_11110A0",
+  "0x1111161",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0x11110a0",
+  "sub_11110A0",
+  "0x1111293",
+  "sub     eax, [esi+0A0h]"
+ ],
+ [
+  "0x11110a0",
+  "sub_11110A0",
+  "0x11112a9",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0x11110a0",
+  "sub_11110A0",
+  "0x11112f9",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0x11110a0",
+  "sub_11110A0",
+  "0x111133d",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0x11110a0",
+  "sub_11110A0",
+  "0x1111381",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0x11110a0",
+  "sub_11110A0",
+  "0x11113c5",
+  "mov     eax, [esi+0A0h]"
+ ],
+ [
+  "0x1113200",
+  "sub_1113200",
+  "0x1113270",
+  "mov     byte ptr [edi+0A0h], 1"
+ ],
+ [
+  "0x11185d0",
+  "sub_11185D0",
+  "0x111864c",
+  "mov     byte ptr [esi+0A0h], 0"
+ ],
+ [
+  "0x1118770",
+  "sub_1118770",
+  "0x11189d4",
+  "mov     ebx, [edi+0A0h]"
+ ],
+ [
+  "0x1118770",
+  "sub_1118770",
+  "0x1118a08",
+  "mov     byte ptr [edi+0A0h], 0"
+ ],
+ [
+  "0x1118ac0",
+  "sub_1118AC0",
+  "0x1118bb1",
+  "lea     ebx, [esi+0A0h]"
+ ],
+ [
+  "0x1119dd0",
+  "sub_1119DD0",
+  "0x1119efb",
+  "lea     eax, [esi+0A0h]"
+ ],
+ [
+  "0x111be20",
+  "sub_111BE20",
+  "0x111bec1",
+  "mov     ecx, [edi+0A0h]"
+ ],
+ [
+  "0x111c860",
+  "sub_111C860",
+  "0x111c8ca",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0x1120650",
+  "sub_1120650",
+  "0x11206a4",
+  "mov     dword ptr [esi+0A0h], 0Fh"
+ ],
+ [
+  "0x1120740",
+  "sub_1120740",
+  "0x11207d2",
+  "cmp     dword ptr [esi+0A0h], 10h"
+ ],
+ [
+  "0x1120740",
+  "sub_1120740",
+  "0x11207fb",
+  "mov     dword ptr [esi+0A0h], 0Fh"
+ ],
+ [
+  "0x1122890",
+  "sub_1122890",
+  "0x1122927",
+  "mov     [edx+0A0h], ecx"
+ ],
+ [
+  "0x1122890",
+  "sub_1122890",
+  "0x1122b26",
+  "mov     [edx+0A0h], ebx"
+ ],
+ [
+  "0x1131ec0",
+  "sub_1131EC0",
+  "0x1131f7b",
+  "mov     dword ptr [esi+0A0h], 0"
+ ],
+ [
+  "0x113bc70",
+  "sub_113BC70",
+  "0x113bd36",
+  "mov     byte ptr [edi+0A0h], 0"
+ ],
+ [
+  "0x113bc70",
+  "sub_113BC70",
+  "0x113bd3d",
+  "and     dword ptr [edi+0A0h], 0FFFFFEFFh"
+ ]
+]
