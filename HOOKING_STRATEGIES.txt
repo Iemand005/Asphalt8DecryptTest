@@ -1,0 +1,53 @@
+=== KEY HOOKING & EXTRACTION STRATEGIES ===
+
+APPROACH 1: DEBUGGER BREAKPOINT (RECOMMENDED)
+------------------------------------------------------------------------
+1. Download x64dbg (https://x64dbg.com/)
+2. Launch the game WITHIN x64dbg (File > Open > executable)
+3. Set a breakpoint on address 0xe0d0e0 (XTEA_DeriveKey_XorFold16)
+4. Run the game (F5 or Run)
+5. When breakpoint hits (yellow screen):
+   - Press Alt+R to view register window
+   - Note: ecx = XTEAKey ptr, edx = chars/string ptr
+   - Or: right-click -> 'Dump' -> CPU to see disassembly
+   - Use 'Log' plugin or manually record the values
+6. Press F9 to continue execution
+7. Repeat 5 or 2 times to get multiple key samples
+
+LOG FILE FORMAT:
+key_string,derived_key_hex,date_time
+
+APPROACH 2: DLL INJECTOR (MORE COMPLEX)
+------------------------------------------------------------------------
+Create a DLL that:
+1. On DllMain attach, inline hooks 0xe0d0e0
+2. In the hook: capture ecx/edx parameters
+3. Write to key_log.txt in game directory
+4. Jump to original function so game continues
+5. Inject DLL at game launch (cmd: cd game_dir & your_dll.dll)
+
+APPROACH 3: X64DBG PLUGIN
+------------------------------------------------------------------------
+Write a simple x64dbg Python plugin that:
+1. Hooks the command or debug event
+2. When XTEA function is called, logs parameters
+3. Saves to a file
+
+APPROACH 4: POST-PROCESS EXE
+------------------------------------------------------------------------
+1. Use IDA to find where the GameString is set at PlayerProfile+0xA0
+2. Patch the exe to print the string to a file
+3. Run game once, read the printed string
+4. Use XTEA_DeriveKey_XorFold16(string) in Python
+5. Decrypt save files with xtea_py.py
+
+RECOMMENDED NEXT STEP:
+- Launch the game with x64dbg
+- Set breakpoint on 0xe0d0e0
+- Capture 3-5 key derivations
+- Try each key with: python xtea_py.py test --key <hex_key>
+
+KEY LOG TEMPLATE for x64dbg:
+ecx_val,edx_val,timestamp
+example: 0x12345678,0x402000,2026-01-15_10:30:00
+===========================================================================
