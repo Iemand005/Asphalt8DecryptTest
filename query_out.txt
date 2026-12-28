@@ -1,3 +1,116 @@
+==========================================================================================
+FUNC sub_E25810 0xe25810..0xe25816
+const char *sub_E25810()
+{
+  return "EncryptedStream";
+}
+
+==========================================================================================
+FUNC sub_E25A00 0xe25a00..0xe25a12
+int __thiscall sub_E25A00(DecryptingStream *this)
+{
+  DecryptingStream_Process(this);
+  return (*((int (__thiscall **)(int **))this->output + 18))(&this->output);
+}
+
+==========================================================================================
+FUNC sub_E0C260 0xe0c260..0xe0c400
+void __thiscall sub_E0C260(_DWORD *this, int a2, unsigned int redudnancyConfig)
+{
+  unsigned int *v4; // eax
+  unsigned int v5; // eax
+  unsigned int *v6; // ecx
+  int v7; // esi
+  struct_v6 *v8; // eax
+  struct _RTL_CRITICAL_SECTION *v9; // esi
+  struct_v6 *v10; // eax
+  logog::Message *v11; // eax
+  int v12; // [esp-10h] [ebp-40h]
+  int v13; // [esp-Ch] [ebp-3Ch]
+  int v14; // [esp-8h] [ebp-38h]
+  int v15; // [esp+1Ch] [ebp-14h] BYREF
+  unsigned int v16; // [esp+20h] [ebp-10h] BYREF
+  int v17; // [esp+2Ch] [ebp-4h]
+
+  *(this + 4) = 0;
+  *(this + 5) = a2;
+  *(this + 8) = redudnancyConfig;
+  if ( redudnancyConfig < 2 || redudnancyConfig > 0x64 )
+  {
+    v4 = (unsigned int *)&v15;
+    if ( redudnancyConfig >= 2 )
+      v4 = &v16;
+    v15 = 2;
+    v16 = redudnancyConfig;
+    v5 = *v4;
+    v6 = &v16;
+    if ( v5 <= 0x64 )
+      v6 = (unsigned int *)&v15;
+    v16 = 100;
+    v15 = v5;
+    *(this + 8) = *v6;
+    v7 = dword_13C8938;
+    if ( dword_13C8938 == 0 )
+    {
+      v8 = off_13C8914(28);
+      v7 = (int)v8;
+      if ( v8 != nullptr )
+      {
+        v8->gap0 = (logog::Message *)&logog::Mutex::`vftable';
+        InitializeCriticalSectionEx((LPCRITICAL_SECTION)&v8->dword4, 0, 0);
+      }
+      else
+      {
+        v7 = 0;
+      }
+      dword_13C8938 = v7;
+    }
+    v9 = (struct _RTL_CRITICAL_SECTION *)(v7 + 4);
+    EnterCriticalSection(v9);
+    if ( byte_13CC112 == 0 )
+    {
+      v10 = off_13C8914(240);
+      v16 = (unsigned int)v10;
+      v17 = 0;
+      if ( v10 != nullptr )
+      {
+        v10->dword4 = 0;
+        v10->dword8 = 0;
+        v10->dword28 = 0;
+        v10->dword4C = 0;
+        v10->dwordEC = 0;
+        v11 = logog::Message::Construct(
+                (logog::Message *)v10,
+                48,
+                (int)"..\\..\\src\\stream\\RedundantStream.cpp",
+                48,
+                v12,
+                v13,
+                v14,
+                &byte_13CC112,
+                0.0);
+      }
+      else
+      {
+        v11 = nullptr;
+      }
+      v17 = -1;
+      dword_13CD188 = (int)v11;
+    }
+    LeaveCriticalSection(v9);
+    EnterCriticalSection((LPCRITICAL_SECTION)(dword_13CD188 + 212));
+    (*(void (**)(int, const char *, ...))(*(_DWORD *)dword_13CD188 + 72))(
+      dword_13CD188,
+      "RedundantStream can save from %d to %d copies. Requested %d which was clamped to %d",
+      2,
+      100,
+      redudnancyConfig,
+      *(this + 8));
+    (*(void (__thiscall **)(int))(*(_DWORD *)dword_13CD188 + 60))(dword_13CD188);
+    LeaveCriticalSection((LPCRITICAL_SECTION)(dword_13CD188 + 212));
+  }
+}
+
 SEG '.text' 0x9e1000..0x1236000
 SEG '.idata' 0x1236000..0x123688c
 SEG '.rdata' 0x123688c..0x137a000
@@ -5,56 +118,29 @@ SEG '.data' 0x137a000..0x13ce000
 SEG 'minATL' 0x13ce000..0x13cf000
 SEG '.tls' 0x13cf000..0x13d0000
 SEG '_RDATA' 0x13d0000..0x13d1000
+--- XREFS TO 0xe25810 (sub_E25810)
+  0xe25810 from 0x13b196c () type=1
+--- XREFS TO 0xd984b0 (sub_D984B0)
+  0xd984b0 from 0xd97107 () type=17
+--- XREFS TO 0x13c5d64 (dword_13C5D64)
+  0x13c5d64 from 0xb88ff9 () type=3
+  0x13c5d64 from 0xb8912d () type=3
+  0x13c5d64 from 0xb8a6dd () type=3
+  0x13c5d64 from 0xb8a88d () type=3
+  0x13c5d64 from 0x11988e0 (loc_11988E0) type=1
+  0x13c5d64 from 0x120abe7 () type=1
+  0x13c5d64 from 0x1226160 (sub_1226160) type=3
 ==========================================================================================
-DISASM 0xd97440..0xd97498
-0xd97440: call    sub_D99580
-0xd97441: mov     edi, eax
-0xd97443: mov     [esp+94h+var_64], 0
-0xd9744b: mov     [esp+94h+var_60], 0
-0xd97453: mov     [esp+94h+var_5C], 0
-0xd9745b: mov     ecx, edi
-0xd9745d: shr     ecx, 2
-0xd97460: push    ecx
-0xd97461: lea     ecx, [esp+98h+var_64]
-0xd97465: mov     byte ptr [esp+98h+var_4], 2
-0xd9746d: call    sub_ADC510
-0xd97472: mov     eax, [ebx]
-0xd97474: push    edi
-0xd97475: mov     edi, [esp+98h+var_64]
-0xd97479: push    edi
-0xd9747a: mov     ecx, ebx
-0xd9747c: call    dword ptr [eax+20h]
-0xd9747f: mov     eax, [esp+94h+var_80]
-0xd97483: mov     edx, [esp+94h+var_60]
-0xd97487: add     eax, 0A0h
-0xd9748c: sub     edx, edi
-0xd9748e: push    eax
-0xd9748f: sar     edx, 2
-0xd97492: mov     ecx, edi
-0xd97494: call    XTEA_TransformBlocks8
-==========================================================================================
-DISASM 0xd97f00..0xd97f58
-0xd97f00: call    dword ptr [eax+54h]
-0xd97f03: mov     [ebp+encrypted], 0
-0xd97f0a: mov     [ebp+var_54], 0
-0xd97f11: mov     [ebp+var_50], 0
-0xd97f18: lea     eax, [ebp+encrypted]
-0xd97f1b: push    eax; output
-0xd97f1c: mov     byte ptr [ebp+var_4], 6
-0xd97f20: mov     edx, [ebp+dataSize]; dataSize
-0xd97f23: mov     ecx, [ebp+blocks]; data
-0xd97f26: lea     eax, [edi+0A0h]
-0xd97f2c: push    eax; keySource
-0xd97f2d: call    XTEA_EncryptBlocks
-0xd97f32: mov     ecx, [ebp+encrypted]
-0xd97f35: mov     eax, [ebp+var_54]
-0xd97f38: sub     eax, ecx
-0xd97f3a: add     esp, 8
-0xd97f3d: and     eax, 0FFFFFFFCh
-0xd97f40: push    eax; Size
-0xd97f41: push    ecx; Src
-0xd97f42: lea     ecx, [ebp+fileBuffer]
-0xd97f48: call    TheJetStreaminstep
-0xd97f4d: mov     eax, [ebp+var_74]
-0xd97f50: push    4
-0xd97f52: lea     ecx, [ebp+profileDoc]
+NAMES
+  0xd99420 ProfileDocument_GetSourceString
+  0xe0b4e0 FileBuffer_LoadAndProcess
+  0xe25b50 DecryptingStream_Process
+  0x1288b28 aRedundantstrea
+  0x1288bf0 aRedundantstrea_0
+  0x12c4ab8 ??_R2RedundantStream@stream@jet@@8
+  0x12c4acc ??_R1A@?0A@EA@RedundantStream@stream@jet@@8
+  0x12c4ae8 ??_R3RedundantStream@stream@jet@@8
+  0x12c4af8 ??_R4RedundantStream@stream@jet@@6B@
+  0x13b1144 ??_R0?AVRedundantStream@stream@jet@@@8
+  0x13b114c aAvredundantstr
+  0x13b1174 ??_7RedundantStream@stream@jet@@6B@

@@ -1,3 +1,5 @@
 {
-  "scan_text": ["+0B0h", "+0A4h", "+0ACh"]
+  "names_like": ["loadandprocess", "getsourcestring", "redundant", "decryptingstream", "encryptingstream"],
+  "decompile": ["0xe25810", "0xe25a00", "0xe0c260"],
+  "xrefs_to": ["0xe25810", "0xd984b0", "0x13c5d64"]
 }
