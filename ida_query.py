@@ -49,11 +49,14 @@ def dump_func(ea, maxlen=40000):
 for item in q.get("decompile", []):
     dump_func(ea_of(item))
 
+for i in range(ida_segment.get_segm_qty()):
+    seg = ida_segment.getnseg(i)
+    w("SEG %s %s..%s" % (seg.name, hex(seg.start_ea), hex(seg.end_ea)))
+
 for item in q.get("disasm", []):
     ea = ea_of(item)
-    f = ida_funcs.get_func(ea)
-    start = f.start_ea if f else ea
-    end = f.end_ea if f else ea + int(q.get("disasm_len", 128))
+    start = ea
+    end = ea + int(q.get("disasm_len", 128))
     w("=" * 90)
     w("DISASM %s..%s" % (hex(start), hex(end)))
     a = start
@@ -77,20 +80,43 @@ if q.get("strings_like"):
     needles = [s.lower() for s in q["strings_like"]]
     w("=" * 90)
     w("STRINGS")
-    for i in range(ida_strlist.get_strlist_qty()):
-        entry = ida_strlist.get_strlist_item(i)
+    for entry in idautils.Strings():
         try:
-            s = ida_bytes.get_strlit_contents(entry.ea, -1, entry.type)
+            t = str(entry)
         except Exception:
-            s = None
-        if s is None:
             continue
-        try:
-            t = s.decode("utf-8")
-        except Exception:
-            t = repr(s)
         if any(n in t.lower() for n in needles):
-            w("  %s %s %r" % (hex(entry.ea), str(entry.type), t))
+            w("  %s %s %r" % (hex(entry.ea), str(entry.strtype), t))
+
+if q.get("scan_text"):
+    needles = q["scan_text"]
+    w("=" * 90)
+    w("SCAN %r" % needles)
+    for seg_i in range(ida_segment.get_segm_qty()):
+        seg = ida_segment.getnseg(seg_i)
+        if seg.name not in ("1", ".text"):
+            continue
+        a = seg.start_ea
+        while a < seg.end_ea:
+            f = ida_funcs.get_func(a)
+            if f:
+                a = f.start_ea
+                end = f.end_ea
+                fn = ida_name.get_name(a) or hex(a)
+                hits = []
+                cur = a
+                while cur < end:
+                    line = idc.generate_disasm_line(cur, 0)
+                    if any(n in line for n in needles):
+                        hits.append("%s: %s" % (hex(cur), line))
+                    cur = idc.next_head(cur, end)
+                if hits:
+                    w("FUNC %s %s" % (fn, hex(a)))
+                    for h in hits:
+                        w("  " + h)
+                a = end
+            else:
+                a = idc.next_head(a, seg.end_ea)
 
 if q.get("names_like"):
     needles = [s.lower() for s in q["names_like"]]
