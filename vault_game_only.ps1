@@ -36,8 +36,9 @@ public class GameVault {
       new Guid("77BC582B-F0A6-4E15-4E80-61736B6F3B29")  // Windows Credentials
     };
     foreach (Guid web in vaults) {
+    Guid vg = web;
     IntPtr h;
-    int hr = VaultOpenVault(ref web, 0, out h);
+    int hr = VaultOpenVault(ref vg, 0, out h);
     if (hr != 0) { Console.WriteLine("open vault " + web + " hr=0x" + hr.ToString("x8")); continue; }
     int count; IntPtr items;
     hr = VaultEnumerateItems(h, 512, out count, out items);

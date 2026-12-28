@@ -1,3 +1,7 @@
 {
-  "decompile": ["0xb865b0", "0xed1b20", "0xed18b0", "0xb8aaa0", "0xb8ab10", "0xa135a0", "0xd97050", "0xd97140", "0xb8a3a0"]
+  "xrefs_to": ["0xb89db0", "0xb8ab10", "0xed1df0", "0xd96610", "0xa2e7d0"],
+  "strings_like": ["dataprotection", "applicationdata", "containers", "localsettings", "roaming", "token", "salt", "hash", "sha", "md5"],
+  "decompile": ["0xa31700", "0xa31670", "0xa31790", "0xa31820", "0xa2af18", "0xb8a3a0"],
+  "disasm": ["0x1262530"],
+  "disasm_len": 48
 }
