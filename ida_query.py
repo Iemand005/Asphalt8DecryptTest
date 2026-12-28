@@ -129,7 +129,7 @@ if q.get("names_like"):
     needles = [s.lower() for s in q["names_like"]]
     w("=" * 90)
     w("NAMES")
-    for ea, name in ida_name.get_namelist():
+    for ea, name in idautils.Names():
         if any(n in name.lower() for n in needles):
             w("  %s %s" % (hex(ea), name))
 
