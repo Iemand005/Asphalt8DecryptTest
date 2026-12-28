@@ -43,7 +43,16 @@ public class GameVault {
       for (int i = 0; i < count; i++) {
         IntPtr cur = IntPtr.Add(items, i * sz);
         VAULT_ITEM_WIN8 it = (VAULT_ITEM_WIN8)Marshal.PtrToStructure(cur, typeof(VAULT_ITEM_WIN8));
-        Console.WriteLine("item#" + i + " types res=" + ElemType(it.pResourceElement) + " ident=" + ElemType(it.pIdentityElement) + " auth=" + ElemType(it.pAuthenticatorElement) + " pkg=" + ElemType(it.pPackageSid) + " schema=" + it.SchemaId);
+        if (i == 0) {
+          foreach (var kv in new[] { new { n="res", p=it.pResourceElement }, new { n="ident", p=it.pIdentityElement }, new { n="pkg", p=it.pPackageSid } }) {
+            if (kv.p != IntPtr.Zero) {
+              Console.Write("elem " + kv.n + ":");
+              for (int q = 0; q < 24; q += 4) Console.Write(" " + Marshal.ReadInt32(kv.p, q).ToString("x8"));
+              Console.WriteLine();
+            }
+          }
+          Console.WriteLine("friendly_ptr=" + it.pszCredentialFriendlyName + " props=" + it.dwPropertiesCount + " flags=" + it.dwFlags);
+        }
         string res = Elem(it.pResourceElement) ?? "";
         string idn = Elem(it.pIdentityElement) ?? "";
         string both = (res + " " + idn).ToLowerInvariant();
