@@ -1,0 +1,99 @@
+HAS ['DecodeInstruction', 'DecodePrecedingInstruction', 'DecodePreviousInstruction', 'GetInstructionList', 'Names', 'StructMembers', 'Structs', 'XrefTypeName', '__name__', 'ida_name']
+TYPE PlayerProfile True PlayerProfile
+  size 920
+    0x0 settingsFileName GameString
+    0x20 sourceString GameString
+    0x40 fileStream JetStream
+    0x240 unk_038 uint8_t[16]
+    0x2c0 hashNext void *
+    0x2e0 unk_04C uint8_t[12]
+    0x340 unk_04Cunt _DWORD *
+    0x380 unk_04Cunta int
+    0x540 serializationMode uint32_t
+    0x560 encryptionMode ProfileEncryption
+    0x580 encryptionKeySource GameString
+    0x5a0 redundancyConfig void *
+    0x5c0 gap78 _BYTE[160]
+    0xac0 dword158 _DWORD
+    0xae0 dword15C _DWORD
+    0xb00 dword160 _DWORD
+    0xb20 gap164 _BYTE[16]
+    0xba0 dword174 _DWORD
+    0xbc0 dword178 _DWORD
+    0xbe0 dword17C _DWORD
+    0xc00 dword180 _DWORD
+    0xc20 gap184 _BYTE[24]
+    0xce0 dword19C _DWORD
+    0xd00 dword1A0 _DWORD
+    0xd20 dword1A4 _DWORD
+    0xd40 dword1A8 _DWORD
+    0xd60 gap1AC _BYTE[24]
+    0xe20 dword1C4 _DWORD
+    0xe40 dword1C8 _DWORD
+    0xe60 dword1CC _DWORD
+    0xe80 dword1D0 _DWORD
+    0xea0 gap1D4 _BYTE[24]
+    0xf60 dword1EC _DWORD
+    0xf80 dword1F0 _DWORD
+    0xfa0 dword1F4 _DWORD
+    0xfc0 dword1F8 _DWORD
+    0xfe0 gap1FC _BYTE[8]
+    0x1020 dword204 _DWORD
+    0x1040 dword208 _DWORD
+    0x1060 dword20C _DWORD
+    0x1080 gap210 _BYTE[124]
+    0x1460 dword28C _DWORD
+    0x1480 dword290 _DWORD
+    0x14a0 dword294 _DWORD
+    0x14c0 dword298 _DWORD
+    0x14e0 dword29C _DWORD
+    0x1500 dword2A0 _DWORD
+    0x1520 gap2A4 _BYTE[12]
+    0x1580 dword2B0 _DWORD
+    0x15c0 dword2B8 _DWORD
+    0x1600 dword2C0 _DWORD
+    0x1640 dword2C8 _DWORD
+    0x1660 gap2CC _BYTE[12]
+    0x16c0 ?heyr@@3HA __time64_t
+    0x1700 dword2E0 _DWORD
+    0x1720 gap2E4 _BYTE[16]
+    0x17a0 dword2F4 _DWORD
+    0x17c0 dword2F8 _DWORD
+    0x17e0 dword2FC _DWORD
+    0x1800 dword300 _DWORD
+    0x1820 gap304 _BYTE[92]
+    0x1b00 dword360 _DWORD
+    0x1b20 dword364 _DWORD
+    0x1b40 dword368 _DWORD
+    0x1b60 dword36C _DWORD
+    0x1b80 gap370 _BYTE[24]
+    0x1c40 dword388 _DWORD
+    0x1c60 dword38C _DWORD
+    0x1c80 dword390 _DWORD
+    0x1ca0 dword394 _DWORD
+TYPE ProfileDocument False ProfileDocument
+TYPE GameString True GameString
+  size 4
+    0x0 data GameStringData *
+TYPE GameStringData True GameStringData
+  size 32
+    0x0 length GameString *
+    0x20 unk_04 int (__thiscall *)(GameString *)
+    0x40 chars2 char *
+    0x60 chars char *
+    0x80 unk_10 int
+    0xa0 unk_14 int
+    0xc0 unk_18 int
+    0xe0 refCount int *
+TYPE XTEAKey True XTEAKey
+  size 16
+    0x0 words uint32_t[4]
+TYPE struct_this_2 True struct_this_2
+  size 36
+    0x0 gap0 _BYTE[12]
+    0x60 charC char
+    0x68 gapD _BYTE[7]
+    0xa0 dword14 _DWORD
+    0xc0 char18 char
+    0xc8 gap19 _BYTE[7]
+    0x100 dword20 _DWORD
