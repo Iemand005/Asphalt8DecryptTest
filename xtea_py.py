@@ -15,8 +15,20 @@ import sys
 import os
 
 
+def _ensure_key_words(k):
+    """Ensure key is 4 uint32_t values. Accepts 16 bytes or 4 uint32_t."""
+    if len(k) == 16:
+        # 16 bytes -> 4 uint32_t LE
+        return list(struct.unpack('<4I', k))
+    elif len(k) == 4:
+        return list(k)
+    else:
+        raise ValueError(f"Key must be 16 bytes (4 uint32_t) or 4 uint32_t, got {len(k)} elements")
+
+
 def XTEA_EncryptBlock(v, k):
-    """Encrypt 8 bytes (2 x uint32_t) with 16 rounds, delta 0x9E3779B9."""
+    """Encrypt 8 bytes (2 x uint32_t) with 32 rounds, delta 0x9E3779B9."""
+    k = _ensure_key_words(k)
     v0, v1 = v
     sum_val = 0
     for _ in range(32):
@@ -27,9 +39,10 @@ def XTEA_EncryptBlock(v, k):
 
 
 def XTEA_DecryptBlock(v, k):
-    """Decrypt 8 bytes (2 x uint32_t) with 16 rounds, delta 0x61C88647."""
+    """Decrypt 8 bytes (2 x uint32_t) with 32 rounds, delta 0x9E3779B9 (reverse)."""
+    k = _ensure_key_words(k)
     v0, v1 = v
-    sum_val = 0xC6EF3720  # 16 * 0x9E3779B9 = 0xC6EF3720
+    sum_val = 0x9E3779B9 * 32  # = 0xC6EF3720
     for _ in range(32):
         v1 -= ((v0 << 4) ^ (v0 >> 5)) + v0 ^ sum_val + k[(sum_val >> 11) & 3]
         v0 -= ((v1 << 4) ^ (v1 >> 5)) + v1 ^ sum_val + k[sum_val & 3]
@@ -83,7 +96,7 @@ def XTEA_EncryptBlocks(data, key):
     for i in range(n_blocks):
         block = padded[i * 8:(i + 1) * 8]
         v = list(struct.unpack('<II', block))
-        encrypted = XTEA_EncryptBlock(v, list(key))
+        encrypted = XTEA_EncryptBlock(v, key)
         result.extend(struct.pack('<II', *encrypted))
     return bytes(result)
 
@@ -102,7 +115,7 @@ def XTEA_DecryptBlocks(data, key):
     for i in range(n_blocks):
         block = data[i * 8:(i + 1) * 8]
         v = list(struct.unpack('<II', block))
-        decrypted = XTEA_DecryptBlock(v, list(key))
+        decrypted = XTEA_DecryptBlock(v, key)
         result.extend(struct.pack('<II', *decrypted))
 
     # Remove zero padding - the last bytes may be padding
