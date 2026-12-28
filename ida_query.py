@@ -51,7 +51,7 @@ for item in q.get("decompile", []):
 
 for i in range(ida_segment.get_segm_qty()):
     seg = ida_segment.getnseg(i)
-    w("SEG %r %s..%s" % (seg.name, hex(seg.start_ea), hex(seg.end_ea)))
+    w("SEG %r %s..%s" % (ida_segment.get_segm_name(seg), hex(seg.start_ea), hex(seg.end_ea)))
 
 for item in q.get("disasm", []):
     ea = ea_of(item)
@@ -94,7 +94,7 @@ if q.get("scan_text"):
     w("SCAN %r" % needles)
     for seg_i in range(ida_segment.get_segm_qty()):
         seg = ida_segment.getnseg(seg_i)
-        if seg.name not in ("1", ".text"):
+        if seg.start_ea != 0x9e1000:
             continue
         a = seg.start_ea
         while a < seg.end_ea:

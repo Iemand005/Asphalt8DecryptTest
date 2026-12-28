@@ -1,5 +1,3 @@
 {
-  "disasm": ["0xd97f20"],
-  "disasm_len": 16,
-  "scan_text": ["0A0h"]
+  "scan_text": ["+0A0h]"]
 }
