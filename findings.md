@@ -60,14 +60,21 @@ Binary key-value map (NOT XML):
 - All decrypted files consume 100% of payload bytes with 0 leftover.
 - Funny anti-tamper key name: each file stores a 4-number seed string under the literal key `"ERROR: corrupted file %s"`.
 
-### 6. Usage
+### 6. Usage (decrypt AND re-encrypt)
 ```powershell
-python asphalt8_decrypt.py                 # decrypts settings, profile, localprofile and .live variants if present
-python asphalt8_decrypt.py path\to\profile # decrypt specific files
+# Decrypt (default decrypts settings, profile, localprofile and .live variants if present)
+python asphalt8_decrypt.py
+python asphalt8_decrypt.py decrypt path\to\profile
+
+# Edit <file>.decrypted.json "values", then re-encrypt into a game-ready save file:
+python asphalt8_decrypt.py encrypt profile.decrypted.json -o profile.mod
+
+# Verify decrypt -> serialize -> encrypt reproduces originals byte-for-byte:
+python asphalt8_decrypt.py --selftest
 ```
-Outputs per input file:
-- `<file>.decrypted.bin`: exact decrypted inner stream (`u32 CRC32 || payload`)
-- `<file>.decrypted.json`: parsed key-value entries with types + verification metadata.
+- Re-encryption is verified to reproduce all 6 unmodified sample files **byte-for-byte** (both via JSON and raw tuples), and round-trips modified values with valid inner CRC32 + all 10 RedundantStream CRC32s.
+- Padding in XTEA plaintext is `0x00` bytes; `outerLen = align8(innerLen) + 4`.
+- Note for game acceptance: when editing your own save in place via its `.decrypted.json`, fields like `"ERROR: corrupted file %s"` (seed string), `Version`, and any embedded token strings are preserved. Cross-profile transplantation may still hit the `ProfileDocument` WinRT token check (`sub_B8A3A0`) which is separate from encryption.
 
 ---
 

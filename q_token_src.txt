@@ -1,0 +1,463 @@
+=== CUSTOM PY ===
+====================================================================================================
+FUNC sub_ED1B20 0xed1b20..0xed1df0
+_DWORD *__usercall sub_ED1B20@<eax>(int a1@<ebp>, int a2@<edi>, int a3@<esi>)
+{
+  HSTRING v3; // esi
+  int v4; // edi
+  int v5; // esi
+  int v6; // eax
+  int v7; // esi
+  PCWSTR StringRawBuffer; // esi
+  const WCHAR *v9; // esi
+  PCWSTR v10; // eax
+  _DWORD *v11; // eax
+  _DWORD *v12; // esi
+  unsigned __int64 v13; // xmm0_8
+  void *v14; // eax
+  int v16; // [esp-74h] [ebp-80h]
+  int v19; // [esp-68h] [ebp-74h]
+  int v20; // [esp-64h] [ebp-70h]
+  int v21; // [esp-60h] [ebp-6Ch]
+  int v22; // [esp-5Ch] [ebp-68h]
+  int v23; // [esp-58h] [ebp-64h]
+  int v24; // [esp-54h] [ebp-60h]
+  int v25; // [esp-54h] [ebp-60h]
+  int v26; // [esp-50h] [ebp-5Ch]
+  int v27; // [esp-50h] [ebp-5Ch]
+  HSTRING v28; // [esp-4Ch] [ebp-58h]
+  void *v29; // [esp-48h] [ebp-54h]
+  int v30; // [esp-44h] [ebp-50h]
+  int v31; // [esp-40h] [ebp-4Ch]
+  int v32; // [esp-3Ch] [ebp-48h]
+  int v33; // [esp-38h] [ebp-44h]
+  unsigned int v34; // [esp-34h] [ebp-40h]
+  __m128i v35; // [esp-30h] [ebp-3Ch] BYREF
+  int v36; // [esp-20h] [ebp-2Ch]
+  int v37; // [esp-1Ch] [ebp-28h]
+  int v38; // [esp-18h] [ebp-24h]
+  int v39; // [esp-14h] [ebp-20h]
+  struct _EXCEPTION_REGISTRATION_RECORD *ExceptionList; // [esp-Ch] [ebp-18h]
+  void *v41; // [esp-8h] [ebp-14h]
+  int v42; // [esp-4h] [ebp-10h]
+  int v43; // [esp+0h] [ebp-Ch]
+  void *v44; // [esp+4h] [ebp-8h]
+  int v45; // [esp+8h] [ebp-4h] BYREF
+  void *retaddr; // [esp+Ch] [ebp+0h]
+
+  v43 = a1;
+  v44 = retaddr;
+  v42 = -1;
+  v41 = &loc_11D20A1;
+  ExceptionList = NtCurrentTeb()->NtTib.ExceptionList;
+  v24 = sub_ED27E0(0);
+  v42 = 7;
+  v3 = (HSTRING)sub_ED2940();
+  v26 = sub_ED2890(v3);
+  WindowsDeleteString(v3);
+  v4 = sub_AAA250(v26);
+  v5 = sub_A31700(v24);
+  v6 = (*(int (__stdcall **)(int, int, int, int, int, int, int, int, int, int, int, int, int, void *, int, int, int, int, unsigned int, _DWORD, _DWORD, _DWORD, _DWORD, int, int, int, int, int *, struct _EXCEPTION_REGISTRATION_RECORD *, void *))(*(_DWORD *)v4 + 24))(
+         v4,
+         v5,
+         v16,
+         a2,
+         a3,
+         v19,
+         v20,
+         v21,
+         v22,
+         v4,
+         v24,
+         v26,
+         v5,
+         v29,
+         v30,
+         v31,
+         v32,
+         v33,
+         v34,
+         0,
+         0,
+         0,
+         0,
+         v36,
+         v37,
+         v38,
+         v39,
+         &v45,
+         ExceptionList,
+         &loc_11D20A1);
+  if ( v6 < 0 )
+    ((void (__stdcall *)(int))loc_9E1460)(v6);
+  LOBYTE(v42) = 6;
+  if ( v5 != 0 )
+    (*(void (__stdcall **)(int))(*(_DWORD *)v5 + 8))(v5);
+  v7 = sub_D70350(v4);
+  LOBYTE(v42) = 8;
+  v28 = (HSTRING)sub_ED2A00(v7, v42);
+  WindowsDeleteString(nullptr);
+  LOBYTE(v42) = 6;
+  if ( v7 != 0 )
+    (*(void (__stdcall **)(int))(*(_DWORD *)v7 + 8))(v7);
+  LOBYTE(v42) = 10;
+  StringRawBuffer = WindowsGetStringRawBuffer(v28, nullptr);
+  v9 = &StringRawBuffer[WindowsGetStringLen(v28)];
+  v10 = WindowsGetStringRawBuffer(v28, nullptr);
+  v34 = 15;
+  v33 = 0;
+  LOBYTE(v29) = 0;
+  sub_A34B30(v10, v9, v23);
+  LOBYTE(v42) = 11;
+  v35.m128i_i32[0] |= HIBYTE(v29) | (BYTE2(v29) << 8) | (BYTE1(v29) << 16) | ((unsigned __int8)v29 << 24);
+  v35.m128i_i32[1] |= HIBYTE(v30) | (BYTE2(v30) << 8) | (BYTE1(v30) << 16) | ((unsigned __int8)v30 << 24);
+  v35.m128i_i32[2] |= HIBYTE(v31) | (BYTE2(v31) << 8) | (BYTE1(v31) << 16) | ((unsigned __int8)v31 << 24);
+  v35.m128i_i32[3] |= HIBYTE(v32) | (BYTE2(v32) << 8) | (BYTE1(v32) << 16) | ((unsigned __int8)v32 << 24);
+  v11 = calloc(0x28u, 1u);
+  v12 = v11;
+  if ( g_MemoryTrackingEnabled != 0 && v11 != nullptr )
+    sub_D9EBF0((int)v11, 0x28u);
+  ++dword_13C4094;
+  ++dword_13C4180[35 * dword_13C4228];
+  if ( v12 != nullptr )
+  {
+    v13 = _mm_load_si128(&v35).m128i_u64[0];
+    v12[9] = 15;
+    v12[8] = 0;
+    *((_BYTE *)v12 + 16) = 0;
+    *(_QWORD *)v12 = v13;
+    *((_QWORD *)v12 + 1) = v35.m128i_i64[1];
+  }
+  else
+  {
+    v12 = nullptr;
+  }
+  LOBYTE(v42) = 10;
+  if ( v34 >= 0x10 )
+  {
+    v14 = v29;
+    if ( v29 != nullptr )
+    {
+      if ( g_MemoryTrackingEnabled != 0 )
+      {
+        MemoryManager_UnregisterAllocation(v29);
+        v14 = v29;
+      }
+      free(v14);
+    }
+  }
+  WindowsDeleteString(v28);
+  LOBYTE(v42) = 4;
+  (*(void (__cdecl **)(int, int))(*(_DWORD *)v4 + 8))(v4, v42);
+  LOBYTE(v42) = 1;
+  if ( v27 != 0 )
+    (*(void (__stdcall **)(int))(*(_DWORD *)v27 + 8))(v27);
+  v42 = -1;
+  if ( v25 != 0 )
+    (*(void (__stdcall **)(int))(*(_DWORD *)v25 + 8))(v25);
+  return v12;
+}
+
+====================================================================================================
+FUNC sub_ED18B0 0xed18b0..0xed18fd
+int sub_ED18B0()
+{
+  int v0; // edi
+  int i; // esi
+  int result; // eax
+  size_t v3; // [esp+0h] [ebp-10h]
+
+  v0 = dword_13CC174;
+  std::string::some_thing((_DWORD *)(dword_13CC174 + 16), (std::string *)thatonestringthing, nullptr, v3);
+  for ( i = 0; i < 4; ++i )
+    result = sub_A3AAD0(1u, *(_DWORD *)(v0 + 4 * i) % 0x19u + 97);
+  return result;
+}
+
+====================================================================================================
+FUNC sub_B8AB10 0xb8ab10..0xb8ac56
+DECOMPILE FAILED
+====================================================================================================
+FUNC sub_A81FA0 0xa81fa0..0xa82069
+_DWORD *__thiscall sub_A81FA0(_DWORD *this, int a2)
+{
+  std::string *v3; // edx
+  const char *v4; // ecx
+  size_t v6; // [esp+0h] [ebp-24h]
+
+  *(_BYTE *)this = 0;
+  *(this + 1) = 6;
+  *(this + 5) = 0;
+  *(this + 6) = 0;
+  *(this + 4) = &ustl::memblock::`vftable';
+  *(this + 7) = 0;
+  *(this + 8) = 0;
+  *(this + 9) = 0;
+  if ( *(_DWORD *)a2 != 0 )
+    v3 = *(std::string **)(*(_DWORD *)a2 + 12);
+  else
+    v3 = (std::string *)thatonestringthing;
+  *(this + 15) = 15;
+  *(this + 14) = 0;
+  *((_BYTE *)this + 40) = 0;
+  if ( v3->_Mypair._Myval2._Bx._Buf[0] != 0 )
+    v4 = (const char *)strlen(v3->_Mypair._Myval2._Bx._Buf);
+  else
+    v4 = nullptr;
+  std::string::some_thing(this + 10, v3, v4, v6);
+  return this;
+}
+
+====================================================================================================
+FUNC sub_A2E7D0 0xa2e7d0..0xa2e87c
+int sub_A2E7D0()
+{
+  int v0; // eax
+  int v1; // esi
+  int v3; // [esp+14h] [ebp-24h] BYREF
+  _DWORD v4[4]; // [esp+18h] [ebp-20h] BYREF
+  int v5; // [esp+34h] [ebp-4h]
+
+  v4[0] = 1444025467;
+  v4[1] = 1172564035;
+  v4[2] = 369547412;
+  v4[3] = 395197598;
+  v3 = 0;
+  v5 = 0;
+  v0 = sub_114281C(L"Windows.Storage.ApplicationData", v4, &v3);
+  if ( v0 < 0 )
+    ((void (__stdcall *)(int))loc_9E1460)(v0);
+  v1 = sub_A31700(v3);
+  v5 = -1;
+  if ( v3 != 0 )
+    (*(void (__stdcall **)(int))(*(_DWORD *)v3 + 8))(v3);
+  return v1;
+}
+
+====================================================================================================
+FUNC sub_A31670 0xa31670..0xa316fd
+int __cdecl sub_A31670(int a1)
+{
+  int v1; // eax
+  int v2; // edx
+  int v3; // esi
+  int v5; // [esp+8h] [ebp-14h] BYREF
+  int v6; // [esp+18h] [ebp-4h]
+
+  v5 = 0;
+  v6 = 0;
+  v1 = (*(int (__stdcall **)(int, int *))(*(_DWORD *)a1 + 40))(a1, &v5);
+  if ( v1 < 0 )
+    ((void (__stdcall *)(int))loc_9E1460)(v1);
+  v2 = v5;
+  v3 = v5;
+  if ( v5 != 0 )
+  {
+    (*(void (__stdcall **)(int))(*(_DWORD *)v5 + 4))(v5);
+    v2 = v5;
+  }
+  v6 = -1;
+  if ( v2 != 0 )
+    (*(void (__stdcall **)(int))(*(_DWORD *)v2 + 8))(v2);
+  return v3;
+}
+
+====================================================================================================
+FUNC sub_A31790 0xa31790..0xa3181d
+int __cdecl sub_A31790(int a1)
+{
+  int v1; // eax
+  int v2; // edx
+  int v3; // esi
+  int v5; // [esp+8h] [ebp-14h] BYREF
+  int v6; // [esp+18h] [ebp-4h]
+
+  v5 = 0;
+  v6 = 0;
+  v1 = (*(int (__stdcall **)(int, int *))(*(_DWORD *)a1 + 32))(a1, &v5);
+  if ( v1 < 0 )
+    ((void (__stdcall *)(int))loc_9E1460)(v1);
+  v2 = v5;
+  v3 = v5;
+  if ( v5 != 0 )
+  {
+    (*(void (__stdcall **)(int))(*(_DWORD *)v5 + 4))(v5);
+    v2 = v5;
+  }
+  v6 = -1;
+  if ( v2 != 0 )
+    (*(void (__stdcall **)(int))(*(_DWORD *)v2 + 8))(v2);
+  return v3;
+}
+
+====================================================================================================
+FUNC sub_A2E930 0xa2e930..0xa2e9df
+int __thiscall sub_A2E930(void *this)
+{
+  int v2; // eax
+  int v3; // esi
+  int v5; // [esp+14h] [ebp-24h] BYREF
+  _DWORD v6[4]; // [esp+18h] [ebp-20h] BYREF
+  int v7; // [esp+34h] [ebp-4h]
+
+  v6[0] = 1654381512;
+  v6[1] = 1341446450;
+  v6[2] = -1769096810;
+  v6[3] = 1491648965;
+  v5 = 0;
+  v7 = 0;
+  v2 = sub_114281C(L"Windows.Foundation.PropertyValue", v6, &v5);
+  if ( v2 < 0 )
+    ((void (__stdcall *)(int))loc_9E1460)(v2);
+  v3 = sub_A319F0(v5, this);
+  v7 = -1;
+  if ( v5 != 0 )
+    (*(void (__stdcall **)(int))(*(_DWORD *)v5 + 8))(v5);
+  return v3;
+}
+
+====================================================================================================
+FUNC sub_D98BD0 0xd98bd0..0xd98e10
+char *__thiscall sub_D98BD0(char *this, _DWORD *a2, int a3)
+{
+  _DWORD *v4; // edi
+  int v5; // eax
+  _DWORD *v7; // esi
+  int *v8; // eax
+  int v9; // ecx
+  _DWORD *v10; // ecx
+  int v11; // esi
+  int v12; // eax
+  int v13; // eax
+  int v14; // edi
+  _DWORD *v15; // ecx
+  int v16; // eax
+  _DWORD *v17; // eax
+  _DWORD *v18; // ecx
+  _DWORD *v19; // [esp+10h] [ebp-E4h] BYREF
+  char v20[8]; // [esp+14h] [ebp-E0h] BYREF
+  _DWORD v21[2]; // [esp+1Ch] [ebp-D8h] BYREF
+  _BYTE v22[12]; // [esp+64h] [ebp-90h] BYREF
+  int v23; // [esp+70h] [ebp-84h]
+  _BYTE v24[12]; // [esp+80h] [ebp-74h] BYREF
+  int v25; // [esp+8Ch] [ebp-68h]
+  char v26[76]; // [esp+9Ch] [ebp-58h] BYREF
+  int v27; // [esp+F0h] [ebp-4h]
+
+  v4 = (_DWORD *)*a2;
+  v5 = a2[1];
+  if ( *a2 == v5 )
+    return this + 88;
+  if ( ((v5 - (_DWORD)v4) & 0xFFFFFFFC) != 4 )
+  {
+    sub_A4BEA0(8);
+    v27 = 3;
+    v12 = sub_BF9E90(v22, 0, 1);
+    LOBYTE(v27) = 4;
+    v13 = sub_D98F10(v12, v21);
+    LOBYTE(v27) = 3;
+    v14 = v13;
+    if ( v23 != 0 )
+    {
+      v15 = *(_DWORD **)(v23 + 28);
+      if ( v15 != nullptr )
+        --*v15;
+    }
+    sub_9E6380((PlayerProfile *)v22);
+    v27 = -1;
+    sub_A0CD80(v21);
+    if ( *(_DWORD *)(v14 + 4) != 8 )
+      return this + 88;
+    v16 = sub_BF9E90(v24, 1, 0);
+    v27 = 5;
+    v17 = (_DWORD *)sub_D98BD0(v16, a3);
+    v27 = -1;
+    v7 = v17;
+    if ( v25 != 0 )
+    {
+      v18 = *(_DWORD **)(v25 + 28);
+      if ( v18 != nullptr )
+        --*v18;
+    }
+    sub_9E6380((PlayerProfile *)v24);
+    return (char *)v7;
+  }
+  if ( *v4 == 0 )
+    return this + 88;
+  sub_D99530(&v19, *a2);
+  if ( v19 != nullptr )
+  {
+    if ( v19[3] == *(_DWORD *)(a3 + 4) )
+    {
+      v7 = v19 + 2;
+      sub_D98E10(v19 + 2, a3);
+      return (char *)v7;
+    }
+    return this + 88;
+  }
+  v8 = (int *)sub_D995B0(a3);
+  v27 = 0;
+  v9 = *v8;
+  v21[0] = v9;
+  if ( v9 != 0 )
+  {
+    v10 = *(_DWORD **)(v9 + 28);
+    if ( v10 != nullptr )
+      ++*v10;
+  }
+  LOBYTE(v27) = 1;
+  sub_CE4BC0(v8 + 2);
+  LOBYTE(v27) = 2;
+  v19 = v21;
+  v11 = *(_DWORD *)sub_D99A20(v20, v21, &v19);
+  LOBYTE(v27) = 0;
+  sub_D98EB0(v21);
+  v27 = -1;
+  sub_D98EB0(v26);
+  return (char *)(v11 + 8);
+}
+
+=== tail disasm of ProfileDocument_CheckStoredToken ===
+0xb8a320: call    WindowsDeleteString
+0xb8a325: mov     byte ptr [esp+0E4h+var_4], 6
+0xb8a32d: test    edi, edi
+0xb8a32f: jz      short loc_B8A337
+0xb8a331: mov     eax, [edi]
+0xb8a333: push    edi
+0xb8a334: call    dword ptr [eax+8]
+0xb8a337: mov     byte ptr [esp+0E4h+var_4], 3
+0xb8a33f: test    ebx, ebx
+0xb8a341: jz      short loc_B8A349
+0xb8a343: mov     eax, [ebx]
+0xb8a345: push    ebx
+0xb8a346: call    dword ptr [eax+8]
+0xb8a349: test    esi, esi
+0xb8a34b: jz      short loc_B8A356
+0xb8a34d: mov     eax, [esi+1Ch]
+0xb8a350: test    eax, eax
+0xb8a352: jz      short loc_B8A356
+0xb8a354: dec     dword ptr [eax]
+0xb8a356: mov     ecx, [esp+0E4h+var_50]
+0xb8a35d: test    ecx, ecx
+0xb8a35f: jz      short loc_B8A36A
+0xb8a361: mov     ecx, [ecx+1Ch]
+0xb8a364: test    ecx, ecx
+0xb8a366: jz      short loc_B8A36A
+0xb8a368: dec     dword ptr [ecx]
+0xb8a36a: mov     al, byte ptr [esp+0E4h+var_54+3]
+0xb8a371: mov     ecx, dword ptr [esp+0E4h+var_C]
+0xb8a378: mov     large fs:0, ecx
+0xb8a37f: pop     ecx
+0xb8a380: pop     edi
+0xb8a381: pop     esi
+0xb8a382: pop     ebx
+0xb8a383: mov     ecx, [esp+0D4h+var_14]
+0xb8a38a: xor     ecx, esp; StackCookie
+0xb8a38c: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xb8a391: mov     esp, ebp
+0xb8a393: pop     ebp
+0xb8a394: retn
+=== callers of sub_B89750 (save token writer) ===
+  from 0xa4c20f in 0xa4c1e0
+  from 0xb2d66e in 0xb2d180
+  from 0xb8a4ca in 0xb8a490

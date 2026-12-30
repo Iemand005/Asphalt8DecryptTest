@@ -1,0 +1,331 @@
+=== CUSTOM PY ===
+string ___was_deleted at 0x1263634
+  direct xref from 0xa4c17f in 0xa4c120
+     disasm: push    offset aWasDeleted; "___was_deleted"
+  direct xref from 0xa4c21c in 0xa4c1e0
+     disasm: push    offset aWasDeleted; "___was_deleted"
+  direct xref from 0xb8a3fd in 0xb8a3a0
+     disasm: push    offset aWasDeleted; "___was_deleted"
+  direct xref from 0xb8a4d6 in 0xb8a490
+     disasm: push    offset aWasDeleted; "___was_deleted"
+====================================================================================================
+FUNC ProfileDocument_LoadAndValidate 0xa4c120..0xa4c1dd
+bool __stdcall ProfileDocument_LoadAndValidate(PlayerProfile *document)
+{
+  PlayerProfile *this_1; // esi
+  Variant *VariantByKey; // eax
+  bool v4; // cl
+  char *data; // eax
+
+  this_1 = document;
+  if ( ProfileDocument_LoadFromFile(document) == 0 )
+    return false;
+  if ( ProfileDocument_CheckStoredToken(this_1) == 0 )
+  {
+    ClearOrReset((_DWORD *)&this_1->fileStream + 12);
+    return false;
+  }
+  document = nullptr;
+  String_AssignCString((GameString *)&document, "___was_deleted");
+  VariantByKey = GetVariantByKey((GameString *)&document);
+  v4 = *((_DWORD *)VariantByKey + 1) == 1 && *((_DWORD *)VariantByKey + 2) != 0;
+  if ( document != nullptr )
+  {
+    data = document->fileStream.data;
+    if ( data != nullptr )
+      --*(_DWORD *)data;
+  }
+  return !v4;
+}
+
+====================================================================================================
+FUNC ProfileDocument_SaveIfReady 0xa4c1e0..0xa4c2b7
+void __stdcall ProfileDocument_SaveIfReady(PlayerProfile *document)
+{
+  StringBuffer *v1; // eax
+  _DWORD *v2; // eax
+  int *refCount; // eax
+  unsigned __int64 v4; // rax
+  GameString v5; // [esp+Ch] [ebp-30h] BYREF
+  StringBuffer v6; // [esp+10h] [ebp-2Ch] BYREF
+  int v7; // [esp+38h] [ebp-4h]
+
+  sub_B89750();
+  v5.data = nullptr;
+  v7 = 0;
+  String_AssignCString(&v5, "___was_deleted");
+  v7 = 1;
+  v1 = LooksLikeDestroyFileStream(&v6, &v5);
+  LOBYTE(v7) = 2;
+  sub_D990B0(v1);
+  LOBYTE(v7) = 1;
+  if ( v6.field_0C != 0 )
+  {
+    v2 = *(_DWORD **)(v6.field_0C + 28);
+    if ( v2 != nullptr )
+      --*v2;
+  }
+  sub_9E6380((char **)&v6);
+  v7 = -1;
+  if ( v5.data != nullptr )
+  {
+    refCount = v5.data->refCount;
+    if ( refCount != nullptr )
+      --*refCount;
+  }
+  LODWORD(v4) = sub_DC8BD0();
+  if ( v4 > 0x100000 )
+    ProfileDocument_Save(document);
+}
+
+====================================================================================================
+FUNC sub_B8A3A0 0xb8a3a0..0xb8a484
+bool __thiscall sub_B8A3A0(PlayerProfile *this)
+{
+  PlayerProfile *v3; // eax
+  char *Value_0; // eax
+  char *v5; // esi
+  _DWORD *v6; // ecx
+  bool wasDeleted_1; // cl
+  int *refCount; // eax
+  _BYTE v9[12]; // [esp+Ch] [ebp-2Ch] BYREF
+  int v10; // [esp+18h] [ebp-20h]
+  GameString wasDeleted; // [esp+28h] [ebp-10h] BYREF
+  int v12; // [esp+34h] [ebp-4h]
+
+  if ( ProfileDocument_LoadFromFile(this) == 0 )
+    return false;
+  if ( ProfileDocument_CheckStoredToken(this) == 0 )
+  {
+    ClearOrReset((_DWORD *)&this->fileStream + 12);
+    return false;
+  }
+  wasDeleted.data = nullptr;
+  v12 = 0;
+  String_AssignCString(&wasDeleted, "___was_deleted");
+  v12 = 1;
+  v3 = LooksLikeDestroyFileStream((PlayerProfile *)v9, &wasDeleted);
+  LOBYTE(v12) = 2;
+  Value_0 = SettingsDocument_GetValue_0((char *)this, v3);
+  LOBYTE(v12) = 1;
+  v5 = Value_0;
+  if ( v10 != 0 )
+  {
+    v6 = *(_DWORD **)(v10 + 28);
+    if ( v6 != nullptr )
+      --*v6;
+  }
+  sub_9E6380((PlayerProfile *)v9);
+  wasDeleted_1 = *((_DWORD *)v5 + 1) == 1 && *((_DWORD *)v5 + 2) != 0;
+  if ( wasDeleted.data != nullptr )
+  {
+    refCount = wasDeleted.data->refCount;
+    if ( refCount != nullptr )
+      --*refCount;
+  }
+  return !wasDeleted_1;
+}
+
+====================================================================================================
+FUNC SaveLocalProfileData 0xb8a490..0xb8a553
+void __thiscall SaveLocalProfileData(PlayerProfile *this)
+{
+  unsigned __int64 v2; // rax
+  StringBuffer *v3; // eax
+  _DWORD *v4; // eax
+  int *refCount; // eax
+  StringBuffer v6; // [esp+Ch] [ebp-2Ch] BYREF
+  GameString v7; // [esp+28h] [ebp-10h] BYREF
+  int v8; // [esp+34h] [ebp-4h]
+
+  LODWORD(v2) = sub_DC8BD0();
+  if ( v2 > 0x100000 )
+  {
+    sub_B89750();
+    v7.data = nullptr;
+    v8 = 0;
+    String_AssignCString(&v7, "___was_deleted");
+    v8 = 1;
+    v3 = LooksLikeDestroyFileStream(&v6, &v7);
+    LOBYTE(v8) = 2;
+    sub_D990B0(v3);
+    LOBYTE(v8) = 1;
+    if ( v6.field_0C != 0 )
+    {
+      v4 = *(_DWORD **)(v6.field_0C + 28);
+      if ( v4 != nullptr )
+        --*v4;
+    }
+    sub_9E6380((char **)&v6);
+    v8 = -1;
+    if ( v7.data != nullptr )
+    {
+      refCount = v7.data->refCount;
+      if ( refCount != nullptr )
+        --*refCount;
+    }
+    ProfileDocument_Save(this);
+  }
+}
+
+GameString globals for ___was_deleted: []
+Total functions referencing ___was_deleted: 4
+====================================================================================================
+FUNC ProfileDocument_LoadAndValidate 0xa4c120..0xa4c1dd
+bool __stdcall ProfileDocument_LoadAndValidate(PlayerProfile *document)
+{
+  PlayerProfile *this_1; // esi
+  Variant *VariantByKey; // eax
+  bool v4; // cl
+  char *data; // eax
+
+  this_1 = document;
+  if ( ProfileDocument_LoadFromFile(document) == 0 )
+    return false;
+  if ( ProfileDocument_CheckStoredToken(this_1) == 0 )
+  {
+    ClearOrReset((_DWORD *)&this_1->fileStream + 12);
+    return false;
+  }
+  document = nullptr;
+  String_AssignCString((GameString *)&document, "___was_deleted");
+  VariantByKey = GetVariantByKey((GameString *)&document);
+  v4 = *((_DWORD *)VariantByKey + 1) == 1 && *((_DWORD *)VariantByKey + 2) != 0;
+  if ( document != nullptr )
+  {
+    data = document->fileStream.data;
+    if ( data != nullptr )
+      --*(_DWORD *)data;
+  }
+  return !v4;
+}
+
+====================================================================================================
+FUNC ProfileDocument_SaveIfReady 0xa4c1e0..0xa4c2b7
+void __stdcall ProfileDocument_SaveIfReady(PlayerProfile *document)
+{
+  StringBuffer *v1; // eax
+  _DWORD *v2; // eax
+  int *refCount; // eax
+  unsigned __int64 v4; // rax
+  GameString v5; // [esp+Ch] [ebp-30h] BYREF
+  StringBuffer v6; // [esp+10h] [ebp-2Ch] BYREF
+  int v7; // [esp+38h] [ebp-4h]
+
+  sub_B89750();
+  v5.data = nullptr;
+  v7 = 0;
+  String_AssignCString(&v5, "___was_deleted");
+  v7 = 1;
+  v1 = LooksLikeDestroyFileStream(&v6, &v5);
+  LOBYTE(v7) = 2;
+  sub_D990B0(v1);
+  LOBYTE(v7) = 1;
+  if ( v6.field_0C != 0 )
+  {
+    v2 = *(_DWORD **)(v6.field_0C + 28);
+    if ( v2 != nullptr )
+      --*v2;
+  }
+  sub_9E6380((char **)&v6);
+  v7 = -1;
+  if ( v5.data != nullptr )
+  {
+    refCount = v5.data->refCount;
+    if ( refCount != nullptr )
+      --*refCount;
+  }
+  LODWORD(v4) = sub_DC8BD0();
+  if ( v4 > 0x100000 )
+    ProfileDocument_Save(document);
+}
+
+====================================================================================================
+FUNC sub_B8A3A0 0xb8a3a0..0xb8a484
+bool __thiscall sub_B8A3A0(PlayerProfile *this)
+{
+  PlayerProfile *v3; // eax
+  char *Value_0; // eax
+  char *v5; // esi
+  _DWORD *v6; // ecx
+  bool wasDeleted_1; // cl
+  int *refCount; // eax
+  _BYTE v9[12]; // [esp+Ch] [ebp-2Ch] BYREF
+  int v10; // [esp+18h] [ebp-20h]
+  GameString wasDeleted; // [esp+28h] [ebp-10h] BYREF
+  int v12; // [esp+34h] [ebp-4h]
+
+  if ( ProfileDocument_LoadFromFile(this) == 0 )
+    return false;
+  if ( ProfileDocument_CheckStoredToken(this) == 0 )
+  {
+    ClearOrReset((_DWORD *)&this->fileStream + 12);
+    return false;
+  }
+  wasDeleted.data = nullptr;
+  v12 = 0;
+  String_AssignCString(&wasDeleted, "___was_deleted");
+  v12 = 1;
+  v3 = LooksLikeDestroyFileStream((PlayerProfile *)v9, &wasDeleted);
+  LOBYTE(v12) = 2;
+  Value_0 = SettingsDocument_GetValue_0((char *)this, v3);
+  LOBYTE(v12) = 1;
+  v5 = Value_0;
+  if ( v10 != 0 )
+  {
+    v6 = *(_DWORD **)(v10 + 28);
+    if ( v6 != nullptr )
+      --*v6;
+  }
+  sub_9E6380((PlayerProfile *)v9);
+  wasDeleted_1 = *((_DWORD *)v5 + 1) == 1 && *((_DWORD *)v5 + 2) != 0;
+  if ( wasDeleted.data != nullptr )
+  {
+    refCount = wasDeleted.data->refCount;
+    if ( refCount != nullptr )
+      --*refCount;
+  }
+  return !wasDeleted_1;
+}
+
+====================================================================================================
+FUNC SaveLocalProfileData 0xb8a490..0xb8a553
+void __thiscall SaveLocalProfileData(PlayerProfile *this)
+{
+  unsigned __int64 v2; // rax
+  StringBuffer *v3; // eax
+  _DWORD *v4; // eax
+  int *refCount; // eax
+  StringBuffer v6; // [esp+Ch] [ebp-2Ch] BYREF
+  GameString v7; // [esp+28h] [ebp-10h] BYREF
+  int v8; // [esp+34h] [ebp-4h]
+
+  LODWORD(v2) = sub_DC8BD0();
+  if ( v2 > 0x100000 )
+  {
+    sub_B89750();
+    v7.data = nullptr;
+    v8 = 0;
+    String_AssignCString(&v7, "___was_deleted");
+    v8 = 1;
+    v3 = LooksLikeDestroyFileStream(&v6, &v7);
+    LOBYTE(v8) = 2;
+    sub_D990B0(v3);
+    LOBYTE(v8) = 1;
+    if ( v6.field_0C != 0 )
+    {
+      v4 = *(_DWORD **)(v6.field_0C + 28);
+      if ( v4 != nullptr )
+        --*v4;
+    }
+    sub_9E6380((char **)&v6);
+    v8 = -1;
+    if ( v7.data != nullptr )
+    {
+      refCount = v7.data->refCount;
+      if ( refCount != nullptr )
+        --*refCount;
+    }
+    ProfileDocument_Save(this);
+  }
+}

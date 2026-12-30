@@ -1,0 +1,886 @@
+=== CUSTOM PY ===
+====================================================================================================
+FUNC ProfileDocument_CheckStoredToken 0xb89db0..0xb8a395
+char __thiscall ProfileDocument_CheckStoredToken(PlayerProfile *this)
+{
+  _DWORD *v2; // eax
+  PlayerProfile *v3; // eax
+  _DWORD *v4; // ecx
+  HSTRING v5; // esi
+  HSTRING v6; // eax
+  HSTRING v7; // ebx
+  HSTRING v8; // eax
+  HSTRING v9; // edi
+  std::string *v10; // edx
+  const char *v11; // ecx
+  int v12; // eax
+  HSTRING v13; // esi
+  HRESULT v14; // eax
+  HSTRING v15; // eax
+  void *v16; // esi
+  void *v17; // esi
+  HSTRING v18; // esi
+  int v19; // eax
+  int v20; // eax
+  HSTRING v21; // esi
+  int v22; // eax
+  HSTRING v23; // eax
+  HRESULT v24; // eax
+  HSTRING v25; // eax
+  HSTRING v26; // esi
+  const WCHAR *StringRawBuffer; // eax
+  int v28; // eax
+  void *v29; // esi
+  void *v30; // esi
+  char *v31; // eax
+  GameStringData *data; // esi
+  char *chars2; // ecx
+  int *refCount; // eax
+  _DWORD *v35; // ecx
+  LPBOOL v37[6]; // [esp+38h] [ebp-E8h] BYREF
+  HSTRING v38; // [esp+50h] [ebp-D0h]
+  HSTRING v39; // [esp+54h] [ebp-CCh]
+  HSTRING v40; // [esp+58h] [ebp-C8h]
+  HSTRING string; // [esp+5Ch] [ebp-C4h]
+  HSTRING v42; // [esp+60h] [ebp-C0h]
+  HSTRING v43; // [esp+64h] [ebp-BCh]
+  void *v44[4]; // [esp+68h] [ebp-B8h] BYREF
+  int v45; // [esp+78h] [ebp-A8h]
+  unsigned int v46; // [esp+7Ch] [ebp-A4h]
+  void *Block[3]; // [esp+80h] [ebp-A0h] BYREF
+  int v48; // [esp+8Ch] [ebp-94h]
+  int v49; // [esp+90h] [ebp-90h]
+  unsigned int v50; // [esp+94h] [ebp-8Ch]
+  HSTRING v51; // [esp+9Ch] [ebp-84h]
+  HSTRING v52; // [esp+A0h] [ebp-80h]
+  HSTRING v53; // [esp+A4h] [ebp-7Ch]
+  void *v54[5]; // [esp+A8h] [ebp-78h] BYREF
+  unsigned int v55; // [esp+BCh] [ebp-64h]
+  HSTRING v56; // [esp+C0h] [ebp-60h] BYREF
+  HSTRING v57; // [esp+C4h] [ebp-5Ch] BYREF
+  HSTRING newString; // [esp+C8h] [ebp-58h] BYREF
+  int v59; // [esp+CCh] [ebp-54h] BYREF
+  int v60; // [esp+D0h] [ebp-50h] BYREF
+  GameString v61; // [esp+D4h] [ebp-4Ch] BYREF
+  CHAR MultiByteStr[16]; // [esp+D8h] [ebp-48h] BYREF
+  void *v63; // [esp+E8h] [ebp-38h]
+  unsigned int v64; // [esp+FCh] [ebp-24h]
+  int v65; // [esp+11Ch] [ebp-4h]
+
+  v40 = (HSTRING)this;
+  v60 = 0;
+  v38 = (HSTRING)v37;
+  v37[0] = (LPBOOL)dword_13C65AC[0];
+  if ( dword_13C65AC[0] != 0 )
+  {
+    v2 = *(_DWORD **)(dword_13C65AC[0] + 28);
+    if ( v2 != nullptr )
+      ++*v2;
+  }
+  v65 = 0;
+  v3 = LooksLikeDestroyFileStream((PlayerProfile *)Block, (GameString *)&dword_13C5D68);
+  LOBYTE(v65) = 1;
+  SettingsDocument_GetValue_0((char *)this, v3);
+  LOBYTE(v65) = 0;
+  if ( v48 != 0 )
+  {
+    v4 = *(_DWORD **)(v48 + 28);
+    if ( v4 != nullptr )
+      --*v4;
+  }
+  sub_9E6380((PlayerProfile *)Block);
+  v65 = -1;
+  sub_D96610(&v60, v37[0]);
+  v65 = 3;
+  v61.data = nullptr;
+  v5 = (HSTRING)sub_A2E7D0();
+  v38 = v5;
+  LOBYTE(v65) = 4;
+  v6 = (HSTRING)sub_A31670(v5);
+  v7 = v6;
+  string = v6;
+  LOBYTE(v65) = 5;
+  if ( v6 != nullptr )
+    (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v6 + 4))(v6);
+  v52 = v7;
+  LOBYTE(v65) = 4;
+  if ( v7 != nullptr )
+    (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v7 + 8))(v7);
+  LOBYTE(v65) = 3;
+  if ( v5 != nullptr )
+    (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v5 + 8))(v5);
+  LOBYTE(v65) = 6;
+  v8 = (HSTRING)sub_A31790(v7);
+  v9 = v8;
+  v38 = v8;
+  LOBYTE(v65) = 7;
+  if ( v8 != nullptr )
+    (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v8 + 4))(v8);
+  v51 = v9;
+  LOBYTE(v65) = 6;
+  if ( v9 != nullptr )
+    (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v9 + 8))(v9);
+  v38 = nullptr;
+  LOBYTE(v65) = 9;
+  if ( *(_DWORD *)v40 != 0 )
+    v10 = *(std::string **)(*(_DWORD *)v40 + 12);
+  else
+    v10 = (std::string *)thatonestringthing;
+  v46 = 15;
+  v45 = 0;
+  LOBYTE(v44[0]) = 0;
+  if ( v10->_Mypair._Myval2._Bx._Buf[0] != 0 )
+    v11 = (const char *)strlen(v10->_Mypair._Myval2._Bx._Buf);
+  else
+    v11 = nullptr;
+  std::string::some_thing(v44, v10, v11, (size_t)v37[1]);
+  LOBYTE(v65) = 10;
+  v12 = sub_D51500(Block, v44);
+  LOBYTE(v65) = 11;
+  if ( *(_DWORD *)(v12 + 20) >= 8u )
+    v12 = *(_DWORD *)v12;
+  v13 = (HSTRING)sub_9E1780(0, (wchar_t *)v12);
+  v38 = v13;
+  LOBYTE(v65) = 15;
+  if ( v13 != nullptr )
+  {
+    v14 = WindowsDuplicateString(v13, &newString);
+    if ( v14 < 0 )
+      ((void (__stdcall *)(HRESULT))loc_9E1460)(v14);
+    v15 = newString;
+  }
+  else
+  {
+    v15 = nullptr;
+  }
+  v43 = v15;
+  v39 = v15;
+  WindowsDeleteString(v13);
+  LOBYTE(v65) = 13;
+  if ( v50 >= 8 )
+  {
+    v16 = Block[0];
+    if ( Block[0] != nullptr )
+    {
+      if ( g_MemoryTrackingEnabled != 0 )
+        MemoryManager_UnregisterAllocation(Block[0]);
+      free(v16);
+    }
+  }
+  LOBYTE(v65) = 8;
+  v50 = 7;
+  v49 = 0;
+  LOWORD(Block[0]) = 0;
+  if ( v46 >= 0x10 )
+  {
+    v17 = v44[0];
+    if ( v44[0] != nullptr )
+    {
+      if ( g_MemoryTrackingEnabled != 0 )
+        MemoryManager_UnregisterAllocation(v44[0]);
+      free(v17);
+    }
+  }
+  v46 = 15;
+  v45 = 0;
+  LOBYTE(v44[0]) = 0;
+  v18 = nullptr;
+  LOBYTE(v65) = 16;
+  v56 = nullptr;
+  if ( v9 != nullptr )
+  {
+    v19 = (**(int (__stdcall ***)(HSTRING, char *, HSTRING *))v9)(v9, &stru_1262530._Mypair._Myval2._Bx._Buf[8], &v56);
+    if ( v19 < 0 )
+      ((void (__stdcall *)(int))loc_9E1460)(v19);
+    v18 = v56;
+  }
+  v38 = v18;
+  LOBYTE(v65) = 17;
+  v20 = (*(int (__stdcall **)(HSTRING, HSTRING, char *))(*(_DWORD *)v18 + 32))(v18, v39, (char *)&v59 + 3);
+  if ( v20 < 0 )
+    ((void (__stdcall *)(int))loc_9E1460)(v20);
+  LOBYTE(v65) = 16;
+  (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v18 + 8))(v18);
+  if ( HIBYTE(v59) != 0 )
+  {
+    v21 = nullptr;
+    v56 = nullptr;
+    if ( v9 != nullptr )
+    {
+      v22 = (**(int (__stdcall ***)(HSTRING, char *, HSTRING *))v9)(v9, &stru_1262530._Mypair._Myval2._Bx._Buf[8], &v56);
+      if ( v22 < 0 )
+        ((void (__stdcall *)(int))loc_9E1460)(v22);
+      v21 = v56;
+    }
+    v53 = v21;
+    LOBYTE(v65) = 18;
+    v38 = (HSTRING)sub_A31820(v21, v39);
+    LOBYTE(v65) = 19;
+    v23 = (HSTRING)__abi_details::__abi_cast_Object_to_String(0, v38);
+    string = v23;
+    LOBYTE(v65) = 20;
+    if ( v23 != nullptr )
+    {
+      v24 = WindowsDuplicateString(v23, &v57);
+      if ( v24 < 0 )
+        ((void (__stdcall *)(HRESULT))loc_9E1460)(v24);
+      v25 = v57;
+    }
+    else
+    {
+      v25 = nullptr;
+    }
+    v42 = v25;
+    v40 = v25;
+    WindowsDeleteString(string);
+    LOBYTE(v65) = 18;
+    if ( v38 != nullptr )
+      (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v38 + 8))(v38);
+    LOBYTE(v65) = 16;
+    if ( v21 != nullptr )
+      (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v21 + 8))(v21);
+    v37[0] = nullptr;
+    LOBYTE(v65) = 21;
+    v26 = v40;
+    StringRawBuffer = WindowsGetStringRawBuffer(v40, nullptr);
+    WideCharToMultiByte(0xFDE9u, 0, StringRawBuffer, -1, MultiByteStr, 50, nullptr, v37[0]);
+    String_AssignCString(&v61, MultiByteStr);
+    WindowsDeleteString(v26);
+  }
+  else
+  {
+    sub_ED1DF0(MultiByteStr);
+    LOBYTE(v65) = 22;
+    v28 = sub_B8AB10(v54);
+    LOBYTE(v65) = 23;
+    if ( *(_DWORD *)(v28 + 20) >= 0x10u )
+      v28 = *(_DWORD *)v28;
+    String_AssignCString(&v61, (char *)v28);
+    LOBYTE(v65) = 22;
+    if ( v55 >= 0x10 )
+    {
+      v29 = v54[0];
+      if ( v54[0] != nullptr )
+      {
+        if ( g_MemoryTrackingEnabled != 0 )
+          MemoryManager_UnregisterAllocation(v54[0]);
+        free(v29);
+      }
+    }
+    LOBYTE(v65) = 16;
+    v55 = 15;
+    v54[4] = nullptr;
+    LOBYTE(v54[0]) = 0;
+    if ( v64 >= 0x10 )
+    {
+      v30 = v63;
+      if ( v63 != nullptr )
+      {
+        if ( g_MemoryTrackingEnabled != 0 )
+          MemoryManager_UnregisterAllocation(v63);
+        free(v30);
+      }
+    }
+  }
+  if ( v60 != 0 )
+    v31 = *(char **)(v60 + 8);
+  else
+    v31 = nullptr;
+  data = v61.data;
+  if ( v61.data != nullptr )
+    chars2 = v61.data->chars2;
+  else
+    chars2 = nullptr;
+  HIBYTE(v59) = v31 == chars2;
+  WindowsDeleteString(v39);
+  LOBYTE(v65) = 6;
+  if ( v9 != nullptr )
+    (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v9 + 8))(v9);
+  LOBYTE(v65) = 3;
+  if ( v7 != nullptr )
+    (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v7 + 8))(v7);
+  if ( data != nullptr )
+  {
+    refCount = data->refCount;
+    if ( refCount != nullptr )
+      --*refCount;
+  }
+  if ( v60 != 0 )
+  {
+    v35 = *(_DWORD **)(v60 + 28);
+    if ( v35 != nullptr )
+      --*v35;
+  }
+  return HIBYTE(v59);
+}
+
+====================================================================================================
+FUNC sub_D96610 0xd96610..0xd966ff
+_DWORD *__thiscall sub_D96610(_DWORD *this, _DWORD *a2, int a3)
+{
+  int v3; // eax
+  char v4; // cl
+  _DWORD *v5; // ecx
+  _DWORD *v6; // edx
+  char v7; // cl
+  _DWORD *v8; // eax
+  _DWORD *v9; // eax
+  _DWORD *v10; // ecx
+  _DWORD *result; // eax
+  int v12; // [esp+10h] [ebp-10h]
+
+  if ( *(this + 1) == 6 )
+  {
+    v12 = 0;
+    sub_A135A0(this + 10);
+    v3 = 0;
+    v4 = 1;
+  }
+  else
+  {
+    v3 = a3;
+    v12 = a3;
+    if ( a3 != 0 )
+    {
+      v5 = *(_DWORD **)(a3 + 28);
+      if ( v5 != nullptr )
+        ++*v5;
+    }
+    v4 = 2;
+  }
+  *a2 = v12;
+  if ( v12 != 0 )
+  {
+    v6 = *(_DWORD **)(v12 + 28);
+    if ( v6 != nullptr )
+      ++*v6;
+  }
+  v7 = v4 | 4;
+  if ( (v7 & 2) != 0 )
+  {
+    v7 &= ~2u;
+    if ( v3 != 0 )
+    {
+      v8 = *(_DWORD **)(v3 + 28);
+      if ( v8 != nullptr )
+        --*v8;
+    }
+  }
+  if ( (v7 & 1) != 0 && v12 != 0 )
+  {
+    v9 = *(_DWORD **)(v12 + 28);
+    if ( v9 != nullptr )
+      --*v9;
+  }
+  if ( a3 == 0 )
+    return a2;
+  v10 = *(_DWORD **)(a3 + 28);
+  result = a2;
+  if ( v10 != nullptr )
+    --*v10;
+  return result;
+}
+
+====================================================================================================
+FUNC sub_B89750 0xb89750..0xb89da4
+int __thiscall sub_B89750(HSTRING this)
+{
+  int v1; // eax
+  void *v2; // esi
+  void *v3; // esi
+  PlayerProfile *v4; // eax
+  _DWORD *v5; // eax
+  HSTRING v6; // esi
+  HSTRING v7; // eax
+  HSTRING v8; // ebx
+  HSTRING v9; // eax
+  HSTRING v10; // edi
+  GameStringData *data; // esi
+  GameString *length; // eax
+  int v13; // ecx
+  char *chars; // eax
+  HSTRING v15; // eax
+  WCHAR *v16; // ecx
+  char *v17; // eax
+  int v18; // ecx
+  HSTRING v19; // ecx
+  __int16 v20; // ax
+  std::string *v21; // edx
+  const char *v22; // ecx
+  int v23; // eax
+  HSTRING v24; // eax
+  HRESULT v25; // eax
+  void *v26; // eax
+  HSTRING v27; // eax
+  wchar_t *p_String; // eax
+  int v29; // ecx
+  int v30; // eax
+  int v31; // eax
+  void *v32; // eax
+  int *refCount; // eax
+  void **v34; // eax
+  size_t v36; // [esp+0h] [ebp-150h]
+  _BYTE v37[64]; // [esp+10h] [ebp-140h] BYREF
+  char v38[16]; // [esp+50h] [ebp-100h] BYREF
+  void *v39; // [esp+60h] [ebp-F0h]
+  int v40; // [esp+70h] [ebp-E0h]
+  unsigned int v41; // [esp+74h] [ebp-DCh]
+  void *Block[5]; // [esp+78h] [ebp-D8h] BYREF
+  unsigned int v43; // [esp+8Ch] [ebp-C4h]
+  HSTRING v44; // [esp+90h] [ebp-C0h]
+  HSTRING v45; // [esp+94h] [ebp-BCh]
+  _DWORD *v46; // [esp+98h] [ebp-B8h]
+  char v47; // [esp+9Ch] [ebp-B4h] BYREF
+  void *v48; // [esp+A0h] [ebp-B0h] BYREF
+  int v49; // [esp+A8h] [ebp-A8h]
+  int v50; // [esp+B0h] [ebp-A0h]
+  unsigned int v51; // [esp+B4h] [ebp-9Ch]
+  void *v52[4]; // [esp+B8h] [ebp-98h] BYREF
+  int v53; // [esp+C8h] [ebp-88h]
+  unsigned int v54; // [esp+CCh] [ebp-84h]
+  void ***v55; // [esp+D0h] [ebp-80h]
+  HSTRING v56; // [esp+D4h] [ebp-7Ch]
+  int cchWideChar; // [esp+D8h] [ebp-78h]
+  HSTRING v58; // [esp+DCh] [ebp-74h]
+  HSTRING v59; // [esp+E0h] [ebp-70h]
+  HSTRING string; // [esp+E4h] [ebp-6Ch]
+  int cbMultiByte; // [esp+E8h] [ebp-68h] BYREF
+  HSTRING newString; // [esp+ECh] [ebp-64h] BYREF
+  _DWORD v63[2]; // [esp+F0h] [ebp-60h] BYREF
+  __int64 v64; // [esp+F8h] [ebp-58h]
+  void **v65; // [esp+100h] [ebp-50h] BYREF
+  void *v66; // [esp+104h] [ebp-4Ch]
+  int v67; // [esp+108h] [ebp-48h]
+  int v68; // [esp+10Ch] [ebp-44h]
+  int v69; // [esp+110h] [ebp-40h]
+  char v70; // [esp+114h] [ebp-3Ch]
+  int v71; // [esp+118h] [ebp-38h]
+  wchar_t *String; // [esp+120h] [ebp-30h] BYREF
+  int v73; // [esp+130h] [ebp-20h]
+  unsigned int v74; // [esp+134h] [ebp-1Ch]
+  char v75; // [esp+13Bh] [ebp-15h] BYREF
+  GameString v76; // [esp+13Ch] [ebp-14h] BYREF
+  int v77; // [esp+14Ch] [ebp-4h]
+
+  newString = this;
+  v64 = 0;
+  v63[0] = &jet::stream::MemoryStream::`vftable';
+  v66 = nullptr;
+  v67 = 0;
+  v65 = &ustl::memblock::`vftable';
+  v68 = 0;
+  v69 = 0;
+  v70 = 0;
+  v71 = 0;
+  v77 = 0;
+  v46 = v63;
+  off_13B07E8();
+  LOBYTE(v77) = 1;
+  sub_ED1DF0(v38);
+  LOBYTE(v77) = 2;
+  v1 = sub_B8AB10(Block);
+  if ( *(_DWORD *)(v1 + 20) >= 0x10u )
+    v1 = *(_DWORD *)v1;
+  v76.data = nullptr;
+  LOBYTE(v77) = 4;
+  String_AssignCString(&v76, (char *)v1);
+  LOBYTE(v77) = 6;
+  if ( v43 >= 0x10 )
+  {
+    v2 = Block[0];
+    if ( Block[0] != nullptr )
+    {
+      if ( g_MemoryTrackingEnabled != 0 )
+        MemoryManager_UnregisterAllocation(Block[0]);
+      free(v2);
+    }
+  }
+  v43 = 15;
+  Block[4] = nullptr;
+  LOBYTE(Block[0]) = 0;
+  LOBYTE(v77) = 7;
+  if ( v41 >= 0x10 )
+  {
+    v3 = v39;
+    if ( v39 != nullptr )
+    {
+      if ( g_MemoryTrackingEnabled != 0 )
+        MemoryManager_UnregisterAllocation(v39);
+      free(v3);
+    }
+  }
+  v41 = 15;
+  v40 = 0;
+  LOBYTE(v39) = 0;
+  sub_A81FA0(&v76);
+  LOBYTE(v77) = 8;
+  v4 = LooksLikeDestroyFileStream((PlayerProfile *)&v47, (GameString *)&dword_13C5D68);
+  LOBYTE(v77) = 9;
+  sub_D98BD0(v4, v37);
+  LOBYTE(v77) = 8;
+  if ( v49 != 0 )
+  {
+    v5 = *(_DWORD **)(v49 + 28);
+    if ( v5 != nullptr )
+      --*v5;
+  }
+  sub_9E6380((PlayerProfile *)&v47);
+  LOBYTE(v77) = 7;
+  sub_A0CD80(v37);
+  v6 = (HSTRING)sub_A2E7D0();
+  v58 = v6;
+  LOBYTE(v77) = 10;
+  v7 = (HSTRING)sub_A31670(v6);
+  v8 = v7;
+  v56 = v7;
+  LOBYTE(v77) = 11;
+  if ( v7 != nullptr )
+    (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v7 + 4))(v7);
+  v44 = v8;
+  LOBYTE(v77) = 10;
+  if ( v8 != nullptr )
+    (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v8 + 8))(v8);
+  LOBYTE(v77) = 7;
+  if ( v6 != nullptr )
+    (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v6 + 8))(v6);
+  LOBYTE(v77) = 12;
+  v9 = (HSTRING)sub_A31790(v8);
+  v10 = v9;
+  v58 = v9;
+  LOBYTE(v77) = 13;
+  if ( v9 != nullptr )
+    (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v9 + 4))(v9);
+  v45 = v10;
+  LOBYTE(v77) = 12;
+  if ( v10 != nullptr )
+    (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v10 + 8))(v10);
+  LOBYTE(v77) = 14;
+  data = v76.data;
+  if ( v76.data != nullptr )
+    length = v76.data->length;
+  else
+    length = nullptr;
+  v13 = (int)&length->data + 1;
+  cbMultiByte = (int)&length->data + 1;
+  if ( v76.data != nullptr )
+    chars = v76.data->chars;
+  else
+    chars = thatonestringthing;
+  cchWideChar = MultiByteToWideChar(0, 0, chars, v13, nullptr, 0);
+  string = (HSTRING)((unsigned __int64)(unsigned int)cchWideChar >> 31 != 0 ? -1 : 2 * cchWideChar);
+  v15 = (HSTRING)calloc((size_t)string, 1u);
+  v16 = (WCHAR *)v15;
+  v59 = v15;
+  if ( g_MemoryTrackingEnabled != 0 && v15 != nullptr )
+  {
+    sub_D9EBF0((int)v15, (unsigned int)string);
+    v16 = (WCHAR *)v59;
+  }
+  ++dword_13C4094;
+  ++dword_13C4180[35 * dword_13C4228];
+  if ( data != nullptr )
+    v17 = data->chars;
+  else
+    v17 = thatonestringthing;
+  MultiByteToWideChar(0, 0, v17, cbMultiByte, v16, cchWideChar);
+  v74 = 7;
+  v73 = 0;
+  LOWORD(String) = 0;
+  if ( *(_WORD *)v59 != 0 )
+  {
+    v19 = v59;
+    string = (HSTRING)((char *)v59 + 2);
+    do
+    {
+      v20 = *(_WORD *)v19;
+      v19 = (HSTRING)((char *)v19 + 2);
+    }
+    while ( v20 != 0 );
+    v18 = ((char *)v19 - (char *)string) >> 1;
+  }
+  else
+  {
+    v18 = 0;
+  }
+  sub_9E2E60(v59, v18);
+  LOBYTE(v77) = 15;
+  if ( g_MemoryTrackingEnabled != 0 )
+    MemoryManager_UnregisterAllocation(v59);
+  free(v59);
+  v58 = nullptr;
+  LOBYTE(v77) = 16;
+  if ( *(_DWORD *)newString != 0 )
+    v21 = *(std::string **)(*(_DWORD *)newString + 12);
+  else
+    v21 = (std::string *)thatonestringthing;
+  v54 = 15;
+  v53 = 0;
+  LOBYTE(v52[0]) = 0;
+  if ( v21->_Mypair._Myval2._Bx._Buf[0] != 0 )
+  {
+    newString = (HSTRING)&v21->_Mypair._Myval2._Bx._Buf[1];
+    v22 = (const char *)strlen(v21->_Mypair._Myval2._Bx._Buf);
+  }
+  else
+  {
+    v22 = nullptr;
+  }
+  std::string::some_thing(v52, v21, v22, v36);
+  LOBYTE(v77) = 17;
+  v23 = sub_D51500(&v48, v52);
+  LOBYTE(v77) = 18;
+  if ( *(_DWORD *)(v23 + 20) >= 8u )
+    v23 = *(_DWORD *)v23;
+  v24 = (HSTRING)sub_9E1780(0, (wchar_t *)v23);
+  string = v24;
+  LOBYTE(v77) = 22;
+  if ( v24 != nullptr )
+  {
+    v25 = WindowsDuplicateString(v24, &newString);
+    if ( v25 < 0 )
+      ((void (__stdcall *)(HRESULT))loc_9E1460)(v25);
+    v59 = newString;
+    v56 = newString;
+    v24 = string;
+  }
+  else
+  {
+    v59 = nullptr;
+    v56 = nullptr;
+  }
+  WindowsDeleteString(v24);
+  LOBYTE(v77) = 20;
+  if ( v51 >= 8 )
+  {
+    v26 = v48;
+    string = (HSTRING)v48;
+    if ( v48 != nullptr )
+    {
+      if ( g_MemoryTrackingEnabled != 0 )
+      {
+        MemoryManager_UnregisterAllocation(v48);
+        v26 = string;
+      }
+      free(v26);
+    }
+  }
+  LOBYTE(v77) = 15;
+  v51 = 7;
+  v50 = 0;
+  LOWORD(v48) = 0;
+  if ( v54 >= 0x10 )
+  {
+    v27 = (HSTRING)v52[0];
+    string = (HSTRING)v52[0];
+    if ( v52[0] != nullptr )
+    {
+      if ( g_MemoryTrackingEnabled != 0 )
+      {
+        MemoryManager_UnregisterAllocation(v52[0]);
+        v27 = string;
+      }
+      free(v27);
+    }
+  }
+  v54 = 15;
+  v53 = 0;
+  LOBYTE(v52[0]) = 0;
+  v58 = nullptr;
+  LOBYTE(v77) = 24;
+  p_String = (wchar_t *)&String;
+  if ( v74 >= 8 )
+    p_String = String;
+  v58 = (HSTRING)sub_9E1780(0, p_String);
+  LOBYTE(v77) = 26;
+  string = (HSTRING)sub_A2E930(v58);
+  v29 = 0;
+  LOBYTE(v77) = 27;
+  cchWideChar = 0;
+  cbMultiByte = 0;
+  if ( v10 != nullptr )
+  {
+    v30 = (**(int (__stdcall ***)(HSTRING, char *, int *))v10)(
+            v10,
+            &stru_1262530._Mypair._Myval2._Bx._Buf[8],
+            &cbMultiByte);
+    if ( v30 < 0 )
+      ((void (__stdcall *)(int))loc_9E1460)(v30);
+    v29 = cbMultiByte;
+    cchWideChar = cbMultiByte;
+  }
+  v55 = (void ***)v29;
+  LOBYTE(v77) = 28;
+  v31 = (*(int (__stdcall **)(int, HSTRING, HSTRING, char *))(*(_DWORD *)v29 + 40))(v29, v59, string, &v75);
+  if ( v31 < 0 )
+    ((void (__stdcall *)(int))loc_9E1460)(v31);
+  LOBYTE(v77) = 27;
+  (*(void (__stdcall **)(int))(*(_DWORD *)cchWideChar + 8))(cchWideChar);
+  LOBYTE(v77) = 26;
+  if ( string != nullptr )
+    (*(void (__stdcall **)(HSTRING))(*(_DWORD *)string + 8))(string);
+  WindowsDeleteString(v58);
+  WindowsDeleteString(v59);
+  LOBYTE(v77) = 14;
+  if ( v74 >= 8 )
+  {
+    v32 = String;
+    v58 = (HSTRING)String;
+    if ( String != nullptr )
+    {
+      if ( g_MemoryTrackingEnabled != 0 )
+      {
+        MemoryManager_UnregisterAllocation(String);
+        v32 = v58;
+      }
+      free(v32);
+    }
+  }
+  v74 = 7;
+  v73 = 0;
+  LOWORD(String) = 0;
+  LOBYTE(v77) = 12;
+  if ( v10 != nullptr )
+    (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v10 + 8))(v10);
+  LOBYTE(v77) = 7;
+  if ( v8 != nullptr )
+    (*(void (__stdcall **)(HSTRING))(*(_DWORD *)v8 + 8))(v8);
+  if ( data != nullptr )
+  {
+    refCount = data->refCount;
+    if ( refCount != nullptr )
+      --*refCount;
+  }
+  LOBYTE(v77) = 0;
+  if ( (*(unsigned __int8 (__thiscall **)(_DWORD *))(v63[0] + 28))(v63) != 0 )
+    (*(void (__thiscall **)(_DWORD *))(v63[0] + 24))(v63);
+  v63[0] = &jet::stream::MemoryStream::`vftable';
+  v77 = 30;
+  v55 = &v65;
+  v34 = &ustl::memblock::`vftable';
+  v65 = &ustl::memblock::`vftable';
+  if ( v68 != 0 )
+  {
+    off_13C8AF4(v66);
+    v34 = v65;
+  }
+  return ((int (__thiscall *)(void ***))v34[1])(&v65);
+}
+
+====================================================================================================
+FUNC ProfileDocument_GetSourceString 0xd99420..0xd994f5
+GameString *__thiscall ProfileDocument_GetSourceString(PlayerProfile *this, GameString *outString)
+{
+  GameString *savedOutString; // esi
+  GameString *data; // eax
+  GameStringData *v4; // ecx
+  GameStringData **p_outString; // ecx
+  char v6; // dl
+  GameStringData *v7; // ecx
+  int *refCount; // ecx
+  char v9; // dl
+  int *v10; // ecx
+  GameStringData *v11; // ecx
+  GameString *result; // eax
+  GameStringData *temporaryString; // [esp+Ch] [ebp-10h] BYREF
+
+  savedOutString = outString;
+  outString->data = nullptr;
+  if ( this->settingsFileName.data != nullptr )
+  {
+    p_outString = GameString::DoAThing(&this->sourceString, &temporaryString, (int)this);
+    data = outString;
+    v6 = 2;
+  }
+  else
+  {
+    data = (GameString *)this->sourceString.data;
+    outString = data;
+    if ( data != nullptr )
+    {
+      v4 = data[7].data;
+      if ( v4 != nullptr )
+        ++v4->length;
+    }
+    p_outString = (GameStringData **)&outString;
+    v6 = 1;
+  }
+  v7 = *p_outString;
+  savedOutString->data = v7;
+  if ( v7 != nullptr )
+  {
+    refCount = v7->refCount;
+    if ( refCount != nullptr )
+      ++*refCount;
+  }
+  v9 = v6 | 4;
+  if ( (v9 & 2) != 0 )
+  {
+    v9 &= ~2u;
+    if ( temporaryString != nullptr )
+    {
+      v10 = temporaryString->refCount;
+      if ( v10 != nullptr )
+        --*v10;
+    }
+  }
+  if ( (v9 & 1) == 0 || data == nullptr )
+    return savedOutString;
+  v11 = data[7].data;
+  result = savedOutString;
+  if ( v11 != nullptr )
+    --v11->length;
+  return result;
+}
+
+=== xrefs to dword_13CC174 (0x13CC174) ===
+  from 0xed18b7 (func 0xed18b0): mov     edi, dword_13CC174
+  from 0xed1e1b (func 0xed1df0): mov     eax, dword_13CC174
+  from 0xed1e4d (func 0xed1df0): mov     dword_13CC174, eax
+  from 0xed1e72 (func 0xed1df0): mov     eax, dword_13CC174
+====================================================================================================
+FUNC sub_ED1DF0 0xed1df0..0xed1eac
+_DWORD *__thiscall sub_ED1DF0(_DWORD *this)
+{
+  _QWORD *v2; // eax
+  std::string *v3; // ecx
+  __int64 v4; // xmm0_8
+  std::string *v5; // eax
+  size_t v7; // [esp+0h] [ebp-20h]
+
+  v2 = (_QWORD *)dword_13CC174;
+  if ( dword_13CC174 != 0 )
+  {
+    v3 = (std::string *)(this + 4);
+    *(this + 9) = 15;
+    *(this + 8) = 0;
+    *((_BYTE *)this + 16) = 0;
+  }
+  else
+  {
+    dword_13CC174 = sub_ED1B20();
+    sub_ED18B0();
+    v3 = (std::string *)(this + 4);
+    *(this + 9) = 15;
+    *(this + 8) = 0;
+    *((_BYTE *)this + 16) = 0;
+    v2 = (_QWORD *)dword_13CC174;
+  }
+  *(_QWORD *)this = *v2;
+  v4 = v2[1];
+  v5 = (std::string *)(v2 + 2);
+  *((_QWORD *)this + 1) = v4;
+  if ( v3 != v5 )
+    std::string::assign_substr(v3, v5, nullptr, 0xFFFFFFFF, v7);
+  return this;
+}
+
+=== searching string "ERROR: corrupted file %s" ===
+found at 0x127533c
+  xref from 0x120ac42 in func 0x120ac20
+====================================================================================================
+FUNC sub_120AC20 0x120ac20..0x120ac74
+int sub_120AC20()
+{
+  String_AssignCString((GameString *)&dword_13C5D68, "ERROR: corrupted file %s");
+  return sub_1142CAE(sub_1226180);
+}

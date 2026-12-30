@@ -1,0 +1,1012 @@
+=== CUSTOM PY ===
+xref to ldap_win_credentials.json from 0xa2af18 in 0xa2aed0
+xref to s_winLdap_credential from 0xa2b151 in 0xa2aed0
+xref to LoginMgr::sOnCredentialAdded OK from 0xb77d35 in 0xb77be0
+xref to Error getting player credential List from Gaia from 0x10eb9bd in 0x10eb6a0
+====================================================================================================
+FUNC sub_A2AED0 0xa2aed0..0xa2b70d
+_DWORD *sub_A2AED0()
+{
+  _Mtx_internal_imp_t *GuiResourceManager; // edi
+  int v1; // edi
+  int v2; // edx
+  char *v3; // eax
+  char *v4; // ebx
+  int v5; // eax
+  _DWORD *v6; // ecx
+  char v7; // cl
+  std::_String_val<std::_Simple_types<char>>::pointer Ptr; // eax
+  void **v9; // eax
+  int v10; // ecx
+  void **v11; // eax
+  int v12; // ecx
+  void **v13; // eax
+  void *v14; // eax
+  void **v15; // eax
+  int v16; // ecx
+  void **v17; // eax
+  int v18; // ecx
+  void **v19; // eax
+  void *v20; // eax
+  std::string *v21; // eax
+  int v22; // ecx
+  std::string *v23; // eax
+  int v24; // ecx
+  std::string *v25; // eax
+  void *v26; // eax
+  int v27; // eax
+  std::_String_val<std::_Simple_types<char>>::pointer v28; // eax
+  void *v29; // eax
+  void *v30; // eax
+  int v31; // ebx
+  std::string *v32; // edx
+  const char *v33; // ecx
+  int v34; // ecx
+  void *v35; // edi
+  int v36; // ecx
+  void *v37; // edi
+  void *v38; // edi
+  std::_String_val<std::_Simple_types<char>>::pointer v39; // edi
+  _DWORD *result; // eax
+  size_t v41; // [esp+0h] [ebp-134h]
+  size_t v42; // [esp+0h] [ebp-134h]
+  size_t v43; // [esp+0h] [ebp-134h]
+  size_t v44; // [esp+0h] [ebp-134h]
+  size_t v45; // [esp+0h] [ebp-134h]
+  size_t v46; // [esp+10h] [ebp-124h]
+  std::_String_val<std::_Simple_types<char>>::pointer v47; // [esp+10h] [ebp-124h]
+  int v48; // [esp+10h] [ebp-124h]
+  std::_String_val<std::_Simple_types<char>>::pointer v49; // [esp+10h] [ebp-124h]
+  void *v50; // [esp+10h] [ebp-124h]
+  void *v51; // [esp+10h] [ebp-124h]
+  char v52; // [esp+17h] [ebp-11Dh]
+  int v53; // [esp+18h] [ebp-11Ch] BYREF
+  _BYTE v54[24]; // [esp+20h] [ebp-114h] BYREF
+  std::string Block; // [esp+38h] [ebp-FCh] BYREF
+  void *v56[4]; // [esp+50h] [ebp-E4h] BYREF
+  int v57; // [esp+60h] [ebp-D4h]
+  unsigned int v58; // [esp+64h] [ebp-D0h]
+  GameString arg0; // [esp+68h] [ebp-CCh] BYREF
+  void *v60[4]; // [esp+6Ch] [ebp-C8h] BYREF
+  int v61; // [esp+7Ch] [ebp-B8h]
+  unsigned int v62; // [esp+80h] [ebp-B4h]
+  std::string v63; // [esp+84h] [ebp-B0h] BYREF
+  _BYTE v64[8]; // [esp+9Ch] [ebp-98h] BYREF
+  int v65; // [esp+A4h] [ebp-90h]
+  int v66; // [esp+A8h] [ebp-8Ch]
+  _BYTE v67[4]; // [esp+ACh] [ebp-88h] BYREF
+  int v68; // [esp+B0h] [ebp-84h]
+  _BYTE v69[4]; // [esp+C0h] [ebp-74h] BYREF
+  int v70; // [esp+C4h] [ebp-70h]
+  _DWORD v71[4]; // [esp+D4h] [ebp-60h] BYREF
+  int v72; // [esp+E4h] [ebp-50h]
+  unsigned int v73; // [esp+E8h] [ebp-4Ch]
+  int v74; // [esp+ECh] [ebp-48h]
+  int v75; // [esp+F0h] [ebp-44h]
+  int v76; // [esp+F4h] [ebp-40h]
+  int v77; // [esp+F8h] [ebp-3Ch]
+  int v78; // [esp+FCh] [ebp-38h]
+  char v79; // [esp+100h] [ebp-34h]
+  int v80; // [esp+110h] [ebp-24h]
+  int v81; // [esp+114h] [ebp-20h]
+  int v82; // [esp+118h] [ebp-1Ch]
+  int v83; // [esp+130h] [ebp-4h]
+
+  arg0.data = nullptr;
+  v83 = 0;
+  String_AssignCString(&arg0, "ldap_win_credentials.json");
+  v83 = 1;
+  GuiResourceManager = (_Mtx_internal_imp_t *)GetGuiResourceManager();
+  if ( (unsigned __int8)sub_DDEED0(GuiResourceManager, (int)&arg0) != 0 )
+  {
+    v1 = GuiResourceManager::FindOrLoadResource(GuiResourceManager, &arg0);
+    v2 = *(_DWORD *)v1;
+    v53 = v1;
+    (*(void (__thiscall **)(int))(v2 + 20))(v1);
+    LOBYTE(v83) = 2;
+    v46 = (*(int (__thiscall **)(int))(*(_DWORD *)v1 + 72))(v1);
+    v3 = (char *)calloc(v46, 1u);
+    v4 = v3;
+    if ( g_MemoryTrackingEnabled != 0 && v3 != nullptr )
+      sub_D9EBF0((int)v3, v46);
+    ++dword_13C4180[35 * dword_13C4228];
+    v5 = *(_DWORD *)v1;
+    ++dword_13C4094;
+    (*(void (__thiscall **)(int, char *, size_t))(v5 + 32))(v1, v4, v46);
+    v65 &= 0xFFFFFE00;
+    v66 = 0;
+    LOBYTE(v83) = 4;
+    v68 = 0;
+    v70 = 0;
+    v74 = 0;
+    v75 = 0;
+    v76 = 0;
+    v77 = 0;
+    v78 = 0;
+    sub_A308A0(v67);
+    LOBYTE(v83) = 5;
+    sub_A308A0(v69);
+    v73 = 15;
+    v72 = 0;
+    LOBYTE(v71[0]) = 0;
+    v81 = 15;
+    v80 = 0;
+    v79 = 0;
+    LOWORD(v82) = 1;
+    LOBYTE(v83) = 8;
+    std_string_ctor_cstr(&Block, v4);
+    LOBYTE(v83) = 9;
+    std::string::assign_substr(v71, &Block, nullptr, 0xFFFFFFFF, v41);
+    v6 = v71;
+    if ( v73 >= 0x10 )
+      v6 = (_DWORD *)v71[0];
+    v7 = sub_1072C20(v6, (char *)v6 + v72, v64, 1);
+    LOBYTE(v83) = 8;
+    v52 = v7;
+    if ( Block._Mypair._Myval2._Myres >= 0x10 )
+    {
+      Ptr = Block._Mypair._Myval2._Bx._Ptr;
+      v47 = Block._Mypair._Myval2._Bx._Ptr;
+      if ( Block._Mypair._Myval2._Bx._Ptr != nullptr )
+      {
+        if ( g_MemoryTrackingEnabled != 0 )
+        {
+          MemoryManager_UnregisterAllocation(Block._Mypair._Myval2._Bx._Ptr);
+          Ptr = v47;
+        }
+        free(Ptr);
+        v7 = v52;
+      }
+    }
+    if ( v7 != 0 )
+    {
+      std_string_ctor_cstr(v56, "s_winLdap_credential");
+      LOBYTE(v83) = 10;
+      std_string_ctor_cstr(v60, "s_windLdap_password");
+      LOBYTE(v83) = 11;
+      std_string_ctor_cstr(&v63, "s_winLdap_name");
+      LOBYTE(v83) = 12;
+      v9 = v56;
+      if ( v58 >= 0x10 )
+        v9 = (void **)v56[0];
+      v48 = 3;
+      if ( sub_1071530(v64, (int)v9) != (char *)&maybeSeshatKeyOrosmeting )
+      {
+        v11 = v56;
+        if ( v58 >= 0x10 )
+          v11 = (void **)v56[0];
+        if ( *(_BYTE *)(sub_1071380(v11, v10) + 8) == 4 )
+        {
+          v13 = v56;
+          if ( v58 >= 0x10 )
+            v13 = (void **)v56[0];
+          sub_1071380(v13, v12);
+          v14 = (void *)sub_1070AC0(v54);
+          sub_A3B810(v56, v14);
+          std::string::destructor((int)v54);
+          v48 = 2;
+        }
+      }
+      v15 = v60;
+      if ( v62 >= 0x10 )
+        v15 = (void **)v60[0];
+      if ( sub_1071530(v64, (int)v15) != (char *)&maybeSeshatKeyOrosmeting )
+      {
+        v17 = v60;
+        if ( v62 >= 0x10 )
+          v17 = (void **)v60[0];
+        if ( *(_BYTE *)(sub_1071380(v17, v16) + 8) == 4 )
+        {
+          v19 = v60;
+          if ( v62 >= 0x10 )
+            v19 = (void **)v60[0];
+          sub_1071380(v19, v18);
+          v20 = (void *)sub_1070AC0(v54);
+          sub_A3B810(v60, v20);
+          std::string::destructor((int)v54);
+          --v48;
+        }
+      }
+      v21 = &v63;
+      if ( v63._Mypair._Myval2._Myres >= 0x10 )
+        v21 = (std::string *)v63._Mypair._Myval2._Bx._Ptr;
+      if ( sub_1071530(v64, (int)v21) == (char *)&maybeSeshatKeyOrosmeting )
+        goto LABEL_40;
+      v23 = &v63;
+      if ( v63._Mypair._Myval2._Myres >= 0x10 )
+        v23 = (std::string *)v63._Mypair._Myval2._Bx._Ptr;
+      if ( *(_BYTE *)(sub_1071380(v23, v22) + 8) != 4 )
+      {
+LABEL_40:
+        v27 = v48;
+      }
+      else
+      {
+        v25 = &v63;
+        if ( v63._Mypair._Myval2._Myres >= 0x10 )
+          v25 = (std::string *)v63._Mypair._Myval2._Bx._Ptr;
+        sub_1071380(v25, v24);
+        v26 = (void *)sub_1070AC0(v54);
+        sub_A3B810(&v63, v26);
+        std::string::destructor((int)v54);
+        v27 = v48 - 1;
+      }
+      if ( v27 == 0 )
+        sub_F3F710((int)v56, (int)v60, (int)&v63);
+      LOBYTE(v83) = 11;
+      if ( v63._Mypair._Myval2._Myres >= 0x10 )
+      {
+        v28 = v63._Mypair._Myval2._Bx._Ptr;
+        v49 = v63._Mypair._Myval2._Bx._Ptr;
+        if ( v63._Mypair._Myval2._Bx._Ptr != nullptr )
+        {
+          if ( g_MemoryTrackingEnabled != 0 )
+          {
+            MemoryManager_UnregisterAllocation(v63._Mypair._Myval2._Bx._Ptr);
+            v28 = v49;
+          }
+          free(v28);
+        }
+      }
+      LOBYTE(v83) = 10;
+      v63._Mypair._Myval2._Myres = 15;
+      v63._Mypair._Myval2._Mysize = 0;
+      v63._Mypair._Myval2._Bx._Buf[0] = 0;
+      if ( v62 >= 0x10 )
+      {
+        v29 = v60[0];
+        v50 = v60[0];
+        if ( v60[0] != nullptr )
+        {
+          if ( g_MemoryTrackingEnabled != 0 )
+          {
+            MemoryManager_UnregisterAllocation(v60[0]);
+            v29 = v50;
+          }
+          free(v29);
+        }
+      }
+      LOBYTE(v83) = 8;
+      v62 = 15;
+      v61 = 0;
+      LOBYTE(v60[0]) = 0;
+      if ( v58 >= 0x10 )
+      {
+        v30 = v56[0];
+        v51 = v56[0];
+        if ( v56[0] != nullptr )
+        {
+          if ( g_MemoryTrackingEnabled != 0 )
+          {
+            MemoryManager_UnregisterAllocation(v56[0]);
+            v30 = v51;
+          }
+          free(v30);
+        }
+      }
+    }
+    if ( v4 != nullptr )
+    {
+      if ( g_MemoryTrackingEnabled != 0 )
+        MemoryManager_UnregisterAllocation(v4);
+      free(v4);
+    }
+    sub_9EBDA0(v67);
+    LOBYTE(v83) = 2;
+    sub_10706B0(v64);
+    LOBYTE(v83) = 1;
+    if ( (*(unsigned __int8 (__thiscall **)(int))(*(_DWORD *)v1 + 28))(v1) != 0 )
+      (*(void (__thiscall **)(int))(*(_DWORD *)v1 + 24))(v1);
+  }
+  v31 = sub_D50FE0(v41);
+  if ( dword_13C64D0 != 0 )
+    v32 = *(std::string **)(dword_13C64D0 + 12);
+  else
+    v32 = (std::string *)thatonestringthing;
+  v58 = 15;
+  v57 = 0;
+  LOBYTE(v56[0]) = 0;
+  if ( v32->_Mypair._Myval2._Bx._Buf[0] != 0 )
+    v33 = (const char *)strlen(v32->_Mypair._Myval2._Bx._Buf);
+  else
+    v33 = nullptr;
+  std::string::some_thing(v56, v32, v33, v42);
+  LOBYTE(v83) = 13;
+  sub_D2B3F0(&v53, v34, v56, (unsigned __int8)byte_13C8B35);
+  LOBYTE(v83) = 1;
+  if ( v58 >= 0x10 )
+  {
+    v35 = v56[0];
+    if ( v56[0] != nullptr )
+    {
+      if ( g_MemoryTrackingEnabled != 0 )
+        MemoryManager_UnregisterAllocation(v56[0]);
+      free(v35);
+    }
+  }
+  v63._Mypair._Myval2._Myres = 15;
+  v63._Mypair._Myval2._Mysize = 0;
+  v63._Mypair._Myval2._Bx._Buf[0] = 0;
+  std::string::some_thing(&v63, (std::string *)&stru_1262460, (const char *)0x42, v43);
+  LOBYTE(v83) = 14;
+  v62 = 15;
+  v61 = 0;
+  LOBYTE(v60[0]) = 0;
+  std::string::some_thing(v60, (std::string *)&stru_12624A4, (const char *)9, v44);
+  LOBYTE(v83) = 15;
+  v58 = 15;
+  v57 = 0;
+  LOBYTE(v56[0]) = 0;
+  std::string::some_thing(v56, (std::string *)&stru_12624A4._Mypair._Myval2._Bx._Alias[12], (const char *)0xF, v45);
+  LOBYTE(v83) = 16;
+  sub_10DC420(v31, &stru_1382638, v56, v60, &dword_13825D8, aWindows8_0, v36, &v63);
+  LOBYTE(v83) = 15;
+  if ( v58 >= 0x10 )
+  {
+    v37 = v56[0];
+    if ( v56[0] != nullptr )
+    {
+      if ( g_MemoryTrackingEnabled != 0 )
+        MemoryManager_UnregisterAllocation(v56[0]);
+      free(v37);
+    }
+  }
+  LOBYTE(v83) = 14;
+  v58 = 15;
+  v57 = 0;
+  LOBYTE(v56[0]) = 0;
+  if ( v62 >= 0x10 )
+  {
+    v38 = v60[0];
+    if ( v60[0] != nullptr )
+    {
+      if ( g_MemoryTrackingEnabled != 0 )
+        MemoryManager_UnregisterAllocation(v60[0]);
+      free(v38);
+    }
+  }
+  LOBYTE(v83) = 1;
+  v62 = 15;
+  v61 = 0;
+  LOBYTE(v60[0]) = 0;
+  if ( v63._Mypair._Myval2._Myres >= 0x10 )
+  {
+    v39 = v63._Mypair._Myval2._Bx._Ptr;
+    if ( v63._Mypair._Myval2._Bx._Ptr != nullptr )
+    {
+      if ( g_MemoryTrackingEnabled != 0 )
+        MemoryManager_UnregisterAllocation(v63._Mypair._Myval2._Bx._Ptr);
+      free(v39);
+    }
+  }
+  result = arg0.data;
+  if ( arg0.data != nullptr )
+  {
+    result = arg0.data->refCount;
+    if ( result != nullptr )
+      --*result;
+  }
+  return result;
+}
+
+====================================================================================================
+FUNC sub_B77BE0 0xb77be0..0xb77dc4
+char __cdecl sub_B77BE0(
+        int a1,
+        char a2,
+        char a3,
+        int a4,
+        int a5,
+        int a6,
+        int a7,
+        int a8,
+        int a9,
+        int a10,
+        int a11,
+        int a12,
+        int a13,
+        int a14,
+        int a15,
+        int a16)
+{
+  int v16; // ecx
+  int v17; // eax
+  int v18; // ecx
+  int *v19; // esi
+  int v20; // eax
+  bool v21; // zf
+  _DWORD *v22; // eax
+  _DWORD *v23; // eax
+  _DWORD *v24; // eax
+  void *v25; // esi
+  int v27; // [esp-8h] [ebp-60h]
+  _DWORD *v28; // [esp+14h] [ebp-44h]
+  int v29; // [esp+18h] [ebp-40h] BYREF
+  _BYTE v30[12]; // [esp+1Ch] [ebp-3Ch] BYREF
+  int v31; // [esp+28h] [ebp-30h]
+  void *Block[2]; // [esp+30h] [ebp-28h] BYREF
+  int v33; // [esp+38h] [ebp-20h]
+  int v34; // [esp+40h] [ebp-18h]
+  unsigned int v35; // [esp+44h] [ebp-14h]
+  int v36; // [esp+54h] [ebp-4h]
+
+  v36 = 0;
+  if ( *(_BYTE *)(a1 + 32) == 0 && *(_BYTE *)(a1 + 48) == 0 )
+    sub_CA3FA0(dword_13CBE24);
+  if ( a2 != 0 )
+  {
+    sub_B76010(v16);
+    if ( *(_BYTE *)(a1 + 49) != 0 )
+    {
+      v17 = *(_DWORD *)(dword_13C3D20 + 72);
+      if ( v17 != 0 )
+        *(_DWORD *)(v17 + 416) = 2;
+      sub_CE5B50();
+      sub_9EE530(dword_13C3CB8);
+      sub_9EDC80();
+      sub_A1C750(-1, 0, -1);
+      LOBYTE(v36) = 1;
+      v29 = 0;
+      v19 = (int *)sub_A32DC0(v18, &v29, v30);
+      LOBYTE(v36) = 2;
+      v27 = *v19;
+      v20 = v19[1];
+      v19[1] = 0;
+      *v19 = 0;
+      sub_9FA980(v27, v20);
+      LOBYTE(v36) = 1;
+      if ( v28 != nullptr )
+      {
+        v21 = v28[1]-- == 1;
+        if ( v21 )
+        {
+          (*(void (**)(void))(*v28 + 4))();
+          v21 = v28[2]-- == 1;
+          if ( v21 )
+            (*(void (**)(void))(*v28 + 8))();
+        }
+      }
+      LOBYTE(v36) = 0;
+      if ( v34 != 0 )
+      {
+        v22 = *(_DWORD **)(v34 + 28);
+        if ( v22 != nullptr )
+          --*v22;
+      }
+      if ( v33 != 0 )
+      {
+        v23 = *(_DWORD **)(v33 + 28);
+        if ( v23 != nullptr )
+          --*v23;
+      }
+      if ( v31 != 0 )
+      {
+        v24 = *(_DWORD **)(v31 + 28);
+        if ( v24 != nullptr )
+          --*v24;
+      }
+    }
+    *(_BYTE *)(a1 + 49) = 0;
+    std_string_ctor_cstr(Block, "LoginMgr::sOnCredentialAdded OK");
+    LOBYTE(v36) = 3;
+    sub_9EC3D0((int)Block);
+    LOBYTE(v36) = 0;
+    if ( v35 >= 0x10 )
+    {
+      v25 = Block[0];
+      if ( Block[0] != nullptr )
+      {
+        if ( g_MemoryTrackingEnabled != 0 )
+          MemoryManager_UnregisterAllocation(Block[0]);
+        free(v25);
+      }
+    }
+    sub_B78170(3);
+  }
+  else
+  {
+    *(_DWORD *)(a1 + 116) = a16;
+    if ( (unsigned __int8)sub_B76130(v16) != 0 )
+      sub_B77DD0();
+  }
+  sub_B75980(&a3);
+  return 1;
+}
+
+====================================================================================================
+FUNC sub_10EB6A0 0x10eb6a0..0x10eba7a
+int __cdecl sub_10EB6A0(int a1, int a2, int a3, int a4)
+{
+  int v4; // ecx
+  int v5; // esi
+  _BYTE *v6; // edi
+  void *v7; // eax
+  char v8; // al
+  int v9; // ebx
+  char *v10; // eax
+  int v11; // eax
+  int v12; // esi
+  void *v13; // eax
+  void *v14; // edi
+  int v15; // ebx
+  int i; // edi
+  std::string **v17; // edi
+  int v18; // ebx
+  int v19; // edx
+  int v20; // eax
+  int v21; // eax
+  std::_String_val<std::_Simple_types<char>>::pointer v23; // edi
+  std::string *v24; // eax
+  std::_String_val<std::_Simple_types<char>>::pointer Ptr; // edi
+  std::string *v26; // [esp-3Ch] [ebp-B8h]
+  int v27; // [esp-3Ch] [ebp-B8h]
+  size_t v28; // [esp+0h] [ebp-7Ch]
+  _BYTE *v29; // [esp+18h] [ebp-64h]
+  std::string v30; // [esp+24h] [ebp-58h] BYREF
+  std::string v31; // [esp+3Ch] [ebp-40h] BYREF
+  void *Block[7]; // [esp+54h] [ebp-28h] BYREF
+  int v33; // [esp+78h] [ebp-4h]
+
+  v5 = a4;
+  if ( a3 != 0 )
+  {
+    v24 = *(std::string **)(a4 + 2268);
+    if ( v24 != nullptr )
+    {
+      *(_DWORD *)(a4 + 2268) = 0;
+      sub_10E8CC0(v24 + 2, 2);
+      return (**(int (__thiscall ***)(int, int, _DWORD))a4)(a4, 4, 0);
+    }
+    std_string_ctor_cstr(&v30, "Error getting player's credential List from Gaia");
+    v33 = 2;
+    *(_DWORD *)(a4 + 16) = 4;
+    if ( (unsigned __int8)sub_AC9740(&v30, thatonestringthing) == 0 )
+    {
+      if ( (std::string *)(a4 + 20) != &v30 )
+        std::string::assign_substr((_DWORD *)(a4 + 20), &v30, nullptr, 0xFFFFFFFF, v28);
+      ++*(_DWORD *)(a4 + 12);
+      *(_DWORD *)(a4 + 44) = a3;
+    }
+    v33 = -1;
+    if ( v30._Mypair._Myval2._Myres >= 0x10 )
+    {
+      Ptr = v30._Mypair._Myval2._Bx._Ptr;
+      if ( v30._Mypair._Myval2._Bx._Ptr != nullptr )
+      {
+        if ( g_MemoryTrackingEnabled != 0 )
+          MemoryManager_UnregisterAllocation(v30._Mypair._Myval2._Bx._Ptr);
+        free(Ptr);
+      }
+    }
+    v30._Mypair._Myval2._Myres = 15;
+    v30._Mypair._Myval2._Mysize = 0;
+    v30._Mypair._Myval2._Bx._Buf[0] = 0;
+    sub_10E8CC0((std::string *)(a4 + 48), 2);
+    v27 = 0;
+    return (**(int (__thiscall ***)(int, _DWORD, int))v5)(v5, 0, v27);
+  }
+  sub_ACC1F0(v4, a4);
+  *(_DWORD *)(a4 + 2480) = *(_DWORD *)(a4 + 2476);
+  v6 = *(_BYTE **)(a4 + 2652);
+  v29 = v6;
+  if ( sub_1071530(v6, (int)"account") != (char *)&maybeSeshatKeyOrosmeting && sub_1071530(v6, (int)"account")[8] == 4 )
+  {
+    sub_1071530(v6, (int)"account");
+    v7 = (void *)sub_1070AC0(Block);
+    sub_A3B810((void *)(a4 + 2500), v7);
+    std::string::destructor((int)Block);
+  }
+  if ( sub_1071530(v6, (int)"credentials") != (char *)&maybeSeshatKeyOrosmeting )
+  {
+    v8 = sub_1071530(v6, (int)"credentials")[8];
+    if ( v8 == 0 || v8 == 6 )
+    {
+      v9 = 0;
+      v10 = sub_1071530(v6, (int)"credentials");
+      v11 = sub_105FBC0(v10);
+      if ( v11 > 0 )
+      {
+        v12 = v11;
+        do
+        {
+          sub_1071530(v6, (int)"credentials");
+          sub_10712D0(v9);
+          v13 = (void *)sub_1070AC0(Block);
+          v33 = 0;
+          sub_F04EB0(v13);
+          v33 = -1;
+          if ( Block[5] >= (void *)0x10 )
+          {
+            v14 = Block[0];
+            if ( Block[0] != nullptr )
+            {
+              if ( g_MemoryTrackingEnabled != 0 )
+                MemoryManager_UnregisterAllocation(Block[0]);
+              free(v14);
+            }
+            v6 = v29;
+          }
+          ++v9;
+        }
+        while ( v9 < v12 );
+        v5 = a4;
+      }
+    }
+  }
+  v15 = *(_DWORD *)(v5 + 2656);
+  for ( i = *(_DWORD *)(v5 + 2652); i != v15; i += 24 )
+    sub_10706B0(i);
+  v17 = (std::string **)(v5 + 2268);
+  *(_DWORD *)(v5 + 2656) = *(_DWORD *)(v5 + 2652);
+  if ( *(_DWORD *)(v5 + 2268) == 0 )
+  {
+    if ( *(_DWORD *)(v5 + 84) != 0 )
+    {
+      sub_10E9BD0(*(_DWORD *)(v5 + 84));
+      sub_10E9D10(*(_DWORD *)(v5 + 84));
+    }
+    sub_1109670();
+    std_string_ctor_cstr(&v31, thatonestringthing);
+    v33 = 1;
+    *(_DWORD *)(v5 + 16) = 1;
+    if ( (unsigned __int8)sub_AC9740(&v31, thatonestringthing) == 0 )
+    {
+      if ( (std::string *)(v5 + 20) != &v31 )
+        std::string::assign_substr((_DWORD *)(v5 + 20), &v31, nullptr, 0xFFFFFFFF, v28);
+      ++*(_DWORD *)(v5 + 12);
+      *(_DWORD *)(v5 + 44) = 0;
+    }
+    v33 = -1;
+    if ( v31._Mypair._Myval2._Myres >= 0x10 )
+    {
+      v23 = v31._Mypair._Myval2._Bx._Ptr;
+      if ( v31._Mypair._Myval2._Bx._Ptr != nullptr )
+      {
+        if ( g_MemoryTrackingEnabled != 0 )
+          MemoryManager_UnregisterAllocation(v31._Mypair._Myval2._Bx._Ptr);
+        free(v23);
+      }
+    }
+    sub_B758E0((std::string *)(v5 + 48));
+    v27 = 1;
+    return (**(int (__thiscall ***)(int, _DWORD, int))v5)(v5, 0, v27);
+  }
+  v18 = *(_DWORD *)(v5 + 88);
+  v19 = sub_CE6D30(v18, *(_DWORD *)(v18 + 4), v5 + 2268);
+  v20 = *(_DWORD *)(v5 + 92);
+  if ( v20 == 357913940 )
+    std::_Xlength_error("list<T> too long");
+  *(_DWORD *)(v5 + 92) = v20 + 1;
+  *(_DWORD *)(v18 + 4) = v19;
+  **(_DWORD **)(v19 + 4) = v19;
+  v21 = *(_DWORD *)(v5 + 84);
+  if ( v21 != 0 && *(_DWORD *)(v21 + 100) != 0 )
+  {
+    sub_10E9BD0(*v17);
+    sub_10E9D10(*v17);
+  }
+  v26 = *v17 + 2;
+  *v17 = nullptr;
+  sub_B758E0(v26);
+  return (**(int (__thiscall ***)(int, int, int))v5)(v5, 4, 1);
+}
+
+====================================================================================================
+FUNC sub_D990B0 0xd990b0..0xd991e0
+char __thiscall sub_D990B0(char *this, _DWORD *a2)
+{
+  int v3; // eax
+  char v5; // bl
+  _DWORD *v6; // eax
+  char v7; // al
+  _DWORD *v8; // ecx
+  _DWORD *v9; // eax
+  _BYTE v10[12]; // [esp+10h] [ebp-4Ch] BYREF
+  int v11; // [esp+1Ch] [ebp-40h]
+  void *Block; // [esp+2Ch] [ebp-30h] BYREF
+  _DWORD v13[3]; // [esp+30h] [ebp-2Ch] BYREF
+  int v14; // [esp+3Ch] [ebp-20h]
+  int v15; // [esp+58h] [ebp-4h]
+
+  v3 = a2[1];
+  if ( *a2 == v3 )
+    return 0;
+  if ( ((v3 - *a2) & 0xFFFFFFFC) == 4 )
+  {
+    sub_D99530(&Block, *a2);
+    if ( Block == nullptr )
+      return 0;
+    sub_D99670(Block);
+    return 1;
+  }
+  else
+  {
+    memset(v13, 0, sizeof(v13));
+    v14 = 0;
+    sub_BF9E90(v13, 0, 1);
+    v15 = 0;
+    if ( *((_DWORD *)SettingsDocument_GetValue_0(this, v13) + 1) == 8 )
+    {
+      v6 = (_DWORD *)sub_BF9E90(v10, 1, 0);
+      LOBYTE(v15) = 1;
+      v7 = sub_D990B0(v6);
+      LOBYTE(v15) = 0;
+      v5 = v7;
+      if ( v11 != 0 )
+      {
+        v8 = *(_DWORD **)(v11 + 28);
+        if ( v8 != nullptr )
+          --*v8;
+      }
+      sub_9E6380((PlayerProfile *)v10);
+    }
+    else
+    {
+      v5 = 0;
+    }
+    v15 = -1;
+    if ( v14 != 0 )
+    {
+      v9 = *(_DWORD **)(v14 + 28);
+      if ( v9 != nullptr )
+        --*v9;
+    }
+    sub_9E6380((PlayerProfile *)v13);
+    return v5;
+  }
+}
+
+====================================================================================================
+FUNC sub_A81FA0 0xa81fa0..0xa82069
+_DWORD *__thiscall sub_A81FA0(_DWORD *this, int a2)
+{
+  std::string *v3; // edx
+  const char *v4; // ecx
+  size_t v6; // [esp+0h] [ebp-24h]
+
+  *(_BYTE *)this = 0;
+  *(this + 1) = 6;
+  *(this + 5) = 0;
+  *(this + 6) = 0;
+  *(this + 4) = &ustl::memblock::`vftable';
+  *(this + 7) = 0;
+  *(this + 8) = 0;
+  *(this + 9) = 0;
+  if ( *(_DWORD *)a2 != 0 )
+    v3 = *(std::string **)(*(_DWORD *)a2 + 12);
+  else
+    v3 = (std::string *)thatonestringthing;
+  *(this + 15) = 15;
+  *(this + 14) = 0;
+  *((_BYTE *)this + 40) = 0;
+  if ( v3->_Mypair._Myval2._Bx._Buf[0] != 0 )
+    v4 = (const char *)strlen(v3->_Mypair._Myval2._Bx._Buf);
+  else
+    v4 = nullptr;
+  std::string::some_thing(this + 10, v3, v4, v6);
+  return this;
+}
+
+====================================================================================================
+FUNC sub_A31670 0xa31670..0xa316fd
+int __cdecl sub_A31670(int a1)
+{
+  int v1; // eax
+  int v2; // edx
+  int v3; // esi
+  int v5; // [esp+8h] [ebp-14h] BYREF
+  int v6; // [esp+18h] [ebp-4h]
+
+  v5 = 0;
+  v6 = 0;
+  v1 = (*(int (__stdcall **)(int, int *))(*(_DWORD *)a1 + 40))(a1, &v5);
+  if ( v1 < 0 )
+    ((void (__stdcall *)(int))loc_9E1460)(v1);
+  v2 = v5;
+  v3 = v5;
+  if ( v5 != 0 )
+  {
+    (*(void (__stdcall **)(int))(*(_DWORD *)v5 + 4))(v5);
+    v2 = v5;
+  }
+  v6 = -1;
+  if ( v2 != 0 )
+    (*(void (__stdcall **)(int))(*(_DWORD *)v2 + 8))(v2);
+  return v3;
+}
+
+====================================================================================================
+FUNC sub_A31790 0xa31790..0xa3181d
+int __cdecl sub_A31790(int a1)
+{
+  int v1; // eax
+  int v2; // edx
+  int v3; // esi
+  int v5; // [esp+8h] [ebp-14h] BYREF
+  int v6; // [esp+18h] [ebp-4h]
+
+  v5 = 0;
+  v6 = 0;
+  v1 = (*(int (__stdcall **)(int, int *))(*(_DWORD *)a1 + 32))(a1, &v5);
+  if ( v1 < 0 )
+    ((void (__stdcall *)(int))loc_9E1460)(v1);
+  v2 = v5;
+  v3 = v5;
+  if ( v5 != 0 )
+  {
+    (*(void (__stdcall **)(int))(*(_DWORD *)v5 + 4))(v5);
+    v2 = v5;
+  }
+  v6 = -1;
+  if ( v2 != 0 )
+    (*(void (__stdcall **)(int))(*(_DWORD *)v2 + 8))(v2);
+  return v3;
+}
+
+====================================================================================================
+FUNC sub_ED1DF0 0xed1df0..0xed1eac
+_DWORD *__thiscall sub_ED1DF0(_DWORD *this)
+{
+  _QWORD *v2; // eax
+  std::string *v3; // ecx
+  __int64 v4; // xmm0_8
+  std::string *v5; // eax
+  size_t v7; // [esp+0h] [ebp-20h]
+
+  v2 = (_QWORD *)dword_13CC174;
+  if ( dword_13CC174 != 0 )
+  {
+    v3 = (std::string *)(this + 4);
+    *(this + 9) = 15;
+    *(this + 8) = 0;
+    *((_BYTE *)this + 16) = 0;
+  }
+  else
+  {
+    dword_13CC174 = sub_ED1B20();
+    sub_ED18B0();
+    v3 = (std::string *)(this + 4);
+    *(this + 9) = 15;
+    *(this + 8) = 0;
+    *((_BYTE *)this + 16) = 0;
+    v2 = (_QWORD *)dword_13CC174;
+  }
+  *(_QWORD *)this = *v2;
+  v4 = v2[1];
+  v5 = (std::string *)(v2 + 2);
+  *((_QWORD *)this + 1) = v4;
+  if ( v3 != v5 )
+    std::string::assign_substr(v3, v5, nullptr, 0xFFFFFFFF, v7);
+  return this;
+}
+
+====================================================================================================
+FUNC sub_ED18B0 0xed18b0..0xed18fd
+int sub_ED18B0()
+{
+  int v0; // edi
+  int i; // esi
+  int result; // eax
+  size_t v3; // [esp+0h] [ebp-10h]
+
+  v0 = dword_13CC174;
+  std::string::some_thing((_DWORD *)(dword_13CC174 + 16), (std::string *)thatonestringthing, nullptr, v3);
+  for ( i = 0; i < 4; ++i )
+    result = sub_A3AAD0(1u, *(_DWORD *)(v0 + 4 * i) % 0x19u + 97);
+  return result;
+}
+
+=== disasm 0xed27e0..0xed2890 ===
+0xed27e0: push    ebp
+0xed27e1: mov     ebp, esp
+0xed27e3: push    0FFFFFFFFh
+0xed27e5: push    offset SEH_9ACE30
+0xed27ea: mov     eax, large fs:0
+0xed27f0: push    eax
+0xed27f1: sub     esp, 24h
+0xed27f4: mov     eax, ___security_cookie
+0xed27f9: xor     eax, ebp
+0xed27fb: mov     [ebp+var_10], eax
+0xed27fe: push    esi
+0xed27ff: push    eax
+0xed2800: lea     eax, [ebp+var_C]
+0xed2803: mov     large fs:0, eax
+0xed2809: mov     esi, ecx
+0xed280b: mov     [ebp+var_20], 971260E0h
+0xed2812: mov     [ebp+var_1C], 4A42F170h
+0xed2819: mov     [ebp+var_18], (offset loc_A955BC+1)
+0xed2820: mov     [ebp+var_14], 0E2DA12B2h
+0xed2827: mov     [ebp+var_24], 0
+0xed282e: lea     eax, [ebp+var_24]
+0xed2831: push    eax
+0xed2832: lea     eax, [ebp+var_20]
+0xed2835: push    eax
+0xed2836: push    offset aWindowsSystemP; "Windows.System.Profile.HardwareIdentifi"... ; ASCII=b'Windows.System.Profile.HardwareIdentification'
+0xed283b: mov     [ebp+var_4], 0
+0xed2842: call    sub_114281C
+0xed2847: test    eax, eax
+0xed2849: jns     short loc_ED2851
+0xed284b: push    eax
+0xed284c: call    loc_9E1460
+0xed2851: push    esi
+0xed2852: push    [ebp+var_24]
+0xed2855: call    sub_A31820
+0xed285a: add     esp, 8
+0xed285d: mov     esi, eax
+0xed285f: mov     [ebp+var_4], 0FFFFFFFFh
+0xed2866: mov     edx, [ebp+var_24]
+0xed2869: test    edx, edx
+0xed286b: jz      short loc_ED2873
+0xed286d: mov     ecx, [edx]
+0xed286f: push    edx
+0xed2870: call    dword ptr [ecx+8]
+0xed2873: mov     eax, esi
+0xed2875: mov     ecx, [ebp+var_C]
+0xed2878: mov     large fs:0, ecx
+0xed287f: pop     ecx
+0xed2880: pop     esi
+0xed2881: mov     ecx, [ebp+var_10]
+0xed2884: xor     ecx, ebp; StackCookie
+0xed2886: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xed288b: mov     esp, ebp
+0xed288d: pop     ebp
+0xed288e: retn
+0xed288f: align 10h
+=== disasm 0xed2940..0xed2a00 ===
+0xed2940: push    ebp
+0xed2941: mov     ebp, esp
+0xed2943: push    0FFFFFFFFh
+0xed2945: push    offset SEH_8F2940
+0xed294a: mov     eax, large fs:0
+0xed2950: push    eax
+0xed2951: sub     esp, 24h
+0xed2954: mov     eax, ___security_cookie
+0xed2959: xor     eax, ebp
+0xed295b: mov     [ebp+var_10], eax
+0xed295e: push    esi
+0xed295f: push    eax
+0xed2960: lea     eax, [ebp+var_C]
+0xed2963: mov     large fs:0, eax
+0xed2969: mov     [ebp+var_20], 6B5E0516h
+0xed2970: mov     [ebp+var_1C], 4F0ADE96h
+0xed2977: mov     [ebp+var_18], 0C9DC578Dh
+0xed297e: mov     [ebp+var_14], 766CE3DAh
+0xed2985: mov     [ebp+var_24], 0
+0xed298c: lea     eax, [ebp+var_24]
+0xed298f: push    eax
+0xed2990: lea     eax, [ebp+var_20]
+0xed2993: push    eax
+0xed2994: push    offset aWindowsSecurit_1; "Windows.Security.Cryptography.Core.Hash"... ; ASCII=b'Windows.Security.Cryptography.Core.HashAlgorithmNames'
+0xed2999: mov     [ebp+var_4], 0
+0xed29a0: call    sub_114281C
+0xed29a5: test    eax, eax
+0xed29a7: jns     short loc_ED29AF
+0xed29a9: push    eax
+0xed29aa: call    loc_9E1460
+0xed29af: push    [ebp+var_24]
+0xed29b2: call    sub_A318C0
+0xed29b7: add     esp, 4
+0xed29ba: mov     esi, eax
+0xed29bc: push    0; string
+0xed29be: call    WindowsDeleteString
+0xed29c3: push    0; string
+0xed29c5: call    WindowsDeleteString
+0xed29ca: mov     [ebp+var_4], 0FFFFFFFFh
+0xed29d1: mov     ecx, [ebp+var_24]
+0xed29d4: test    ecx, ecx
+0xed29d6: jz      short loc_ED29DE
+0xed29d8: mov     eax, [ecx]
+0xed29da: push    ecx
+0xed29db: call    dword ptr [eax+8]
+0xed29de: mov     eax, esi
+0xed29e0: mov     ecx, [ebp+var_C]
+0xed29e3: mov     large fs:0, ecx
+0xed29ea: pop     ecx
+0xed29eb: pop     esi
+0xed29ec: mov     ecx, [ebp+var_10]
+0xed29ef: xor     ecx, ebp; StackCookie
+0xed29f1: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xed29f6: mov     esp, ebp
+0xed29f8: pop     ebp
+0xed29f9: retn
+0xed29fa: align 10h

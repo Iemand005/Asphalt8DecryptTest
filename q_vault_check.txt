@@ -1,0 +1,225 @@
+=== CUSTOM PY ===
+=== TERM gluid: 1 hits ===
+  0x12a3830 'GLUID'
+=== TERM gaia: 41 hits ===
+  0x123aa00 '[TM]GLOT unable to get server info from GAIA.'
+  0x123bfe4 '[TM]GAIA failed to get the new sts with responseCode=%d.'
+  0x123c020 '[TM]GAIA is ONLINE and returned sts=%ld (old_sts=%ld with diff=%ld).'
+  0x1269978 'STR_MULTIPLAYER_ERROR_GAIA_NOT_INITIALIZED'
+  0x1274800 'const char *__cdecl boost::detail::sp_typeid_<class boost::detail::sp_ms_deleter<class InitializeGaiaTask> >::name(void)'
+  0x127cf90 'GAIA_LOGIN_ERROR'
+  0x127d030 'GAIA_INIT_STARTED'
+  0x127d06c 'GAIA_LOGIN_FINISHED'
+  0x127d080 'GAIA_LOGIN_STARTED'
+  0x127d47c 'GAIA_LOGIN_FAILED'
+  0x127d490 'GAIA_NOT_INITIALIZED'
+  0x127d50c 'GAIA_GENERIC_ERROR'
+  0x127d678 'Gaia:%d'
+  0x128c0a8 'Gaia Thread'
+  0x128c9e0 'Gaia not Initialized'
+  0x128cfec '[GAIA_%s] '
+  0x12986a4 '[Gaia] : Callback function is NULL'
+  0x12a2d94 'GAIA_REQUEST_FAILED'
+  0x12a3cd4 "Error getting player's credential List from Gaia"
+  0x12a3e58 'Gaia Callback received %d size: %d\n'
+  0x12a3ea8 'App ready callback queued %d. Total Gaia Pending: %d\n'
+  0x13952b0 '.?AV?$sp_counted_impl_pd@PAVInitializeGaiaTask@@V?$sp_ms_deleter@VInitializeGaiaTask@@@detail@boost@@@detail@boost@@'
+  0x13a3f5c '.?AVInitializeGaiaTask@@'
+  0x13b55b0 '.?AV?$GaiaSimpleEventDispatcher@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@gaia@@'
+  0x13b5620 '.?AVGaia@gaia@@'
+  0x13b5638 '.?AVGaia_Hestia@gaia@@'
+  0x13b5658 '.?AV?$GaiaSimpleEventDispatcher@VValue@Json@@@gaia@@'
+  0x13b5698 '.?AVUserProfile@gaia@@'
+  0x13b56b8 '.?AVBaseServiceManager@gaia@@'
+  0x13b56e0 '.?AVPandora@gaia@@'
+  0x13b572c '.?AVThreadManager@gaia@@'
+  0x13b5768 '.?AVJanus@gaia@@'
+  0x13b5784 '.?AVHestia@gaia@@'
+  0x13b57a0 '.?AVSeshat@gaia@@'
+  0x13b57bc '.?AVIris@gaia@@'
+  0x13b57d4 '.?AVThreadManagerService@gaia@@'
+  0x13b57fc '.?AVOlympus@gaia@@'
+  0x13b5818 '.?AVKairos@gaia@@'
+  0x13b5834 '.?AVOsiris@gaia@@'
+  0x13b5850 '.?AVHermes@gaia@@'
+=== TERM seshat: 9 hits ===
+  0x127c1b4 'public/api/%s/post_seshat_and_leaderboard.php'
+  0x127c3dc 'seshatSaveKey'
+  0x12a3838 'SeshatFileKey'
+  0x12a38a4 'seshatKeyValue'
+  0x12a4a8c 'Error saving Seshat Data'
+  0x13b57a0 '.?AVSeshat@gaia@@'
+  0x13c22a8 '.?AV?$SimpleManager@VBinaryDataSeshat@social@@$0A@@social@@'
+  0x13c22f0 '.?AV?$SSingleton@V?$SimpleManager@VBinaryDataSeshat@social@@$00@social@@@social@@'
+  0x13c2f58 '.?AVBinaryDataSeshat@social@@'
+=== TERM passwordvault: 0 hits ===
+=== TERM webcredential: 0 hits ===
+=== TERM credential: 30 hits ===
+  0x1262408 'ldap_win_credentials.json'
+  0x1262424 's_winLdap_credential'
+  0x1274bb8 'LoginMgr::sOnCredentialAdded OK'
+  0x1274bf0 'dded:\nCOULD NOT LINK CREDENTIALS'
+  0x127efd4 'Credential List:'
+  0x127fa00 'credential_type'
+  0x128c01c 'credentialType'
+  0x128c0f8 'forCredentials'
+  0x128c13c 'credential_username'
+  0x128c150 'credentialsToLinkTo'
+  0x128c224 'forCredential'
+  0x128c240 'credentials'
+  0x128c340 'receiver_credential_type'
+  0x128c3e8 'for_credential'
+  0x128c408 'requester_credential'
+  0x128c9bc 'for_credential_type'
+  0x128c9f8 'auth_credentials'
+  0x128d078 'from_credential'
+  0x128d088 'target_credential'
+  0x128d278 '&for_credential_type='
+  0x128d30c 'e/credentials/'
+  0x128d338 '/users/me/credentials'
+  0x128d558 '&credentials='
+  0x128d7ec 'm_credential='
+  0x12957f0 'reader >> glwebtools::JsonReader::ByName("federation_credential", m_federation_credentials)'
+  0x1295c60 'HTTP_X_UP_GL_FED_CREDENTIALS'
+  0x1295e18 'reader >> glwebtools::JsonReader::ByName("federation_credential", m_fed_credential)'
+  0x12963b0 'x-up-gl-fed-credentials'
+  0x1296f00 'reader >> glwebtools::JsonReader::ByName("federation_credential", m_federationCredential)'
+  0x12a3cd4 "Error getting player's credential List from Gaia"
+=== TERM vault: 0 hits ===
+=== TERM oauth: 2 hits ===
+  0x12917d0 'authorize?client_id=3381221&scope=friends,wall,photos&redirect_uri=https://oauth.vk.com/blank.html&display=touch&response_type=token'
+  0x12918b8 'https://oauth.vk.com/blank.html'
+--- xref to 0x12a3830 from func 0x10d6070 ---
+--- xref to 0x12a3830 from func 0x10d76c0 ---
+--- xref to 0x12a3830 from func 0x10d8910 ---
+--- xref to 0x12a38a4 from func 0x10d72b0 ---
+====================================================================================================
+FUNC sub_10D6070 0x10d6070..0x10d6fc0
+DECOMPILE FAILED
+====================================================================================================
+FUNC sub_10D72B0 0x10d72b0..0x10d75eb
+DECOMPILE FAILED
+====================================================================================================
+FUNC sub_10D76C0 0x10d76c0..0x10d83f6
+DECOMPILE FAILED
+====================================================================================================
+FUNC sub_10D8910 0x10d8910..0x10d8bb8
+int __thiscall sub_10D8910(void *this, int a2, int a3, int *a4, int a5, int a6, int a7)
+{
+  int v7; // ecx
+  int v8; // edi
+  int v9; // eax
+  int v10; // eax
+  int v11; // ecx
+  int *v12; // eax
+  _BYTE *v13; // eax
+  int v14; // ecx
+  int *v15; // eax
+  int v16; // ecx
+  int v17; // ecx
+  int *v18; // eax
+  int v19; // ecx
+  int v20; // eax
+  const char *v21; // edi
+  const char *v22; // ecx
+  int *v23; // eax
+  int v24; // ecx
+  int v25; // eax
+  const wchar_t *v26; // eax
+  int v28; // [esp-Ch] [ebp-ACh]
+  int v29; // [esp-8h] [ebp-A8h]
+  int v30; // [esp-4h] [ebp-A4h]
+  int v31[6]; // [esp+10h] [ebp-90h] BYREF
+  _BYTE v32[24]; // [esp+28h] [ebp-78h] BYREF
+  void *v33; // [esp+40h] [ebp-60h]
+  int v34; // [esp+44h] [ebp-5Ch]
+  _BYTE v35[40]; // [esp+48h] [ebp-58h] BYREF
+  _BYTE v36[8]; // [esp+70h] [ebp-30h] BYREF
+  int v37; // [esp+78h] [ebp-28h]
+  int v38; // [esp+7Ch] [ebp-24h]
+  _BYTE v39[12]; // [esp+80h] [ebp-20h] BYREF
+  int v40; // [esp+8Ch] [ebp-14h]
+  int v41; // [esp+9Ch] [ebp-4h]
+
+  v33 = this;
+  v37 &= 0xFFFFFE00;
+  v34 = a2;
+  v38 = 0;
+  v41 = 8;
+  v8 = sub_10D6FE0(v36, a3);
+  if ( v8 == 0 )
+  {
+    v40 = 0;
+    v9 = sub_1071380("TOC", v7);
+    sub_1070510(v9);
+    LOBYTE(v41) = 9;
+    if ( (unsigned int)a4[5] < 0x10 )
+      v10 = (int)a4;
+    else
+      v10 = *a4;
+    if ( sub_1071530(v39, v10) == (char *)&maybeSeshatKeyOrosmeting
+      || ((unsigned int)a4[5] < 0x10 ? (v12 = a4) : (v12 = (int *)*a4),
+          (v13 = (_BYTE *)sub_1071380(v12, v11), sub_1071530(v13, (int)"GLUID") == (char *)&maybeSeshatKeyOrosmeting)
+       || ((unsigned int)a4[5] < 0x10 ? (v15 = a4) : (v15 = (int *)*a4),
+           sub_1071380(v15, v14),
+           *(_BYTE *)(sub_1071380("GLUID", v16) + 8) != 4)) )
+    {
+      v8 = -13;
+    }
+    else
+    {
+      sub_EBB100(v35);
+      LOBYTE(v41) = 10;
+      if ( (unsigned int)a4[5] < 0x10 )
+        v18 = a4;
+      else
+        v18 = (int *)*a4;
+      sub_1071380(v18, v17);
+      sub_1071380("GLUID", v19);
+      v20 = sub_1070AC0(v32);
+      v21 = (const char *)v20;
+      LOBYTE(v41) = 11;
+      if ( *(_DWORD *)(v20 + 20) >= 0x10u )
+        v21 = *(const char **)v20;
+      v22 = v21 + 1;
+      strlen(v21);
+      if ( (unsigned int)a4[5] < 0x10 )
+        v23 = a4;
+      else
+        v23 = (int *)*a4;
+      sub_1071380(v23, v22);
+      sub_1071380("GLUID", v24);
+      sub_1070AC0(v31);
+      sub_1057F10(v35);
+      std::string::destructor((int)v31);
+      LOBYTE(v41) = 10;
+      std::string::destructor((int)v32);
+      std_string_ctor_cstr(v31, (const char *)&stru_127C254._Mypair._Myval2._Myres);
+      LOBYTE(v41) = 12;
+      sub_EC33E0();
+      v8 = sub_ECED40(v31, a3, 0, 0, 0);
+      LOBYTE(v41) = 10;
+      std::string::destructor((int)v31);
+      if ( v8 == 0 )
+      {
+        sub_EC33E0();
+        v25 = sub_EC4280(v32, a3);
+        LOBYTE(v41) = 13;
+        v8 = sub_10D8BC0(v34, v25, v35, a4, v28, v29, v30);
+        LOBYTE(v41) = 10;
+        std::string::destructor((int)v32);
+        v26 = (const wchar_t *)sub_10D5B60();
+        if ( *((_DWORD *)v26 + 5) >= 8u )
+          v26 = *(const wchar_t **)v26;
+        wremove(v26);
+        sub_B8AC60(v32);
+      }
+      sub_B75800(v35);
+    }
+    LOBYTE(v41) = 8;
+    sub_10706B0(v39);
+  }
+  v41 = -1;
+  sub_10706B0(v36);
+  return v8;
+}

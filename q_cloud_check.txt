@@ -1,0 +1,2581 @@
+=== CUSTOM PY ===
+====================================================================================================
+FUNC sub_D99530 0xd99530..0xd9957a
+_DWORD *__thiscall sub_D99530(_DWORD *this, _DWORD *a2, int a3)
+{
+  if ( *(this + 2) != 0 )
+  {
+    if ( *(_DWORD *)a3 != 0 )
+      *a2 = sub_D99990(*(_DWORD *)(*(_DWORD *)a3 + 4), a3, this);
+    else
+      *a2 = sub_D99990(0, a3, this);
+    return a2;
+  }
+  else
+  {
+    *a2 = 0;
+    return a2;
+  }
+}
+
+====================================================================================================
+FUNC sub_D99670 0xd99670..0xd99765
+int __thiscall sub_D99670(_DWORD *this, char *Block)
+{
+  int v3; // ecx
+  char *v4; // esi
+  int v5; // eax
+  char **v6; // edi
+  int v7; // eax
+  char *i; // ecx
+  int v9; // eax
+  char **v10; // eax
+  _DWORD *v11; // eax
+  int v13; // [esp+10h] [ebp-14h]
+
+  v3 = *((_DWORD *)Block + 18);
+  v4 = Block + 72;
+  if ( v3 != 0 )
+    v5 = v3 - 72;
+  else
+    v5 = 0;
+  v13 = v5;
+  v6 = (char **)(*this + 4 * (*((_DWORD *)Block + 19) % *(this + 1)));
+  if ( v3 != 0 )
+    v7 = v3 - 72;
+  else
+    v7 = 0;
+  for ( i = *v6; *(char **)i != v4; i = *(char **)i )
+    ;
+  if ( v7 != 0 )
+    v9 = v7 + 72;
+  else
+    v9 = 0;
+  *(_DWORD *)i = v9;
+  if ( v13 != 0 )
+  {
+    v10 = (char **)(*this + 4 * (*(_DWORD *)(v13 + 76) % *(this + 1)));
+    if ( v10 == v6 )
+      goto LABEL_17;
+    *v10 = i;
+  }
+  if ( *v6 == i )
+    *v6 = nullptr;
+LABEL_17:
+  sub_A0CD80(Block + 8);
+  if ( *(_DWORD *)Block != 0 )
+  {
+    v11 = *(_DWORD **)(*(_DWORD *)Block + 28);
+    if ( v11 != nullptr )
+      --*v11;
+  }
+  if ( g_MemoryTrackingEnabled != 0 )
+    MemoryManager_UnregisterAllocation(Block);
+  free(Block);
+  --*(this + 2);
+  return v13;
+}
+
+====================================================================================================
+FUNC sub_D98BD0 0xd98bd0..0xd98e10
+_DWORD *__thiscall sub_D98BD0(_DWORD *this, int *a2, int a3)
+{
+  _DWORD *v4; // edi
+  int v5; // eax
+  _DWORD *v7; // esi
+  int *v8; // eax
+  int v9; // ecx
+  _DWORD *v10; // ecx
+  int v11; // esi
+  int v12; // eax
+  int v13; // eax
+  int v14; // edi
+  _DWORD *v15; // ecx
+  int v16; // eax
+  _DWORD *v17; // eax
+  _DWORD *v18; // ecx
+  _DWORD *v19; // [esp+10h] [ebp-E4h] BYREF
+  char v20[8]; // [esp+14h] [ebp-E0h] BYREF
+  _DWORD v21[2]; // [esp+1Ch] [ebp-D8h] BYREF
+  _BYTE v22[12]; // [esp+64h] [ebp-90h] BYREF
+  int v23; // [esp+70h] [ebp-84h]
+  _BYTE v24[12]; // [esp+80h] [ebp-74h] BYREF
+  int v25; // [esp+8Ch] [ebp-68h]
+  char v26[76]; // [esp+9Ch] [ebp-58h] BYREF
+  int v27; // [esp+F0h] [ebp-4h]
+
+  v4 = (_DWORD *)*a2;
+  v5 = a2[1];
+  if ( *a2 == v5 )
+    return this + 22;
+  if ( ((v5 - (_DWORD)v4) & 0xFFFFFFFC) != 4 )
+  {
+    sub_A4BEA0(8);
+    v27 = 3;
+    v12 = sub_BF9E90(v22, 0, 1);
+    LOBYTE(v27) = 4;
+    v13 = sub_D98F10(v12, v21);
+    LOBYTE(v27) = 3;
+    v14 = v13;
+    if ( v23 != 0 )
+    {
+      v15 = *(_DWORD **)(v23 + 28);
+      if ( v15 != nullptr )
+        --*v15;
+    }
+    sub_9E6380((PlayerProfile *)v22);
+    v27 = -1;
+    sub_A0CD80(v21);
+    if ( *(_DWORD *)(v14 + 4) != 8 )
+      return this + 22;
+    v16 = sub_BF9E90(v24, 1, 0);
+    v27 = 5;
+    v17 = (_DWORD *)sub_D98BD0(v16, a3);
+    v27 = -1;
+    v7 = v17;
+    if ( v25 != 0 )
+    {
+      v18 = *(_DWORD **)(v25 + 28);
+      if ( v18 != nullptr )
+        --*v18;
+    }
+    sub_9E6380((PlayerProfile *)v24);
+    return v7;
+  }
+  if ( *v4 == 0 )
+    return this + 22;
+  sub_D99530(this + 14, &v19, *a2);
+  if ( v19 != nullptr )
+  {
+    if ( v19[3] == *(_DWORD *)(a3 + 4) )
+    {
+      v7 = v19 + 2;
+      sub_D98E10(v19 + 2, a3);
+      return v7;
+    }
+    return this + 22;
+  }
+  v8 = (int *)sub_D995B0(a3);
+  v27 = 0;
+  v9 = *v8;
+  v21[0] = v9;
+  if ( v9 != 0 )
+  {
+    v10 = *(_DWORD **)(v9 + 28);
+    if ( v10 != nullptr )
+      ++*v10;
+  }
+  LOBYTE(v27) = 1;
+  sub_CE4BC0(v8 + 2);
+  LOBYTE(v27) = 2;
+  v19 = v21;
+  v11 = *(_DWORD *)sub_D99A20(v20, v21, &v19);
+  LOBYTE(v27) = 0;
+  sub_D98EB0(v21);
+  v27 = -1;
+  sub_D98EB0(v26);
+  return (_DWORD *)(v11 + 8);
+}
+
+====================================================================================================
+FUNC SettingsManager_SaveSettings 0xa4c3a0..0xa4c472
+void __thiscall SettingsManager_SaveSettings(GameSettings *this)
+{
+  GameStringData *v1; // eax
+  int *refCount; // edx
+  GameStringData *data; // edx
+  int *v4; // eax
+  PlayerProfile *p_settingsDocument; // esi
+  GameStringData *v6; // eax
+  int *v7; // ecx
+  GameStringData *v8; // ecx
+  int *v9; // ecx
+  int *v10; // eax
+  GameString v11; // [esp+8h] [ebp-10h] BYREF
+  int v12; // [esp+14h] [ebp-4h]
+
+  *(&this->settingsDocument.unk_04Cunta + 11) = 1;
+  v1 = maybeErrorMessage;
+  if ( maybeErrorMessage != nullptr )
+  {
+    refCount = maybeErrorMessage->refCount;
+    if ( refCount != nullptr )
+      ++*refCount;
+  }
+  data = (GameStringData *)*(&this->settingsDocument.unk_04Cunta + 12);
+  *(&this->settingsDocument.unk_04Cunta + 12) = (int)v1;
+  if ( data != nullptr )
+  {
+    v4 = data->refCount;
+    if ( v4 != nullptr )
+      --*v4;
+  }
+  p_settingsDocument = &this->settingsDocument;
+  PlayerProfile::SetSerializationMode(&this->settingsDocument, PROFILE_FORMAT_BINARY);
+  v11.data = nullptr;
+  v12 = 0;
+  String_AssignCString(&v11, "settings");
+  v12 = -1;
+  v6 = v11.data;
+  if ( v11.data != nullptr ) ...
+  v8 = p_settingsDocument->settingsFileName.data;
+  p_settingsDocument->settingsFileName.data = v6;
+  if ( v8 != nullptr )
+  {
+    v9 = v8->refCount;
+    if ( v9 != nullptr )
+      --*v9;
+  }
+  if ( v6 != nullptr ) ...
+  ProfileDocument_SaveIfReady(p_settingsDocument);
+}
+
+=== xrefs to sub_D990B0 ===
+  from 0xa4c250 in 0xa4c1e0
+  from 0xb8a504 in 0xb8a490
+  from 0xd9917e in 0xd990b0
+=== CloudSave string xrefs ===
+str 'PopupCloudConflict: CloudSaveGameMgr is nor ready' at 0x126e0f4
+  xref from 0xafa972 in 0xafa7c0
+str 'CloudSave' at 0x1275234
+  xref from 0xb832d4 in 0xb83230
+  xref from 0xb850dd in 0xb850a0
+str 'seshatSaveKey' at 0x127c3dc
+  xref from 0xc963e8 in 0xc961e0
+  xref from 0xc96461 in 0xc961e0
+  xref from 0x10d95c4 in 0x10d8fc0
+  xref from 0x10d95db in 0x10d8fc0
+  xref from 0x10d95f9 in 0x10d8fc0
+str 'OnLoginSuccess: CloudSaveGameMgr is nor ready' at 0x127f060
+  xref from 0xcde6fa in 0xcde5e0
+str 'CloudSaveGameMgr: ApplyCloudSaveToGame' at 0x127f2d4
+  xref from 0xce5ca6 in 0xce5b50
+str 'CloudSaveGameMgr: Load Started' at 0x127f2fc
+  xref from 0xce5f18 in 0xce5db0
+str 'CloudSaveGameMgr: Save Started' at 0x127f31c
+  xref from 0xce58c0 in 0xce57a0
+str 'CloudSaveGameMgr: Load Completed' at 0x127f370
+  xref from 0xce6581 in 0xce63d0
+str 'CloudSaveGameMgr: Load Interrupted' at 0x127f394
+  xref from 0xce6610 in 0xce63d0
+str 'CloudSaveGameMgr: Save Completed' at 0x127f3b8
+  xref from 0xce64cb in 0xce63d0
+str 'CloudSaveGameMgr: Save Interupted' at 0x127f3dc
+  xref from 0xce6519 in 0xce63d0
+str 'SeshatFileKey' at 0x12a3838
+  xref from 0x10d6322 in 0x10d6070
+  xref from 0x10d6b9a in 0x10d6070
+  xref from 0x10d7bdb in 0x10d76c0
+  xref from 0x10d7c0b in 0x10d76c0
+  xref from 0x10d7c87 in 0x10d76c0
+  xref from 0x10d7c9f in 0x10d76c0
+str 'GetCloudSaves Thread' at 0x12a387c
+  xref from 0x10d78c7 in 0x10d76c0
+str 'seshatKeyValue' at 0x12a38a4
+  xref from 0x10d7450 in 0x10d72b0
+  xref from 0x10d7465 in 0x10d72b0
+  xref from 0x10d7479 in 0x10d72b0
+str '.?AVCloudSaveGameClient@@' at 0x13957f4
+str '.?AVCloudSaveGameMgr@@' at 0x13a4288
+str '.?AV?$Singleton@VCloudSaveGameMgr@@@@' at 0x13a42a8
+====================================================================================================
+FUNC sub_AFA7C0 0xafa7c0..0xafb0f6
+void __thiscall sub_AFA7C0(int this)
+{
+  int *refCount; // eax
+  int *v3; // eax
+  int *v4; // eax
+  void *v5; // edi
+  int v6; // eax
+  int v7; // eax
+  int v8; // edx
+  int v9; // eax
+  int v10; // eax
+  int v11; // ecx
+  void *v12; // eax
+  int v13; // eax
+  void *v14; // eax
+  int v15; // ecx
+  std::string *v16; // eax
+  void *v17; // eax
+  int v18; // eax
+  int v19; // eax
+  bool v20; // zf
+  int v21; // eax
+  int v22; // eax
+  int v23; // eax
+  int *v24; // eax
+  int *v25; // eax
+  int *v26; // eax
+  int v27; // eax
+  int v28; // ecx
+  int v29; // [esp-8h] [ebp-54h]
+  int v30; // [esp-8h] [ebp-54h]
+  int v31; // [esp-8h] [ebp-54h]
+  int v32; // [esp-4h] [ebp-50h]
+  int v33; // [esp-4h] [ebp-50h]
+  int v34; // [esp-4h] [ebp-50h]
+  int v35; // [esp-4h] [ebp-50h]
+  int v36; // [esp-4h] [ebp-50h]
+  int v37; // [esp-4h] [ebp-50h]
+  int v38; // [esp+0h] [ebp-4Ch]
+  size_t v39; // [esp+0h] [ebp-4Ch]
+  GameString v40; // [esp+Ch] [ebp-40h] BYREF
+  GameString v41; // [esp+10h] [ebp-3Ch] BYREF
+  GameString v42; // [esp+14h] [ebp-38h] BYREF
+  int v43; // [esp+18h] [ebp-34h]
+  _DWORD v44[2]; // [esp+1Ch] [ebp-30h] BYREF
+  void *Block[7]; // [esp+24h] [ebp-28h] BYREF
+  int v46; // [esp+48h] [ebp-4h]
+
+  sub_AFF970();
+  if ( *(_BYTE *)(dword_13C3C9C + 984) == 0 )
+  {
+    v42.data = nullptr;
+    v46 = 0;
+    String_AssignCString(&v42, "$STR_MENU_OK");
+    v46 = 2;
+    v41.data = nullptr;
+    String_AssignCString(&v41, "$STR_POPUP_NO_INTERNET_DESCRIPTION");
+    v40.data = nullptr;
+    LOBYTE(v46) = 4;
+    String_AssignCString(&v40, "$STR_POPUP_NO_INTERNET_TITLE");
+    LOBYTE(v46) = 5;
+    sub_B62E90(&v42);
+    if ( v40.data != nullptr )
+    {
+      refCount = v40.data->refCount;
+      if ( refCount != nullptr )
+        --*refCount;
+    }
+    if ( v41.data != nullptr )
+    {
+      v3 = v41.data->refCount;
+      if ( v3 != nullptr )
+        --*v3;
+    }
+    v46 = -1;
+    if ( v42.data != nullptr )
+    {
+      v4 = v42.data->refCount;
+      if ( v4 != nullptr )
+        --*v4;
+    }
+    std_string_ctor_cstr(Block, "PopupCloudConflict: No internet connection");
+    v46 = 6;
+    sub_9EC3D0((int)Block);
+    v46 = -1;
+    if ( Block[5] >= (void *)0x10 )
+    {
+      v5 = Block[0];
+      if ( Block[0] != nullptr )
+      {
+        if ( g_MemoryTrackingEnabled != 0 )
+          MemoryManager_UnregisterAllocation(Block[0]);
+        free(v5);
+      }
+    }
+    *(_BYTE *)(dword_13C3D08 + 36) = 0;
+    v30 = *(_DWORD *)(this + 68);
+    v6 = *(_DWORD *)(this + 72);
+    if ( v6 != 0 )
+      ++*(_DWORD *)(v6 + 4);
+    sub_AFD150(v30, v6);
+    return;
+  }
+  v7 = *(_DWORD *)(this + 312);
+  if ( v7 != 0 )
+  {
+    if ( v7 == 1 )
+    {
+      v19 = *(_DWORD *)(this + 412);
+      if ( v19 == 1 )
+      {
+        *(_DWORD *)(this + 412) = *(_DWORD *)(dword_13C3D0C + 40);
+        return;
+      }
+      if ( v19 == 0 )
+      {
+        v44[0] = 0;
+        sub_CE6910(v44);
+        v46 = 9;
+        if ( v44[1] != 0 )
+        {
+          sub_CE5DB0((std::string *)(*(_DWORD *)(*(_DWORD *)(*(_DWORD *)v44[0] + 8) + 48) - 24));
+          *(_DWORD *)(this + 412) = *(_DWORD *)(dword_13C3D0C + 44);
+          *(_DWORD *)(this + 312) = 2;
+          sub_AFFD70(v44);
+        }
+        else
+        {
+          v20 = *(_DWORD *)(this + 308) == 0;
+          *(_BYTE *)(this + 446) = 1;
+          if ( v20 )
+          {
+            *(_DWORD *)(this + 312) = 6;
+            sub_AFD340();
+          }
+          else
+          {
+            *(_DWORD *)(this + 312) = 3;
+            sub_AFC3F0();
+          }
+          sub_AFFD70(v44);
+        }
+        return;
+      }
+      *(_BYTE *)(this + 446) = 1;
+      std_string_ctor_cstr(Block, "PopupCloudConflict: checking restored games error");
+      v46 = 10;
+      sub_9EC3D0((int)Block);
+      v46 = -1;
+      std::string::destructor((int)Block);
+      v20 = *(_DWORD *)(this + 308) == 0;
+      goto LABEL_51;
+    }
+    if ( v7 != 2 )
+    {
+      if ( v7 == 3 )
+      {
+        if ( *(_BYTE *)(this + 447) != 0 )
+        {
+          *(_DWORD *)(this + 312) = (*(_DWORD *)(this + 308) != 2) + 5;
+          sub_AFD340();
+        }
+      }
+      else if ( v7 == 4 && (unsigned __int8)sub_CE6A50(dword_13C3D0C) != 0 )
+      {
+        v27 = *(_DWORD *)(this + 520);
+        if ( v27 != 0 )
+        {
+          if ( v27 == 1 )
+            sub_B774D0(*(_DWORD *)(dword_13C3D08 + 24));
+        }
+        else
+        {
+          sub_B77390();
+        }
+        sub_CDF460(0, 0);
+        LOBYTE(v28) = 0;
+        sub_9FAA70(v28);
+        sub_C92930();
+      }
+      return;
+    }
+    v21 = *(_DWORD *)(this + 412);
+    if ( v21 == 1 )
+    {
+      *(_DWORD *)(this + 412) = *(_DWORD *)(dword_13C3D0C + 44);
+      return;
+    }
+    if ( v21 == 0 )
+    {
+      v22 = *(_DWORD *)(this + 308);
+      if ( v22 == 0 )
+        goto LABEL_52;
+      if ( v22 != 4 )
+      {
+        *(_DWORD *)(this + 312) = 3;
+        sub_AFC3F0();
+        return;
+      }
+      if ( *(_BYTE *)(this + 496) == 0 )
+        goto LABEL_52;
+      LOBYTE(v43) = 0;
+      sub_9FD290(this + 196, v43);
+      sub_AFE520(v29, v32);
+      v40.data = nullptr;
+      v46 = 11;
+      String_AssignCString(&v40, "$STR_MENU_OK");
+      v46 = 13;
+      v41.data = nullptr;
+      String_AssignCString(&v41, "$STR_POPUP_CONFLICT_CCRESTORE_MANDATORY_TEXT");
+      v42.data = nullptr;
+      LOBYTE(v46) = 15;
+      String_AssignCString(&v42, "$STR_MENU_WARNING");
+      LOBYTE(v46) = 16;
+LABEL_66:
+      sub_B62E90(&v40);
+      if ( v42.data != nullptr )
+      {
+        v24 = v42.data->refCount;
+        if ( v24 != nullptr )
+          --*v24;
+      }
+      if ( v41.data != nullptr )
+      {
+        v25 = v41.data->refCount;
+        if ( v25 != nullptr )
+          --*v25;
+      }
+      if ( v40.data != nullptr )
+      {
+        v26 = v40.data->refCount;
+        if ( v26 != nullptr )
+          --*v26;
+      }
+      return;
+    }
+    *(_BYTE *)(this + 446) = 1;
+    if ( v21 == 2 )
+    {
+      std_string_ctor_cstr(Block, "PopupCloudConflict: no data available");
+      v46 = 17;
+      sub_9EC3D0((int)Block);
+      v46 = -1;
+      std::string::destructor((int)Block);
+      v23 = *(_DWORD *)(this + 308);
+      if ( v23 == 4 )
+      {
+        std_string_ctor_cstr(Block, "CCRestore error: No data available");
+        v46 = 18;
+        sub_9EC3D0((int)Block);
+        v46 = -1;
+        std::string::destructor((int)Block);
+        LOBYTE(v43) = 0;
+        sub_9FD290(this + 68, v43);
+        sub_AFD150(v29, v36);
+        v40.data = nullptr;
+        v46 = 19;
+        String_AssignCString(&v40, "$STR_MENU_OK");
+        v46 = 21;
+        v41.data = nullptr;
+        String_AssignCString(&v41, "$STR_POPUP_CONFLICT_CONTACT_CUSTOMER_CARE_ERROR");
+        v42.data = nullptr;
+        LOBYTE(v46) = 23;
+        String_AssignCString(&v42, thatonestringthing);
+        LOBYTE(v46) = 24;
+        goto LABEL_66;
+      }
+    }
+    else
+    {
+      std_string_ctor_cstr(Block, "PopupCloudConflict: loading cloud data error");
+      v46 = 25;
+      sub_9EC3D0((int)Block);
+      v46 = -1;
+      std::string::destructor((int)Block);
+      v23 = *(_DWORD *)(this + 308);
+      if ( v23 == 4 )
+      {
+        LOBYTE(v43) = 0;
+        sub_9FD290(this + 68, v43);
+        sub_AFD150(v29, v37);
+        v40.data = nullptr;
+        v46 = 26;
+        String_AssignCString(&v40, "$STR_MENU_OK");
+        v46 = 28;
+        v41.data = nullptr;
+        String_AssignCString(&v41, "$STR_POPUP_CONFLICT_CONTACT_CUSTOMER_CARE_ERROR");
+        v42.data = nullptr;
+        LOBYTE(v46) = 30;
+        String_AssignCString(&v42, thatonestringthing);
+        LOBYTE(v46) = 31;
+        goto LABEL_66;
+      }
+    }
+    v20 = v23 == 0;
+LABEL_51:
+    if ( !v20 )
+    {
+      *(_DWORD *)(this + 312) = 3;
+      sub_AFC3F0();
+      return;
+    }
+LABEL_52:
+    *(_DWORD *)(this + 312) = 6;
+    sub_AFD340();
+    return;
+  }
+  if ( *(_BYTE *)(this + 444) == 0 )
+  {
+    if ( *(_BYTE *)(this + 445) == 0 )
+      return;
+    std_string_ctor_cstr(Block, "PopupCloudConflict: remote User Login Error");
+    v46 = 8;
+    sub_9EC3D0((int)Block);
+    v46 = -1;
+    std::string::destructor((int)Block);
+    v31 = *(_DWORD *)(this + 68);
+    v18 = *(_DWORD *)(this + 72);
+    v33 = v18;
+    if ( v18 != 0 )
+      ++*(_DWORD *)(v18 + 4);
+LABEL_26:
+    sub_AFD150(v31, v33);
+    return;
+  }
+  v8 = dword_13C3D0C;
+  v9 = *(_DWORD *)(dword_13C3D0C + 80);
+  if ( v9 != 1 && v9 != 5 && v9 != 11 )
+  {
+    std_string_ctor_cstr(Block, "PopupCloudConflict: CloudSaveGameMgr is nor ready");
+    v46 = 7;
+    sub_9EC3D0((int)Block);
+    v46 = -1;
+    std::string::destructor((int)Block);
+    v31 = *(_DWORD *)(this + 68);
+    v10 = *(_DWORD *)(this + 72);
+    v33 = v10;
+    if ( v10 != 0 )
+      ++*(_DWORD *)(v10 + 4);
+    goto LABEL_26;
+  }
+  if ( (unsigned int)(*(_DWORD *)(*(_DWORD *)(this + 416) + 100) - 3) > 3 )
+    v11 = 16;
+  else
+    v11 = sub_10E1470();
+  *(_DWORD *)(*(_DWORD *)(v8 + 12) + 76) = v11;
+  sub_CE5D80(v8);
+  *(_DWORD *)(this + 412) = *(_DWORD *)(dword_13C3D0C + 40);
+  v12 = (void *)sub_10E15C0(Block, *(_DWORD *)(this + 416) + 48, *(_DWORD *)(*(_DWORD *)(this + 416) + 100), v38);
+  sub_A3B810((void *)(this + 316), v12);
+  std::string::destructor((int)Block);
+  if ( (unsigned int)(*(_DWORD *)(*(_DWORD *)(this + 416) + 100) - 3) > 3 )
+    v13 = 16;
+  else
+    v13 = sub_10E1470();
+  v34 = v13;
+  sub_EC33E0();
+  v14 = (void *)sub_EC4280(Block, v34);
+  sub_A3B810((void *)(this + 340), v14);
+  std::string::destructor((int)Block);
+  v15 = dword_13C3D08;
+  v16 = (std::string *)(*(_DWORD *)(dword_13C3D08 + 20) + 48);
+  if ( (std::string *)(this + 364) != v16 )
+  {
+    std::string::assign_substr((_DWORD *)(this + 364), v16, nullptr, 0xFFFFFFFF, v39);
+    v15 = dword_13C3D08;
+  }
+  v35 = sub_10EBA90(*(_DWORD *)(v15 + 20));
+  sub_EC33E0();
+  v17 = (void *)sub_EC4280(Block, v35);
+  sub_A3B810((void *)(this + 388), v17);
+  std::string::destructor((int)Block);
+  *(_DWORD *)(this + 312) = 1;
+}
+
+====================================================================================================
+FUNC sub_B83230 0xb83230..0xb83379
+_DWORD *__thiscall sub_B83230(_DWORD *this, _DWORD *a2)
+{
+  GameStringData **v2; // eax
+  GameStringData *v3; // eax
+  char *chars; // eax
+  int *refCount; // eax
+  int v6; // esi
+  int *v7; // eax
+  _DWORD *v8; // eax
+  int *v9; // eax
+  _DWORD *result; // eax
+  _BYTE v11[68]; // [esp+10h] [ebp-7Ch] BYREF
+  _BYTE v12[12]; // [esp+54h] [ebp-38h] BYREF
+  int v13; // [esp+60h] [ebp-2Ch]
+  GameStringData *a1; // [esp+70h] [ebp-1Ch] BYREF
+  GameString v15; // [esp+74h] [ebp-18h] BYREF
+  int v16; // [esp+88h] [ebp-4h]
+
+  v2 = GameString_FormatV(
+         &a1,
+         "%d-%d-%d %d:%d:%d",
+         *(this + 206),
+         *(this + 205),
+         *(this + 204),
+         *(this + 207),
+         *(this + 208),
+         *(this + 209));
+  v16 = 0;
+  v3 = *v2;
+  if ( v3 != nullptr )
+    chars = v3->chars;
+  else
+    chars = thatonestringthing;
+  v15.data = nullptr;
+  LOBYTE(v16) = 1;
+  String_AssignCString(&v15, chars);
+  if ( a1 != nullptr )
+  {
+    refCount = a1->refCount;
+    if ( refCount != nullptr )
+      --*refCount;
+  }
+  a1 = nullptr;
+  LOBYTE(v16) = 4;
+  String_AssignCString((GameString *)&a1, "CloudSave");
+  LOBYTE(v16) = 5;
+  v6 = sub_A81FA0(&v15);
+  LOBYTE(v16) = 6;
+  v7 = (int *)LooksLikeDestroyFileStream((PlayerProfile *)v12, (GameString *)&a1);
+  LOBYTE(v16) = 7;
+  sub_D98BD0(a2, v7, v6);
+  LOBYTE(v16) = 6;
+  if ( v13 != 0 )
+  {
+    v8 = *(_DWORD **)(v13 + 28);
+    if ( v8 != nullptr )
+      --*v8;
+  }
+  sub_9E6380((PlayerProfile *)v12);
+  LOBYTE(v16) = 5;
+  sub_A0CD80(v11);
+  if ( a1 != nullptr )
+  {
+    v9 = a1->refCount;
+    if ( v9 != nullptr )
+      --*v9;
+  }
+  result = v15.data;
+  if ( v15.data != nullptr )
+  {
+    result = v15.data->refCount;
+    if ( result != nullptr )
+      --*result;
+  }
+  return result;
+}
+
+====================================================================================================
+FUNC sub_B850A0 0xb850a0..0xb85221
+_DWORD *__thiscall sub_B850A0(int this, int a2, int a3)
+{
+  _DWORD *v4; // eax
+  PlayerProfile *v5; // eax
+  _DWORD *v6; // ecx
+  int *refCount; // eax
+  _DWORD *result; // eax
+  int v9; // eax
+  bool v10; // cf
+  void *v11; // esi
+  int v12; // [esp-4h] [ebp-64h] BYREF
+  void *Block[7]; // [esp+10h] [ebp-50h] BYREF
+  _QWORD v14[3]; // [esp+2Ch] [ebp-34h] BYREF
+  int v15; // [esp+44h] [ebp-1Ch]
+  GameString v16; // [esp+48h] [ebp-18h] BYREF
+  int v17; // [esp+4Ch] [ebp-14h] BYREF
+  int v18; // [esp+5Ch] [ebp-4h]
+
+  v17 = 0;
+  v16.data = nullptr;
+  v18 = 0;
+  String_AssignCString(&v16, "CloudSave");
+  v18 = 1;
+  Block[6] = &v12;
+  v12 = dword_13C65AC[0];
+  if ( dword_13C65AC[0] != 0 )
+  {
+    v4 = *(_DWORD **)(dword_13C65AC[0] + 28);
+    if ( v4 != nullptr )
+      ++*v4;
+  }
+  LOBYTE(v18) = 2;
+  v5 = LooksLikeDestroyFileStream((PlayerProfile *)v14, &v16);
+  LOBYTE(v18) = 3;
+  sub_D98AA0(v5);
+  LOBYTE(v18) = 2;
+  if ( HIDWORD(v14[1]) != 0 )
+  {
+    v6 = *(_DWORD **)(HIDWORD(v14[1]) + 28);
+    if ( v6 != nullptr )
+      --*v6;
+  }
+  sub_9E6380((PlayerProfile *)v14);
+  LOBYTE(v18) = 1;
+  sub_D96610(&v17, v12);
+  LOBYTE(v18) = 5;
+  if ( v16.data != nullptr )
+  {
+    refCount = v16.data->refCount;
+    if ( refCount != nullptr )
+      --*refCount;
+  }
+  result = (_DWORD *)v17;
+  if ( v17 != 0 )
+  {
+    std_string_ctor_cstr(Block, *(const char **)(v17 + 12));
+    LOBYTE(v18) = 6;
+    BYTE1(v15) = 1;
+    sub_B7BD00(Block);
+    v9 = v15;
+    *(_QWORD *)(this + 816) = v14[0];
+    *(_QWORD *)(this + 824) = v14[1];
+    LOBYTE(v18) = 5;
+    v10 = Block[5] < (void *)0x10;
+    *(_QWORD *)(this + 832) = v14[2];
+    *(_DWORD *)(this + 840) = v9;
+    if ( !v10 )
+    {
+      v11 = Block[0];
+      if ( Block[0] != nullptr )
+      {
+        if ( g_MemoryTrackingEnabled != 0 )
+          MemoryManager_UnregisterAllocation(Block[0]);
+        free(v11);
+      }
+    }
+    result = (_DWORD *)v17;
+    if ( v17 != 0 )
+    {
+      result = *(_DWORD **)(v17 + 28);
+      if ( result != nullptr )
+        --*result;
+    }
+  }
+  return result;
+}
+
+====================================================================================================
+FUNC SomeDebugButtonHandlersWihSeshatInit 0xc961e0..0xc96c0f
+_DWORD *__stdcall SomeDebugButtonHandlersWihSeshatInit(_DWORD *a1, _DWORD *a2, _DWORD *a3)
+{
+  int v3; // edx
+  int v4; // eax
+  int v5; // ecx
+  char v6; // bl
+  int v7; // ecx
+  char **v8; // eax
+  int *v9; // eax
+  GameStringData *data; // eax
+  int *v11; // eax
+  int v12; // ecx
+  int v13; // eax
+  char v14; // bl
+  int v15; // ecx
+  int v16; // eax
+  int v17; // ecx
+  _DWORD *v18; // eax
+  unsigned int v19; // edi
+  int v20; // eax
+  int v21; // ecx
+  _DWORD *v22; // eax
+  int v23; // ecx
+  const char **v24; // eax
+  int *v25; // eax
+  int *v26; // eax
+  _DWORD *v27; // ecx
+  int *v28; // eax
+  int *v29; // eax
+  int *v30; // eax
+  _DWORD *v31; // eax
+  _DWORD *v32; // eax
+  int v33; // ecx
+  int v34; // ecx
+  int v35; // ecx
+  _DWORD *v36; // eax
+  int v37; // ecx
+  int v38; // ecx
+  _DWORD *v39; // eax
+  int v40; // ebx
+  unsigned int v41; // edi
+  int v42; // ecx
+  int v43; // eax
+  int v44; // ecx
+  int v45; // eax
+  int v46; // ecx
+  int v47; // eax
+  int v48; // ecx
+  int v49; // eax
+  int *v50; // eax
+  int *v51; // eax
+  int *refCount; // eax
+  int *v53; // edx
+  int v54; // eax
+  int v55; // ecx
+  _DWORD *v56; // edi
+  bool v57; // zf
+  _DWORD *v58; // edi
+  _DWORD *v59; // edi
+  _BYTE v61[24]; // [esp+10h] [ebp-16Ch] BYREF
+  _DWORD v62[2]; // [esp+28h] [ebp-154h] BYREF
+  _DWORD v63[2]; // [esp+30h] [ebp-14Ch] BYREF
+  _DWORD *v64; // [esp+3Ch] [ebp-140h]
+  _BYTE v65[8]; // [esp+40h] [ebp-13Ch] BYREF
+  _BYTE v66[8]; // [esp+48h] [ebp-134h] BYREF
+  _DWORD v67[2]; // [esp+50h] [ebp-12Ch] BYREF
+  _BYTE v68[8]; // [esp+58h] [ebp-124h] BYREF
+  _DWORD *v69; // [esp+60h] [ebp-11Ch]
+  _BYTE v70[8]; // [esp+64h] [ebp-118h] BYREF
+  _BYTE v71[8]; // [esp+6Ch] [ebp-110h] BYREF
+  int v72; // [esp+74h] [ebp-108h]
+  char v73; // [esp+7Bh] [ebp-101h]
+  int v74; // [esp+7Ch] [ebp-100h] BYREF
+  int v75; // [esp+80h] [ebp-FCh] BYREF
+  char v76; // [esp+87h] [ebp-F5h] BYREF
+  _BYTE v77[4]; // [esp+88h] [ebp-F4h] BYREF
+  int v78; // [esp+8Ch] [ebp-F0h]
+  _BYTE v79[4]; // [esp+9Ch] [ebp-E0h] BYREF
+  int v80; // [esp+A0h] [ebp-DCh]
+  char v81; // [esp+B0h] [ebp-CCh]
+  int v82; // [esp+C0h] [ebp-BCh]
+  int v83; // [esp+C4h] [ebp-B8h]
+  int v84; // [esp+C8h] [ebp-B4h]
+  int v85; // [esp+CCh] [ebp-B0h]
+  int v86; // [esp+D0h] [ebp-ACh]
+  int v87; // [esp+D4h] [ebp-A8h]
+  int v88; // [esp+D8h] [ebp-A4h]
+  char v89; // [esp+DCh] [ebp-A0h]
+  int v90; // [esp+ECh] [ebp-90h]
+  int v91; // [esp+F0h] [ebp-8Ch]
+  __int16 v92; // [esp+F4h] [ebp-88h]
+  _BYTE v93[12]; // [esp+F8h] [ebp-84h] BYREF
+  int v94; // [esp+104h] [ebp-78h]
+  _BYTE v95[8]; // [esp+108h] [ebp-74h] BYREF
+  int v96; // [esp+110h] [ebp-6Ch]
+  int v97; // [esp+114h] [ebp-68h]
+  void **v98; // [esp+118h] [ebp-64h] BYREF
+  int v99; // [esp+11Ch] [ebp-60h]
+  int v100; // [esp+120h] [ebp-5Ch]
+  int v101; // [esp+124h] [ebp-58h]
+  int v102; // [esp+128h] [ebp-54h]
+  int v103; // [esp+12Ch] [ebp-50h]
+  _BYTE v104[12]; // [esp+130h] [ebp-4Ch] BYREF
+  int v105; // [esp+13Ch] [ebp-40h]
+  int v106; // [esp+144h] [ebp-38h] BYREF
+  _BYTE v107[8]; // [esp+148h] [ebp-34h] BYREF
+  int v108; // [esp+150h] [ebp-2Ch]
+  int v109; // [esp+154h] [ebp-28h]
+  int v110; // [esp+158h] [ebp-24h] BYREF
+  GameString v111; // [esp+15Ch] [ebp-20h] BYREF
+  int v112; // [esp+160h] [ebp-1Ch] BYREF
+  int v113; // [esp+164h] [ebp-18h] BYREF
+  int v114; // [esp+178h] [ebp-4h]
+
+  v69 = a1;
+  v72 = 0;
+  v114 = 1;
+  v99 = 0;
+  v102 = 0;
+  v3 = a2[2];
+  v4 = a2[1];
+  v5 = 0;
+  v98 = &neuron::InPlaceBitMarshaler::`vftable';
+  v99 = v4;
+  v100 = 0;
+  v102 = v4;
+  v103 = 0;
+  if ( v4 != 0 )
+  {
+    v5 = 8 * v3;
+    v100 = 8 * v3;
+    v101 = 8 * v3;
+  }
+  v101 = v5;
+  LOBYTE(v114) = 2;
+  a1[1] = 0;
+  *a1 = 0;
+  a1[1] = 0;
+  v72 = 1;
+  v106 = 0;
+  v6 = off_13C09B0(&v106, 32);
+  v73 = v6;
+  if ( v106 != 1 )
+  {
+    v108 &= 0xFFFFFE00;
+    v109 = 0;
+    LOBYTE(v114) = 5;
+    v78 = 0;
+    v80 = 0;
+    v84 = 0;
+    v85 = 0;
+    v86 = 0;
+    v87 = 0;
+    v88 = 0;
+    sub_A308A0(v77);
+    LOBYTE(v114) = 6;
+    sub_A308A0(v79);
+    v83 = 15;
+    v82 = 0;
+    v81 = 0;
+    v91 = 15;
+    v90 = 0;
+    v89 = 0;
+    v92 = 1;
+    LOBYTE(v114) = 9;
+    if ( (unsigned __int8)sub_1072C20(a2[1], a2[1] + a2[2], v107, 1) != 0 )
+    {
+      if ( (_UNKNOWN *)sub_1071530(&stru_127C3BC) != &maybeSeshatKeyOrosmeting )
+      {
+        v8 = (char **)sub_1071380(&stru_127C3BC, v7);
+        v111.data = nullptr;
+        LOBYTE(v114) = 10;
+        String_AssignCString(&v111, *v8);
+        LOBYTE(v114) = 11;
+        if ( NoJustAStringThing((int *)&v111, "OptionalRestoreSave") )
+        {
+          if ( (_UNKNOWN *)sub_1071530("seshatSaveKey") != &maybeSeshatKeyOrosmeting )
+          {
+            v113 = 0;
+            v76 = 1;
+            v9 = (int *)sub_C97590(a2, &v76, &v113);
+            LOBYTE(v114) = 12;
+            sub_9E9D70(a1, v9);
+            LOBYTE(v114) = 11;
+            sub_9E69A0(v66);
+            data = v111.data;
+LABEL_54:
+            if ( data != nullptr )
+            {
+              refCount = data->refCount;
+              if ( refCount != nullptr )
+                --*refCount;
+            }
+            goto LABEL_57;
+          }
+          goto LABEL_39;
+        }
+        if ( NoJustAStringThing((int *)&v111, &stru_127C3BC._Mypair._Myval2._Bx._Buf[8]) )
+        {
+          if ( (_UNKNOWN *)sub_1071530("seshatSaveKey") != &maybeSeshatKeyOrosmeting )
+          {
+            v113 = 0;
+            v76 = 0;
+            v11 = (int *)sub_C97590(a2, &v76, &v113);
+            LOBYTE(v114) = 13;
+            sub_9E9D70(a1, v11);
+            LOBYTE(v114) = 11;
+            sub_9E69A0(v70);
+            data = v111.data;
+            goto LABEL_54;
+          }
+LABEL_39:
+          data = v111.data;
+          goto LABEL_54;
+        }
+        if ( !NoJustAStringThing((int *)&v111, "gift") || (_UNKNOWN *)sub_1071530("body") == &maybeSeshatKeyOrosmeting )
+          goto LABEL_39;
+        v96 &= 0xFFFFFE00;
+        v97 = 0;
+        LOBYTE(v114) = 15;
+        sub_1071380("body", v12);
+        v13 = sub_1070AC0(v61);
+        LOBYTE(v114) = 16;
+        v14 = sub_1072BD0(v77, v13, v95, 1);
+        LOBYTE(v114) = 15;
+        std::string::destructor((int)v61);
+        if ( v14 != 0 && (_UNKNOWN *)sub_1071530("gifts") != &maybeSeshatKeyOrosmeting )
+        {
+          v105 = 0;
+          v16 = sub_1071380("gifts", v15);
+          sub_1070510(v16);
+          LOBYTE(v114) = 17;
+          v112 = 0;
+          v18 = (_DWORD *)sub_1071380("message", v17);
+          sub_9EB460(*v18);
+          LOBYTE(v114) = 18;
+          v19 = 0;
+          if ( sub_105FBC0(v104) != 0 )
+          {
+            while ( 1 )
+            {
+              v94 = 0;
+              v20 = sub_10710C0(v19);
+              sub_1070510(v20);
+              LOBYTE(v114) = 19;
+              if ( (_UNKNOWN *)sub_1071530(&stru_12753F8._Mypair._Myval2._Bx._Alias[8]) != &maybeSeshatKeyOrosmeting
+                && (_UNKNOWN *)sub_1071530("value") != &maybeSeshatKeyOrosmeting )
+              {
+                break;
+              }
+LABEL_33:
+              ++v19;
+              LOBYTE(v114) = 18;
+              sub_10706B0(v93);
+              if ( v19 >= sub_105FBC0(v104) )
+                goto LABEL_34;
+            }
+            v110 = 0;
+            v22 = (_DWORD *)sub_1071380(&stru_12753F8._Mypair._Myval2._Bx._Alias[8], v21);
+            sub_9EB460(*v22);
+            LOBYTE(v114) = 20;
+            v24 = (const char **)sub_1071380("value", v23);
+            v113 = atoi(*v24);
+            if ( NoJustAStringThing(&v110, "credits") )
+            {
+              v74 = 0;
+              v75 = 0;
+              v25 = (int *)sub_C976E0(&v113, a2, &v112, &v74);
+              LOBYTE(v114) = 21;
+              sub_9E9D70(a1, v25);
+              LOBYTE(v114) = 20;
+              sub_9E69A0(v71);
+LABEL_30:
+              if ( v110 != 0 )
+              {
+                v31 = *(_DWORD **)(v110 + 28);
+                if ( v31 != nullptr )
+                  --*v31;
+              }
+              goto LABEL_33;
+            }
+            if ( NoJustAStringThing(&v110, &stru_127C40C._Mypair._Myval2._Bx._Buf[8]) )
+            {
+              v75 = 0;
+              v74 = 0;
+              v26 = sub_C97800(v67, &v74, &v113, (int)a2, (int)&v112, &v75);
+              LOBYTE(v114) = 22;
+              sub_9E9D70(a1, v26);
+              v27 = v67;
+            }
+            else
+            {
+              if ( NoJustAStringThing(&v110, (const char *)&stru_1262510) )
+              {
+                v75 = 0;
+                v74 = 1;
+                v28 = (int *)sub_C976E0(&v113, a2, &v112, &v75);
+                LOBYTE(v114) = 23;
+                sub_9E9D70(a1, v28);
+                LOBYTE(v114) = 20;
+                sub_9E69A0(v65);
+                goto LABEL_30;
+              }
+              if ( NoJustAStringThing(&v110, "reset_xp") )
+              {
+                v75 = 0;
+                v74 = 1;
+                v29 = sub_C97800(v63, &v74, &v113, (int)a2, (int)&v112, &v75);
+                LOBYTE(v114) = 24;
+                sub_9E9D70(a1, v29);
+                v27 = v63;
+              }
+              else
+              {
+                if ( !NoJustAStringThing(&v110, "reset_profile") )
+                  goto LABEL_30;
+                v75 = 0;
+                v74 = 2;
+                v30 = sub_C97800(v62, &v74, &v113, (int)a2, (int)&v112, &v75);
+                LOBYTE(v114) = 25;
+                sub_9E9D70(a1, v30);
+                v27 = v62;
+              }
+            }
+            LOBYTE(v114) = 20;
+            sub_9E69A0(v27);
+            goto LABEL_30;
+          }
+LABEL_34:
+          if ( v112 != 0 )
+          {
+            v32 = *(_DWORD **)(v112 + 28);
+            if ( v32 != nullptr )
+              --*v32;
+          }
+          LOBYTE(v114) = 15;
+          sub_10706B0(v104);
+        }
+        LOBYTE(v114) = 11;
+        sub_10706B0(v95);
+        goto LABEL_39;
+      }
+      if ( (_UNKNOWN *)sub_1071530("status") != &maybeSeshatKeyOrosmeting
+        && (_UNKNOWN *)sub_1071530("message") != &maybeSeshatKeyOrosmeting )
+      {
+        sub_1071380("message", v33);
+        if ( (_UNKNOWN *)sub_1071530("content") != &maybeSeshatKeyOrosmeting
+          && (_UNKNOWN *)sub_1071530("message") != &maybeSeshatKeyOrosmeting
+          && (_UNKNOWN *)sub_1071530(&stru_127C458._Mypair._Myval2._Bx._Alias[8]) != &maybeSeshatKeyOrosmeting )
+        {
+          v113 = 0;
+          sub_1071380("message", v34);
+          v36 = (_DWORD *)sub_1071380("content", v35);
+          sub_9EB460(*v36);
+          LOBYTE(v114) = 26;
+          v111.data = nullptr;
+          sub_1071380("message", v37);
+          v39 = (_DWORD *)sub_1071380(&stru_127C458, v38);
+          sub_9EB460(*v39);
+          LOBYTE(v114) = 27;
+          v40 = 0;
+          v41 = 0;
+          v112 = 0;
+          v43 = sub_1071380(&stru_127C458._Mypair._Myval2._Bx._Alias[8], v42);
+          if ( sub_105FBC0(v43) != 0 )
+          {
+            do
+            {
+              v105 = 0;
+              sub_1071380(&stru_127C458._Mypair._Myval2._Bx._Alias[8], v44);
+              v45 = sub_10710C0(v41);
+              sub_1070510(v45);
+              LOBYTE(v114) = 28;
+              if ( (_UNKNOWN *)sub_1071530(&stru_127C40C) != &maybeSeshatKeyOrosmeting )
+              {
+                v47 = sub_1071380(&stru_127C40C, v46);
+                v40 += sub_105FA40(v47);
+              }
+              ++v41;
+              LOBYTE(v114) = 27;
+              sub_10706B0(v104);
+              v49 = sub_1071380(&stru_127C458._Mypair._Myval2._Bx._Alias[8], v48);
+            }
+            while ( v41 < sub_105FBC0(v49) );
+            v112 = v40;
+          }
+          v75 = 0;
+          v74 = 0;
+          v50 = (int *)sub_C97920(&v112, a2, &v111, &v113, &v75);
+          LOBYTE(v114) = 29;
+          sub_9E9D70(a1, v50);
+          LOBYTE(v114) = 27;
+          sub_9E69A0(v68);
+          if ( v111.data != nullptr )
+          {
+            v51 = v111.data->refCount;
+            if ( v51 != nullptr )
+              --*v51;
+          }
+          data = (GameStringData *)v113;
+          goto LABEL_54;
+        }
+      }
+    }
+LABEL_57:
+    sub_9EBDA0(v77);
+    LOBYTE(v114) = 2;
+    sub_10706B0(v107);
+    v6 = v73;
+    goto LABEL_66;
+  }
+  v75 = a2[6];
+  v53 = (int *)sub_C97480(&v75);
+  LOBYTE(v114) = 3;
+  v54 = *v53;
+  v55 = v53[1];
+  v53[1] = 0;
+  *v53 = 0;
+  *a1 = v54;
+  v56 = (_DWORD *)a1[1];
+  a1[1] = v55;
+  if ( v56 != nullptr )
+  {
+    v57 = v56[1]-- == 1;
+    if ( v57 )
+    {
+      (*(void (__thiscall **)(_DWORD *))(*v56 + 4))(v56);
+      v57 = v56[2]-- == 1;
+      if ( v57 )
+        (*(void (__thiscall **)(_DWORD *))(*v56 + 8))(v56);
+    }
+  }
+  LOBYTE(v114) = 2;
+  v58 = v64;
+  if ( v64 != nullptr )
+  {
+    v57 = v64[1]-- == 1;
+    if ( v57 )
+    {
+      (*(void (__thiscall **)(_DWORD *))(*v58 + 4))(v58);
+      v57 = v58[2]-- == 1;
+      if ( v57 )
+        (*(void (__thiscall **)(_DWORD *))(*v58 + 8))(v58);
+    }
+  }
+LABEL_66:
+  if ( *a1 != 0 )
+  {
+    *(_DWORD *)(*a1 + 12) = a2[4];
+    *(_DWORD *)(*a1 + 16) = a2[6];
+    v6 = (*(int (__thiscall **)(_DWORD, void ***))(*(_DWORD *)*a1 + 4))(*a1, &v98);
+  }
+  if ( v6 == 0 )
+  {
+    *a1 = 0;
+    v59 = (_DWORD *)a1[1];
+    a1[1] = 0;
+    if ( v59 != nullptr )
+    {
+      v57 = v59[1]-- == 1;
+      if ( v57 )
+      {
+        (*(void (__thiscall **)(_DWORD *))(*v59 + 4))(v59);
+        v57 = v59[2]-- == 1;
+        if ( v57 )
+          (*(void (__thiscall **)(_DWORD *))(*v59 + 8))(v59);
+      }
+    }
+  }
+  LOBYTE(v114) = 0;
+  v98 = &neuron::IMarshaler::`vftable';
+  if ( a3 != nullptr )
+  {
+    v57 = a3[1]-- == 1;
+    if ( v57 )
+    {
+      (*(void (__thiscall **)(_DWORD *))(*a3 + 4))(a3);
+      v57 = a3[2]-- == 1;
+      if ( v57 )
+        (*(void (__thiscall **)(_DWORD *))(*a3 + 8))(a3);
+    }
+  }
+  return a1;
+}
+
+====================================================================================================
+FUNC sub_CDE5E0 0xcde5e0..0xcde73a
+void __thiscall sub_CDE5E0(int this, int a2, char a3)
+{
+  int v4; // edx
+  __int64 v5; // rax
+  int v6; // ecx
+  int v7[10]; // [esp+Ch] [ebp-28h] BYREF
+
+  if ( byte_137ABA6 == 0 && (a3 != 0 || sub_9EC9A0(*(_DWORD *)(this + 76)) > 1800000) )
+  {
+    sub_9ECA80(*(_QWORD **)(this + 76), 0);
+    if ( *(_BYTE *)(this + 28) == 0
+      && (unsigned __int8)sub_B75A90(*(_DWORD *)(this + 24)) == 0
+      && *(_BYTE *)(this + 36) == 0
+      && (unsigned __int8)sub_CDDA60(this) != 0 )
+    {
+      v4 = dword_13C3D0C;
+      *(_WORD *)(this + 28) = 1;
+      *(_BYTE *)(v4 + 92) = 0;
+      if ( (unsigned __int8)sub_CE6A50(v4) != 0 )
+      {
+        v6 = *(_DWORD *)(*(_DWORD *)(this + 20) + 84);
+        if ( v6 != 0 )
+        {
+          if ( (unsigned int)(*(_DWORD *)(v6 + 100) - 3) > 3 )
+          {
+            *(_DWORD *)(*(_DWORD *)(HIDWORD(v5) + 12) + 76) = 16;
+          }
+          else
+          {
+            v5 = sub_10E1470();
+            *(_DWORD *)(*(_DWORD *)(HIDWORD(v5) + 12) + 76) = v5;
+          }
+          sub_CE5D80(HIDWORD(v5));
+        }
+      }
+      else
+      {
+        *(_BYTE *)(this + 28) = 0;
+        std_string_ctor_cstr(v7, "OnLoginSuccess: CloudSaveGameMgr is nor ready");
+        v7[9] = 0;
+        sub_9EC3D0((int)v7);
+        std::string::destructor((int)v7);
+      }
+    }
+  }
+}
+
+====================================================================================================
+FUNC CloudSaveGameMgr_SaveToCloud 0xce57a0..0xce5b49
+void __thiscall CloudSaveGameMgr_SaveToCloud(CloudSaveGameMgr *this, int a2, char a3)
+{
+  int dword50; // eax
+  int v5; // ecx
+  JetStream *v6; // ecx
+  int v7; // eax
+  _DWORD *v8; // ecx
+  int v9; // ebx
+  int v10; // edi
+  _DWORD *v11; // eax
+  int v12; // esi
+  char *v13; // eax
+  int v14; // eax
+  int v15; // eax
+  std::_String_val<std::_Simple_types<char>>::pointer Ptr; // esi
+  int useCount; // [esp+1Ch] [ebp-12Ch]
+  _BYTE v19[172]; // [esp+20h] [ebp-128h] BYREF
+  int v20; // [esp+CCh] [ebp-7Ch]
+  JetStream v21; // [esp+D0h] [ebp-78h] BYREF
+  std::string v22; // [esp+100h] [ebp-48h] BYREF
+  int v23; // [esp+118h] [ebp-30h] BYREF
+  std::string Block; // [esp+11Ch] [ebp-2Ch] BYREF
+  char ArgList[4]; // [esp+134h] [ebp-14h]
+  int v26; // [esp+144h] [ebp-4h]
+
+  v23 = -1;
+  memset(&Block, 255, 20);
+  LOWORD(Block._Mypair._Myval2._Myres) = 0;
+  sub_B7BB20(&v23);
+  if ( (a3 != 0
+     || (unsigned __int8)sub_CE5180(&this->gap5D[3]) == 0
+     && *(_BYTE *)(dword_13C3D20 + 153) == 0
+     && *(_DWORD *)(*(_DWORD *)(dword_13C3D20 + 72) + 416) != 7)
+    && this->byte5C != 0 )
+  {
+    dword50 = this->dword50;
+    if ( dword50 == 1 || dword50 == 5 || dword50 == 11 )
+    {
+      *(_DWORD *)(*(_DWORD *)(dword_13C3D0C + 12) + 76) = 16;
+      this->dword54 = this->dword50;
+      std_string_ctor_cstr(&Block, stru_127F2B8._Mypair._Myval2._Bx._Buf);
+      v26 = 0;
+      if ( sub_10D9B50(&Block) != 0 )
+      {
+        this->dword50 = 11;
+      }
+      else
+      {
+        sub_CA60C0(*(_DWORD *)dword_13CBE5C);
+        std_string_ctor_cstr(&v22, "CloudSaveGameMgr: Save Started");
+        LOBYTE(v26) = 1;
+        sub_9EC3D0((int)&v22);
+        LOBYTE(v26) = 0;
+        std::string::destructor((int)&v22);
+        useCount = 0;
+        if ( this->pdwordD0 != nullptr )
+        {
+          sub_A1F0F0(v5);
+          sub_D97050(v19);
+          LOBYTE(v26) = 2;
+          (*(void (__thiscall **)(_DWORD *, _BYTE *))(*this->pdwordD0 + 8))(this->pdwordD0, v19);
+          v21.data = nullptr;
+          sub_E022D0(&v21);
+          LOBYTE(v26) = 3;
+          ProfileDocument_SaveToStream((PlayerProfile *)v19, v6);
+          useCount = v21.useCount;
+          sub_10D9C90((int)v21.data, v21.useCount);
+          LOBYTE(v26) = 2;
+          jet::stream::IStreamThing(&v21);
+          LOBYTE(v26) = 0;
+          sub_D97140(v19);
+        }
+        v7 = dword_13C3C9C;
+        this->dword50 = 9;
+        if ( *(_BYTE *)(v7 + 984) != 0 )
+        {
+          *(_DWORD *)ArgList = 0;
+          v8 = *(_DWORD **)(dword_13C3C98 + 20);
+          v20 = 0;
+          v9 = v8[22];
+          v10 = v8[12];
+          *(_DWORD *)ArgList = __ROL4__(v8[89] ^ 0xBAADF00D, 14);
+          v11 = (_DWORD *)sub_B7F4C0(&v21.bufferCapacityEnd);
+          v12 = (v11[1] - *v11) >> 2;
+          DynamicArray_Free((DynamicArray *)&v21.bufferCapacityEnd);
+          v13 = FormatString(
+                  "credits_%d_stars_%d_cars_%d_achievements_%d_size_%d",
+                  *(_DWORD *)ArgList,
+                  __ROL4__(v9 ^ 0xBAADF00D, 14),
+                  v10,
+                  v12,
+                  useCount);
+          std_string_ctor_cstr(&v22, v13);
+          LOBYTE(v26) = 4;
+          if ( *(_DWORD *)(a2 + 16) != 0 )
+          {
+            v14 = sub_B75340(a2);
+            LOBYTE(v26) = 5;
+            sub_9FF9B0(v14, 0, -1);
+            LOBYTE(v26) = 4;
+            std::string::destructor((int)&v21.useCount);
+          }
+          v15 = sub_10DA110(&v22, 1, sub_CE63D0, this);
+          if ( v15 != 0 )
+          {
+            memset(&v21.bufferCapacityEnd, 0, 12);
+            LOBYTE(v26) = 6;
+            sub_CE63D0(2, &v21.bufferCapacityEnd, v15, this);
+            DynamicArray_Free((DynamicArray *)&v21.bufferCapacityEnd);
+          }
+          else
+          {
+            sub_CE6A70(this);
+          }
+          std::string::destructor((int)&v22);
+          this->dword4 = 0;
+        }
+        else
+        {
+          this->dword50 = this->dword54;
+          std_string_ctor_cstr(&v22, thatonestringthing);
+          LOBYTE(v26) = 7;
+          sub_10DA110(&v22, 0, 0, 0);
+          std::string::destructor((int)&v22);
+          this->byte7C = 1;
+          this->dword4 = 0;
+        }
+      }
+      v26 = -1;
+      if ( Block._Mypair._Myval2._Myres >= 0x10 )
+      {
+        Ptr = Block._Mypair._Myval2._Bx._Ptr;
+        if ( Block._Mypair._Myval2._Bx._Ptr != nullptr )
+        {
+          if ( g_MemoryTrackingEnabled != 0 )
+            MemoryManager_UnregisterAllocation(Block._Mypair._Myval2._Bx._Ptr);
+          free(Ptr);
+        }
+      }
+    }
+  }
+}
+
+====================================================================================================
+FUNC sub_CE5B50 0xce5b50..0xce5d7a
+char __thiscall sub_CE5B50(_DWORD *this)
+{
+  char v2; // bl
+  int v3; // eax
+  int v4; // edx
+  int v5; // eax
+  int v6; // ecx
+  unsigned int v7; // eax
+  void *v8; // edi
+  int v9; // ecx
+  int (__thiscall *v10)(int, _DWORD *); // eax
+  int v11; // ecx
+  void *Block[5]; // [esp+10h] [ebp-DCh] BYREF
+  unsigned int v14; // [esp+24h] [ebp-C8h]
+  int v15; // [esp+28h] [ebp-C4h]
+  _DWORD v16[43]; // [esp+2Ch] [ebp-C0h] BYREF
+  int v17; // [esp+E8h] [ebp-4h]
+
+  v2 = 0;
+  if ( *(this + 52) != 0 )
+  {
+    v3 = *(this + 53);
+    v15 = 0;
+    if ( __ROL4__(*(_DWORD *)(v3 + 436) ^ 0xBAADF00D, 14) == 0 )
+    {
+      v15 = 0;
+      v4 = sub_B83BE0();
+      v5 = *(this + 53);
+      v15 = 0;
+      v6 = *(_DWORD *)(v5 + 476);
+      v7 = *(_DWORD *)(v5 + 396) ^ 0xBAADF00D;
+      v15 = 0;
+      sub_B80440(__ROL4__(v7, 14), v4, __ROL4__(v6 ^ 0xBAADF00D, 14));
+    }
+    v16[0] = 0;
+    v16[1] = 0;
+    v16[6] = 0;
+    memset(&v16[9], 0, 12);
+    v16[27] = 0;
+    v16[30] = 0;
+    v16[31] = 0;
+    v16[40] = 0;
+    sub_D97050(v16);
+    v17 = 0;
+    sub_B7D070(v16);
+    std_string_ctor_cstr(Block, "CloudSaveGameMgr: ApplyCloudSaveToGame");
+    LOBYTE(v17) = 1;
+    sub_9EC3D0((int)Block);
+    LOBYTE(v17) = 0;
+    if ( v14 >= 0x10 )
+    {
+      v8 = Block[0];
+      if ( Block[0] != nullptr )
+      {
+        if ( g_MemoryTrackingEnabled != 0 )
+          MemoryManager_UnregisterAllocation(Block[0]);
+        free(v8);
+      }
+    }
+    v9 = *(this + 52);
+    v10 = *(int (__thiscall **)(int, _DWORD *))(*(_DWORD *)v9 + 4);
+    v14 = 15;
+    Block[4] = nullptr;
+    LOBYTE(Block[0]) = 0;
+    v2 = v10(v9, v16);
+    v17 = -1;
+    sub_D97140(v16);
+  }
+  v11 = *(_DWORD *)(dword_13C3C98 + 20);
+  if ( *(_BYTE *)(v11 + 780) != 0 )
+  {
+    *(_BYTE *)(v11 + 780) = 0;
+    sub_B80710(1);
+  }
+  return v2;
+}
+
+====================================================================================================
+FUNC sub_CE5DB0 0xce5db0..0xce5f6d
+void __thiscall sub_CE5DB0(int this, std::string *a2)
+{
+  std::string *v3; // ecx
+  int v4; // eax
+  int v5; // eax
+  _DWORD *v6; // esi
+  _DWORD *v7; // edi
+  int v8; // eax
+  int v9; // edi
+  void *v10; // esi
+  int v11; // ecx
+  size_t v12; // [esp+0h] [ebp-54h]
+  int v13[6]; // [esp+14h] [ebp-40h] BYREF
+  void *Block[5]; // [esp+2Ch] [ebp-28h] BYREF
+  unsigned int v15; // [esp+40h] [ebp-14h]
+  int v16; // [esp+50h] [ebp-4h]
+
+  v3 = (std::string *)(this + 48);
+  if ( v3 != a2 )
+    std::string::assign_substr(v3, a2, nullptr, 0xFFFFFFFF, v12);
+  v4 = *(_DWORD *)(this + 80) - 1;
+  *(_BYTE *)(this + 160) = 1;
+  switch ( v4 )
+  {
+    case 0:
+      if ( *(_BYTE *)(dword_13C3C9C + 984) != 0 )
+      {
+        *(_DWORD *)(this + 152) = 0;
+        sub_CE6030(this);
+      }
+      return;
+    case 4:
+    case 6:
+      v5 = *(_DWORD *)(this + 40);
+      if ( v5 != 0 )
+      {
+        if ( v5 != 1 )
+        {
+          *(_DWORD *)(this + 80) = 11;
+LABEL_21:
+          *(_DWORD *)(this + 44) = 5;
+        }
+      }
+      else
+      {
+        v6 = *(_DWORD **)(this + 28);
+        v7 = *(_DWORD **)(this + 32);
+        if ( v6 == v7 )
+        {
+LABEL_10:
+          *(_DWORD *)(this + 44) = 3;
+          goto LABEL_22;
+        }
+        while ( (unsigned __int8)sub_AC96F0(*(_DWORD *)(*v6 + 48) - 24) == 0 )
+        {
+          if ( ++v6 == v7 )
+            goto LABEL_10;
+        }
+        std_string_ctor_cstr(Block, stru_127F2B8._Mypair._Myval2._Bx._Buf);
+        v16 = 0;
+        v8 = sub_10D84E0(Block, *v6, 1, sub_CE63D0, this);
+        v16 = -1;
+        v9 = v8;
+        if ( v15 >= 0x10 )
+        {
+          v10 = Block[0];
+          if ( Block[0] != nullptr )
+          {
+            if ( g_MemoryTrackingEnabled != 0 )
+              MemoryManager_UnregisterAllocation(Block[0]);
+            free(v10);
+          }
+        }
+        v15 = 15;
+        Block[4] = nullptr;
+        LOBYTE(Block[0]) = 0;
+        if ( v9 != 0 )
+        {
+          *(_DWORD *)(this + 80) = 11;
+        }
+        else
+        {
+          v11 = *(_DWORD *)dword_13CBE5C;
+          ++*(_DWORD *)(this + 152);
+          *(_DWORD *)(this + 80) = 6;
+          sub_CA6070(v11);
+          std_string_ctor_cstr(v13, "CloudSaveGameMgr: Load Started");
+          v16 = 1;
+          sub_9EC3D0((int)v13);
+          std::string::destructor((int)v13);
+        }
+      }
+LABEL_22:
+      *(_BYTE *)(this + 160) = 0;
+      return;
+    case 10:
+      goto LABEL_21;
+    default:
+      return;
+  }
+}
+
+====================================================================================================
+FUNC sub_CE63D0 0xce63d0..0xce66f5
+void __cdecl sub_CE63D0(int a1, int a2, int a3, int a4)
+{
+  int v4; // eax
+  int v5[6]; // [esp+Ch] [ebp-70h] BYREF
+  int v6[6]; // [esp+24h] [ebp-58h] BYREF
+  int v7[6]; // [esp+3Ch] [ebp-40h] BYREF
+  int v8[7]; // [esp+54h] [ebp-28h] BYREF
+  int v9; // [esp+78h] [ebp-4h]
+
+  switch ( a1 )
+  {
+    case 1:
+      if ( a3 != 0 )
+      {
+        if ( a3 == 404 )
+        {
+          *(_DWORD *)(a4 + 40) = 2;
+        }
+        else
+        {
+          if ( *(int *)(a4 + 152) < 2 )
+          {
+            *(_BYTE *)(a4 + 189) = 1;
+            *(_DWORD *)(a4 + 80) = 4;
+            *(_BYTE *)(a4 + 72) = 0;
+            *(_DWORD *)(a4 + 76) = 0;
+            return;
+          }
+          *(_DWORD *)(a4 + 40) = 5;
+        }
+        *(_DWORD *)(a4 + 80) = 11;
+      }
+      else
+      {
+        sub_CE6370(a4);
+        sub_9F74F0(a2);
+        *(_DWORD *)(a4 + 40) = 0;
+        *(_DWORD *)(a4 + 80) = 5;
+      }
+      *(_DWORD *)(a4 + 152) = 0;
+      *(_BYTE *)(a4 + 72) = 0;
+      *(_DWORD *)(a4 + 76) = 0;
+      break;
+    case 2:
+      if ( a3 != 0 )
+      {
+        Telemetry_EndRaceStateEvent((Telemetry *)(*(_DWORD *)dword_13CBE5C + 888), 0xBB8u);
+        std_string_ctor_cstr(v6, "CloudSaveGameMgr: Save Interupted");
+        v9 = 1;
+        sub_9EC3D0((int)v6);
+        std::string::destructor((int)v6);
+      }
+      else
+      {
+        Telemetry_EndRaceStateEvent((Telemetry *)(*(_DWORD *)dword_13CBE5C + 888), 0);
+        std_string_ctor_cstr(v5, "CloudSaveGameMgr: Save Completed");
+        v9 = 0;
+        sub_9EC3D0((int)v5);
+        std::string::destructor((int)v5);
+      }
+      *(_DWORD *)(a4 + 80) = *(_DWORD *)(a4 + 84);
+      break;
+    case 3:
+    case 4:
+    case 6:
+      Telemetry_EndRaceStateEvent((Telemetry *)(*(_DWORD *)dword_13CBE5C + 832), a3 != 0 ? 0xBB8 : 0);
+      if ( a3 != 0 )
+      {
+        if ( *(int *)(a4 + 152) >= 2 )
+        {
+          std_string_ctor_cstr(v8, "CloudSaveGameMgr: Load Interrupted");
+          v9 = 3;
+          sub_9EC3D0((int)v8);
+          std::string::destructor((int)v8);
+          *(_DWORD *)(a4 + 44) = 5;
+          *(_DWORD *)(a4 + 152) = 0;
+          *(_DWORD *)(a4 + 80) = 11;
+        }
+        else
+        {
+          *(_BYTE *)(a4 + 160) = 1;
+          *(_DWORD *)(a4 + 80) = 7;
+        }
+      }
+      else
+      {
+        std_string_ctor_cstr(v7, "CloudSaveGameMgr: Load Completed");
+        v9 = 2;
+        sub_9EC3D0((int)v7);
+        v9 = -1;
+        std::string::destructor((int)v7);
+        sub_CE60D0(a4);
+        *(_DWORD *)(a4 + 152) = 0;
+        *(_DWORD *)(a4 + 80) = 5;
+        *(_DWORD *)(a4 + 44) = 0;
+      }
+      break;
+    case 5:
+      if ( a3 != 0 )
+      {
+        if ( *(int *)(a4 + 152) >= 2 )
+        {
+          *(_DWORD *)(a4 + 44) = 5;
+          *(_DWORD *)(a4 + 152) = 0;
+          *(_DWORD *)(a4 + 80) = 11;
+        }
+        else
+        {
+          *(_BYTE *)(a4 + 188) = 1;
+          *(_DWORD *)(a4 + 80) = 8;
+        }
+      }
+      else
+      {
+        sub_CE6180(a4, a4 + 164);
+        v4 = *(_DWORD *)(a4 + 84);
+        *(_DWORD *)(a4 + 152) = 0;
+        *(_DWORD *)(a4 + 80) = v4;
+        *(_DWORD *)(a4 + 44) = 0;
+      }
+      break;
+    default:
+      return;
+  }
+}
+
+====================================================================================================
+FUNC sub_10D6070 0x10d6070..0x10d6fc0
+int __thiscall sub_10D6070(unsigned int *this, _DWORD *a2)
+{
+  int v2; // esi
+  _DWORD *v3; // ecx
+  void (__cdecl *v4)(void *); // ebx
+  int v5; // edx
+  int v6; // eax
+  int v7; // eax
+  int v8; // edi
+  int v9; // ecx
+  int v10; // eax
+  int v11; // eax
+  int v12; // esi
+  int v13; // eax
+  size_t v14; // ecx
+  _DWORD *v15; // esi
+  int v16; // ecx
+  int v17; // ecx
+  int v18; // ecx
+  int v19; // ecx
+  int v20; // ecx
+  int v21; // ecx
+  std::string *Ptr; // esi
+  void *v23; // esi
+  void *v24; // esi
+  int v25; // ecx
+  _DWORD *v26; // esi
+  void *v27; // eax
+  _BYTE *v28; // eax
+  int *v29; // ecx
+  _DWORD *v30; // eax
+  int v31; // ecx
+  void **v32; // eax
+  void *v33; // edi
+  void *v34; // edi
+  unsigned int v35; // ebx
+  _DWORD *v36; // edi
+  unsigned int v37; // eax
+  _DWORD *v38; // eax
+  int v39; // eax
+  int *v40; // ebx
+  int *v41; // eax
+  int v42; // ecx
+  int v43; // edx
+  int *v44; // eax
+  int v45; // eax
+  _DWORD *v46; // eax
+  int v47; // ecx
+  _DWORD *v48; // eax
+  int v49; // ecx
+  void **v50; // ebx
+  void *v51; // esi
+  void *v52; // esi
+  int v53; // eax
+  void *v54; // edi
+  _DWORD *v55; // esi
+  int v56; // ecx
+  int v57; // ecx
+  _DWORD *v58; // esi
+  int v59; // edx
+  int v60; // ecx
+  _DWORD *v61; // esi
+  int v62; // edx
+  int v63; // ecx
+  void **v64; // edx
+  int v65; // ecx
+  int v66; // ecx
+  std::string *v67; // eax
+  int v68; // ecx
+  void *v69; // esi
+  void *v70; // esi
+  void *v71; // esi
+  void *v72; // esi
+  _DWORD *v73; // edi
+  int v74; // eax
+  int v75; // edi
+  int v76; // eax
+  void *v77; // edi
+  int v78; // eax
+  void *v79; // edi
+  std::_String_val<std::_Simple_types<char>>::pointer v80; // edi
+  void *v81; // edi
+  std::_String_val<std::_Simple_types<char>>::pointer v82; // edi
+  void *v83; // edi
+  int v85; // [esp-4h] [ebp-228h]
+  size_t v86; // [esp+0h] [ebp-224h]
+  size_t v87; // [esp+0h] [ebp-224h]
+  size_t v88; // [esp+0h] [ebp-224h]
+  _BYTE v89[16]; // [esp+10h] [ebp-214h] BYREF
+  _BYTE v90[16]; // [esp+20h] [ebp-204h] BYREF
+  _BYTE v91[16]; // [esp+30h] [ebp-1F4h] BYREF
+  _BYTE v92[16]; // [esp+40h] [ebp-1E4h] BYREF
+  _BYTE v93[20]; // [esp+50h] [ebp-1D4h] BYREF
+  char v94[4]; // [esp+64h] [ebp-1C0h] BYREF
+  _BYTE v95[8]; // [esp+68h] [ebp-1BCh] BYREF
+  int v96; // [esp+70h] [ebp-1B4h]
+  int v97; // [esp+74h] [ebp-1B0h]
+  _DWORD v98[2]; // [esp+78h] [ebp-1ACh] BYREF
+  unsigned int v99; // [esp+80h] [ebp-1A4h]
+  int v100; // [esp+84h] [ebp-1A0h]
+  _DWORD v101[2]; // [esp+88h] [ebp-19Ch] BYREF
+  unsigned int v102; // [esp+90h] [ebp-194h]
+  int v103; // [esp+94h] [ebp-190h]
+  _DWORD v104[2]; // [esp+98h] [ebp-18Ch] BYREF
+  _DWORD v105[2]; // [esp+A0h] [ebp-184h] BYREF
+  unsigned int v106; // [esp+A8h] [ebp-17Ch]
+  int v107; // [esp+ACh] [ebp-178h]
+  _DWORD v108[2]; // [esp+B0h] [ebp-174h] BYREF
+  unsigned int v109; // [esp+B8h] [ebp-16Ch]
+  int v110; // [esp+BCh] [ebp-168h]
+  int v111; // [esp+C0h] [ebp-164h] BYREF
+  int v112; // [esp+C4h] [ebp-160h] BYREF
+  int *v113; // [esp+C8h] [ebp-15Ch] BYREF
+  int v114; // [esp+CCh] [ebp-158h] BYREF
+  unsigned int v115; // [esp+D0h] [ebp-154h]
+  unsigned int v116; // [esp+D4h] [ebp-150h]
+  unsigned int v117; // [esp+D8h] [ebp-14Ch]
+  unsigned int v118; // [esp+DCh] [ebp-148h]
+  int v119; // [esp+E0h] [ebp-144h]
+  unsigned int v120; // [esp+E4h] [ebp-140h]
+  int v121; // [esp+E8h] [ebp-13Ch]
+  unsigned int *v122; // [esp+ECh] [ebp-138h]
+  int v123; // [esp+F0h] [ebp-134h]
+  unsigned int v124; // [esp+F4h] [ebp-130h]
+  int *v125; // [esp+F8h] [ebp-12Ch] BYREF
+  _DWORD *v126; // [esp+FCh] [ebp-128h]
+  char v127[16]; // [esp+100h] [ebp-124h] BYREF
+  void *v128; // [esp+110h] [ebp-114h]
+  int v129; // [esp+120h] [ebp-104h]
+  unsigned int v130; // [esp+124h] [ebp-100h]
+  char v131[16]; // [esp+128h] [ebp-FCh] BYREF
+  void *v132[5]; // [esp+138h] [ebp-ECh] BYREF
+  unsigned int v133; // [esp+14Ch] [ebp-D8h]
+  _BYTE v134[8]; // [esp+150h] [ebp-D4h] BYREF
+  int v135; // [esp+158h] [ebp-CCh]
+  int v136; // [esp+15Ch] [ebp-C8h]
+  void *v137[4]; // [esp+160h] [ebp-C4h] BYREF
+  int v138; // [esp+170h] [ebp-B4h]
+  unsigned int v139; // [esp+174h] [ebp-B0h]
+  _BYTE v140[8]; // [esp+178h] [ebp-ACh] BYREF
+  int v141; // [esp+180h] [ebp-A4h]
+  int v142; // [esp+184h] [ebp-A0h]
+  std::string v143; // [esp+188h] [ebp-9Ch] BYREF
+  void *v144; // [esp+1A0h] [ebp-84h] BYREF
+  int v145; // [esp+1A4h] [ebp-80h]
+  int v146; // [esp+1A8h] [ebp-7Ch]
+  void *v147[4]; // [esp+1ACh] [ebp-78h] BYREF
+  int v148; // [esp+1BCh] [ebp-68h]
+  unsigned int v149; // [esp+1C0h] [ebp-64h]
+  void *v150; // [esp+1C4h] [ebp-60h] BYREF
+  int v151; // [esp+1C8h] [ebp-5Ch]
+  int v152; // [esp+1CCh] [ebp-58h]
+  _DWORD v153[2]; // [esp+1D0h] [ebp-54h] BYREF
+  int v154; // [esp+1D8h] [ebp-4Ch]
+  int v155; // [esp+1DCh] [ebp-48h]
+  void *Block[4]; // [esp+1E0h] [ebp-44h] BYREF
+  int v157; // [esp+1F0h] [ebp-34h]
+  unsigned int v158; // [esp+1F4h] [ebp-30h]
+  char Buffer[4]; // [esp+1F8h] [ebp-2Ch] BYREF
+  char v160[20]; // [esp+1FCh] [ebp-28h] BYREF
+  int v161; // [esp+220h] [ebp-4h]
+
+  v122 = this;
+  v2 = 0;
+  v126 = a2;
+  v150 = nullptr;
+  v152 = 0;
+  v161 = 0;
+  v151 = 0;
+  sub_A17A70(&v150, this + 19);
+  v3 = v150;
+  v4 = free;
+  v5 = 0;
+  v119 = 0;
+  if ( v151 - (int)v150 >= 0 && ((v151 - (_DWORD)v150) & 0xFFFFFFFC) != 0 )
+  {
+    v117 = v106;
+    v115 = v109;
+    v118 = v99;
+    v120 = v102;
+    while ( 1 )
+    {
+      v6 = v3[v5];
+      v141 &= 0xFFFFFE00;
+      v121 = v6;
+      v142 = 0;
+      LOBYTE(v161) = 2;
+      v2 = sub_10D6FE0(v140, v6);
+      v7 = sub_10DAA60(&v112, &v114, v94);
+      v154 &= 0xFFFFFE00;
+      v8 = v7;
+      v155 = 0;
+      LOBYTE(v161) = 4;
+      v143._Mypair._Myval2._Myres = 15;
+      v143._Mypair._Myval2._Mysize = 0;
+      v143._Mypair._Myval2._Bx._Buf[0] = 0;
+      std::string::some_thing(&v143, (std::string *)&stru_12A3848, (const char *)0x18, v86);
+      LOBYTE(v161) = 5;
+      if ( v2 != 0 )
+      {
+        if ( v2 != 404 )
+          goto LABEL_156;
+        v96 &= 0xFFFFFE00;
+        v97 = 0;
+        LOBYTE(v161) = 7;
+        sub_1071380("TOC", v9);
+        sub_10707C0(v95);
+        LOBYTE(v161) = 5;
+        sub_10706B0(v95);
+      }
+      if ( v8 != 0 )
+      {
+        v2 = v8;
+        goto LABEL_156;
+      }
+      v10 = sub_1071380("TOC", v9);
+      sub_10707C0(v10);
+      v11 = sub_105FBC0(v153);
+      v12 = v114;
+      if ( v11 == 0 && v114 <= 0 )
+      {
+        v2 = -126;
+        goto LABEL_156;
+      }
+      if ( (unsigned int)sub_105FBC0(v153) < 5 && v12 != 0 )
+      {
+        v13 = sub_105FBC0(v153);
+        sprintf(Buffer, (const char *const)&stru_1261D58 + 4, v13 + 1);
+        if ( Buffer[0] != 0 )
+          v14 = strlen(Buffer);
+        else
+          v14 = 0;
+        sub_9FCED0(Buffer, v14);
+        v135 &= 0xFFFFFE00;
+        v136 = 0;
+        v15 = v126;
+        LOBYTE(v161) = 19;
+        sub_1070480(v126 + 14);
+        LOBYTE(v161) = 20;
+        sub_1071380("Description", v16);
+        sub_10707C0(v89);
+        LOBYTE(v161) = 19;
+        sub_10706B0(v89);
+        sub_1070480(&v143);
+        LOBYTE(v161) = 21;
+        sub_1071380("SeshatFileKey", v17);
+        sub_10707C0(v93);
+        LOBYTE(v161) = 19;
+        sub_10706B0(v93);
+        sub_B01480(&v143);
+        sprintf(v160, "%ld", *v15);
+        sub_1070420(v160);
+        LOBYTE(v161) = 22;
+        sub_1071380(&stru_128CE64._Mypair._Myval2._Bx._Alias[4], v18);
+        sub_10707C0(v92);
+        LOBYTE(v161) = 19;
+        sub_10706B0(v92);
+        sub_10D5820(v131);
+        v158 = 15;
+        v157 = 0;
+        LOBYTE(Block[0]) = 0;
+        LOBYTE(v161) = 24;
+        sub_1057DB0(Block);
+        sub_1070480(Block);
+        LOBYTE(v161) = 25;
+        sub_1071380("GLUID", v19);
+        sub_10707C0(v90);
+        LOBYTE(v161) = 24;
+        sub_10706B0(v90);
+        sub_1070480(v15 + 24);
+        LOBYTE(v161) = 26;
+        sub_1071380("Version", v20);
+        sub_10707C0(v91);
+        LOBYTE(v161) = 24;
+        sub_10706B0(v91);
+        Ptr = &v143;
+        if ( v143._Mypair._Myval2._Myres >= 0x10 )
+          Ptr = (std::string *)v143._Mypair._Myval2._Bx._Ptr;
+        sub_1071380("TOC", v21);
+        sub_1071380(Ptr, v134);
+        sub_10707C0(v134);
+        LOBYTE(v161) = 23;
+        if ( v158 >= 0x10 )
+        {
+          v23 = Block[0];
+          if ( Block[0] != nullptr )
+          {
+            if ( g_MemoryTrackingEnabled != 0 )
+              MemoryManager_UnregisterAllocation(Block[0]);
+            v4(v23);
+          }
+        }
+        LOBYTE(v161) = 19;
+        v158 = 15;
+        v157 = 0;
+        LOBYTE(Block[0]) = 0;
+        if ( v133 >= 0x10 )
+        {
+          v24 = v132[0];
+          if ( v132[0] != nullptr )
+          {
+            if ( g_MemoryTrackingEnabled != 0 )
+              MemoryManager_UnregisterAllocation(v132[0]);
+            v4(v24);
+          }
+        }
+        v133 = 15;
+        v132[4] = nullptr;
+        LOBYTE(v132[0]) = 0;
+        LOBYTE(v161) = 5;
+        sub_10706B0(v134);
+      }
+      else
+      {
+        v116 = 0;
+        v149 = 15;
+        v148 = 0;
+        LOBYTE(v147[0]) = 0;
+        LOBYTE(v161) = 8;
+        v144 = nullptr;
+        v145 = 0;
+        v146 = 0;
+        sub_1071830(&v144);
+        LOBYTE(v161) = 9;
+        v26 = v144;
+        v27 = *((_DWORD *)v144 + 5) < 0x10u ? v144 : *(void **)v144;
+        v28 = (_BYTE *)sub_1071380(v27, v25);
+        if ( sub_1071530(v28, (int)&stru_128CE64._Mypair._Myval2._Bx._Alias[4]) == (char *)&maybeSeshatKeyOrosmeting )
+        {
+          v123 = 0;
+        }
+        else
+        {
+          if ( v26[5] < 0x10u )
+            v30 = v26;
+          else
+            v30 = (_DWORD *)*v26;
+          sub_1071380(v30, v29);
+          sub_1071380(&stru_128CE64._Mypair._Myval2._Bx._Alias[4], v31);
+          v32 = (void **)sub_1070AC0(v132);
+          v125 = (int *)v32;
+          if ( v147 != v32 )
+          {
+            if ( v149 >= 0x10 )
+            {
+              v33 = v147[0];
+              if ( v147[0] != nullptr )
+              {
+                if ( g_MemoryTrackingEnabled != 0 )
+                  MemoryManager_UnregisterAllocation(v147[0]);
+                v4(v33);
+                v32 = (void **)v125;
+              }
+            }
+            v149 = 15;
+            v148 = 0;
+            LOBYTE(v147[0]) = 0;
+            sub_A3B8B0(v147, v32);
+          }
+          if ( v133 >= 0x10 )
+          {
+            v34 = v132[0];
+            if ( v132[0] != nullptr )
+            {
+              if ( g_MemoryTrackingEnabled != 0 )
+                MemoryManager_UnregisterAllocation(v132[0]);
+              v4(v34);
+            }
+          }
+          v123 = sub_10D5FE0(v147);
+        }
+        v35 = 1;
+        v36 = v26 + 6;
+        while ( 2 )
+        {
+          v124 = v35;
+          switch ( (char)v154 )
+          {
+            case 6:
+              if ( *(_DWORD *)(v153[0] + 4) != 0 )
+              {
+                v125 = *(int **)v153[0];
+                sub_9E5BE0(&v125);
+                v37 = v125[5] + 1;
+                goto LABEL_53;
+              }
+              break;
+            case 7:
+              v37 = *(_DWORD *)(v153[0] + 4);
+LABEL_53:
+              if ( v35 < v37 )
+              {
+                if ( v36[5] < 0x10u )
+                  v38 = v36;
+                else
+                  v38 = (_DWORD *)*v36;
+                v39 = sub_1071380(v38, v29);
+                if ( *(_BYTE *)(v39 + 8) == 0 )
+                  goto LABEL_86;
+                v104[0] = &stru_128CE64._Mypair._Myval2._Bx._Alias[4];
+                v104[1] = 0;
+                v40 = *(int **)v39;
+                v125 = v40;
+                v41 = sub_10609A0(v40, (int)v104);
+                v42 = *v40;
+                if ( v41 == (int *)*v40 )
+                  goto LABEL_63;
+                v43 = strcmp(&stru_128CE64._Mypair._Myval2._Bx._Buf[4], (const char *)v41[4]);
+                if ( v43 != 0 )
+                  v43 = v43 < 0 ? -1 : 1;
+                if ( v43 < 0 )
+                {
+LABEL_63:
+                  v111 = v42;
+                  v44 = &v111;
+                }
+                else
+                {
+                  v113 = v41;
+                  v44 = (int *)&v113;
+                }
+                if ( (v29 = v125, v45 = *v44, LOBYTE(v161) = 9, v45 == *v125)
+                  || (_UNKNOWN *)(v45 + 24) == &maybeSeshatKeyOrosmeting
+                  || (v36[5] < 0x10u ? (v46 = v36) : (v46 = (_DWORD *)*v36),
+                      sub_1071380(v46, v125),
+                      *(_BYTE *)(sub_1071380(&stru_128CE64._Mypair._Myval2._Bx._Alias[4], v47) + 8) != 4) )
+                {
+LABEL_86:
+                  v53 = 0;
+                }
+                else
+                {
+                  if ( v36[5] < 0x10u )
+                    v48 = v36;
+                  else
+                    v48 = (_DWORD *)*v36;
+                  sub_1071380(v48, v29);
+                  sub_1071380(&stru_128CE64._Mypair._Myval2._Bx._Alias[4], v49);
+                  v50 = (void **)sub_1070AC0(v132);
+                  if ( v147 != v50 )
+                  {
+                    if ( v149 >= 0x10 )
+                    {
+                      v51 = v147[0];
+                      if ( v147[0] != nullptr )
+                      {
+                        if ( g_MemoryTrackingEnabled != 0 )
+                          MemoryManager_UnregisterAllocation(v147[0]);
+                        free(v51);
+                      }
+                    }
+                    v149 = 15;
+                    v148 = 0;
+                    LOBYTE(v147[0]) = 0;
+                    sub_A3B8B0(v147, v50);
+                  }
+                  if ( v133 >= 0x10 )
+                  {
+                    v52 = v132[0];
+                    if ( v132[0] != nullptr )
+                    {
+                      if ( g_MemoryTrackingEnabled != 0 )
+                        MemoryManager_UnregisterAllocation(v132[0]);
+                      free(v52);
+                    }
+                  }
+                  v53 = sub_10D5FE0(v147);
+                }
+                if ( v123 >= v53 )
+                {
+                  v123 = v53;
+                  v116 = v124;
+                }
+                v35 = v124 + 1;
+                v36 += 6;
+                continue;
+              }
+              break;
+            default:
+              goto LABEL_90;
+          }
+          break;
+        }
+LABEL_90:
+        sprintf(v160, "%ld", *v126);
+        v54 = v144;
+        v55 = (char *)v144 + 24 * v116;
+        sub_1071380("TOC", v85);
+        if ( v55[5] >= 0x10u )
+          v55 = (_DWORD *)*v55;
+        sub_1071380(v55, v56);
+        v117 = v117 & 0xFFFFFE00 | 0x104;
+        v106 = v117;
+        v107 = 0;
+        if ( (dword_13CDF44 & 1) == 0 )
+        {
+          dword_13CDF44 |= 1u;
+          dword_13CC1D8 = (int)&Json::DefaultValueAllocator::`vftable';
+          sub_1142CAE(sub_1232610);
+        }
+        v105[0] = (*(int (__thiscall **)(int *, char *, int))(*off_13C0134 + 12))(off_13C0134, v160, -1);
+        LOBYTE(v161) = 11;
+        sub_1071380(&stru_128CE64._Mypair._Myval2._Bx._Alias[4], v57);
+        sub_10707C0(v105);
+        LOBYTE(v161) = 9;
+        sub_10706B0(v105);
+        v115 = v115 & 0xFFFFFE00 | 0x104;
+        v109 = v115;
+        v58 = v126 + 14;
+        v110 = 0;
+        if ( (dword_13CDF44 & 1) == 0 )
+        {
+          dword_13CDF44 |= 1u;
+          dword_13CC1D8 = (int)&Json::DefaultValueAllocator::`vftable';
+          sub_1142CAE(sub_1232610);
+        }
+        v59 = v58[4];
+        if ( v58[5] >= 0x10u )
+          v58 = (_DWORD *)*v58;
+        v108[0] = (*(int (__thiscall **)(int *, _DWORD *, int))(*off_13C0134 + 12))(off_13C0134, v58, v59);
+        LOBYTE(v161) = 12;
+        sub_1071380("Description", v60);
+        sub_10707C0(v108);
+        LOBYTE(v161) = 9;
+        sub_10706B0(v108);
+        v118 = v118 & 0xFFFFFE00 | 0x104;
+        v99 = v118;
+        v61 = v126 + 24;
+        v100 = 0;
+        if ( (dword_13CDF44 & 1) == 0 )
+        {
+          dword_13CDF44 |= 1u;
+          dword_13CC1D8 = (int)&Json::DefaultValueAllocator::`vftable';
+          sub_1142CAE(sub_1232610);
+        }
+        v62 = v61[4];
+        if ( v61[5] >= 0x10u )
+          v61 = (_DWORD *)*v61;
+        v98[0] = (*(int (__thiscall **)(int *, _DWORD *, int))(*off_13C0134 + 12))(off_13C0134, v61, v62);
+        LOBYTE(v161) = 13;
+        sub_1071380("Version", v63);
+        sub_10707C0(v98);
+        LOBYTE(v161) = 9;
+        sub_10706B0(v98);
+        sub_10D5820(v127);
+        v158 = 15;
+        v157 = 0;
+        LOBYTE(Block[0]) = 0;
+        LOBYTE(v161) = 15;
+        sub_1057DB0(Block);
+        v120 = v120 & 0xFFFFFE00 | 0x104;
+        v102 = v120;
+        v103 = 0;
+        if ( (dword_13CDF44 & 1) == 0 )
+        {
+          dword_13CDF44 |= 1u;
+          dword_13CC1D8 = (int)&Json::DefaultValueAllocator::`vftable';
+          sub_1142CAE(sub_1232610);
+        }
+        v64 = Block;
+        if ( v158 >= 0x10 )
+          v64 = (void **)Block[0];
+        v101[0] = (*(int (__stdcall **)(void **, int))(*off_13C0134 + 12))(v64, v157);
+        LOBYTE(v161) = 16;
+        sub_1071380("GLUID", v65);
+        sub_10707C0(v101);
+        LOBYTE(v161) = 15;
+        sub_10706B0(v101);
+        sub_1071380("SeshatFileKey", v66);
+        v67 = (std::string *)sub_1070AC0(v132);
+        LOBYTE(v161) = 17;
+        sub_B01480(v67);
+        LOBYTE(v161) = 15;
+        if ( v133 < 0x10 )
+          goto LABEL_111;
+        v69 = v132[0];
+        if ( v132[0] != nullptr )
+        {
+          if ( g_MemoryTrackingEnabled != 0 )
+            MemoryManager_UnregisterAllocation(v132[0]);
+          v4 = free;
+          free(v69);
+        }
+        else
+        {
+LABEL_111:
+          v4 = free;
+        }
+        LOBYTE(v161) = 14;
+        if ( v158 >= 0x10 )
+        {
+          v70 = Block[0];
+          if ( Block[0] != nullptr )
+          {
+            if ( g_MemoryTrackingEnabled != 0 )
+              MemoryManager_UnregisterAllocation(Block[0]);
+            v4(v70);
+          }
+        }
+        LOBYTE(v161) = 9;
+        v158 = 15;
+        v157 = 0;
+        LOBYTE(Block[0]) = 0;
+        if ( v130 >= 0x10 )
+        {
+          v71 = v128;
+          if ( v128 != nullptr )
+          {
+            if ( g_MemoryTrackingEnabled != 0 )
+              MemoryManager_UnregisterAllocation(v128);
+            v4(v71);
+          }
+        }
+        LOBYTE(v161) = 8;
+        v130 = 15;
+        v129 = 0;
+        LOBYTE(v128) = 0;
+        sub_ACC1F0(v68, v112);
+        if ( g_MemoryTrackingEnabled != 0 )
+          MemoryManager_UnregisterAllocation(v54);
+        v4(v54);
+        LOBYTE(v161) = 5;
+        v144 = nullptr;
+        v145 = 0;
+        v146 = 0;
+        if ( v149 >= 0x10 )
+        {
+          v72 = v147[0];
+          if ( v147[0] != nullptr )
+          {
+            if ( g_MemoryTrackingEnabled != 0 )
+              MemoryManager_UnregisterAllocation(v147[0]);
+            v4(v72);
+          }
+        }
+      }
+      v139 = 15;
+      v138 = 0;
+      LOBYTE(v137[0]) = 0;
+      std::string::some_thing(v137, (std::string *)thatonestringthing, nullptr, v87);
+      v73 = v126;
+      LOBYTE(v161) = 27;
+      sub_1057DB0(v137);
+      v158 = 15;
+      v157 = 0;
+      LOBYTE(Block[0]) = 0;
+      std::string::some_thing(Block, (std::string *)&stru_1279B40, (const char *)2, v88);
+      LOBYTE(v161) = 28;
+      v74 = v73[12];
+      v75 = v121;
+      v76 = sub_ED50E0(v74 - 24, v137, v121, v121, Block, 0, 0, 0, 0);
+      LOBYTE(v161) = 27;
+      v2 = v76;
+      if ( v158 >= 0x10 )
+      {
+        v77 = Block[0];
+        if ( Block[0] != nullptr )
+        {
+          if ( g_MemoryTrackingEnabled != 0 )
+            MemoryManager_UnregisterAllocation(Block[0]);
+          v4(v77);
+        }
+        v75 = v121;
+      }
+      if ( v2 != 0 )
+        break;
+      v78 = sub_10D5E10(v140, v75);
+      LOBYTE(v161) = 5;
+      v2 = v78;
+      if ( v139 >= 0x10 )
+      {
+        v79 = v137[0];
+        if ( v137[0] != nullptr )
+        {
+          if ( g_MemoryTrackingEnabled != 0 )
+            MemoryManager_UnregisterAllocation(v137[0]);
+          v4(v79);
+        }
+      }
+      LOBYTE(v161) = 4;
+      v139 = 15;
+      v138 = 0;
+      LOBYTE(v137[0]) = 0;
+      if ( v143._Mypair._Myval2._Myres >= 0x10 )
+      {
+        v80 = v143._Mypair._Myval2._Bx._Ptr;
+        if ( v143._Mypair._Myval2._Bx._Ptr != nullptr )
+        {
+          if ( g_MemoryTrackingEnabled != 0 )
+            MemoryManager_UnregisterAllocation(v143._Mypair._Myval2._Bx._Ptr);
+          v4(v80);
+        }
+      }
+      v143._Mypair._Myval2._Myres = 15;
+      v143._Mypair._Myval2._Mysize = 0;
+      v143._Mypair._Myval2._Bx._Buf[0] = 0;
+      LOBYTE(v161) = 2;
+      sub_10706B0(v153);
+      LOBYTE(v161) = 0;
+      sub_10706B0(v140);
+      v3 = v150;
+      v5 = v119 + 1;
+      v119 = v5;
+      if ( v5 >= (v151 - (int)v150) >> 2 )
+        goto LABEL_162;
+    }
+    LOBYTE(v161) = 5;
+    if ( v139 >= 0x10 )
+    {
+      v81 = v137[0];
+      if ( v137[0] != nullptr )
+      {
+        if ( g_MemoryTrackingEnabled != 0 )
+          MemoryManager_UnregisterAllocation(v137[0]);
+        v4(v81);
+      }
+    }
+    v139 = 15;
+    v138 = 0;
+    LOBYTE(v137[0]) = 0;
+LABEL_156:
+    LOBYTE(v161) = 4;
+    if ( v143._Mypair._Myval2._Myres >= 0x10 )
+    {
+      v82 = v143._Mypair._Myval2._Bx._Ptr;
+      if ( v143._Mypair._Myval2._Bx._Ptr != nullptr )
+      {
+        if ( g_MemoryTrackingEnabled != 0 )
+          MemoryManager_UnregisterAllocation(v143._Mypair._Myval2._Bx._Ptr);
+        v4(v82);
+      }
+    }
+    v143._Mypair._Myval2._Myres = 15;
+    v143._Mypair._Myval2._Mysize = 0;
+    v143._Mypair._Myval2._Bx._Buf[0] = 0;
+    LOBYTE(v161) = 2;
+    sub_10706B0(v153);
+    LOBYTE(v161) = 0;
+    sub_10706B0(v140);
+    v3 = v150;
+  }
+LABEL_162:
+  v161 = -1;
+  if ( v3 != nullptr )
+  {
+    std::_Container_base0::_Orphan_all((std::_Container_base0 *)&v150);
+    v83 = v150;
+    if ( v150 != nullptr )
+    {
+      if ( g_MemoryTrackingEnabled != 0 )
+        MemoryManager_UnregisterAllocation(v150);
+      v4(v83);
+    }
+  }
+  return v2;
+}
+
+=== callers of sub_B8A3A0 / ProfileDocument_LoadAndValidate / ProfileDocument_Save ===
+  caller of 0xb8a3a0: 0xb890b5 (in 0xb88f60)
+  caller of 0xb8a3a0: 0xb891f5 (in 0xb88f60)
+  caller of 0xa4c120: 0xa4c37d (in 0xa4c2c0)
+  caller of 0xa4c120: 0xa4c540 (in 0xa4c480)

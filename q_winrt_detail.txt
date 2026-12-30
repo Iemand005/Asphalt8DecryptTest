@@ -1,0 +1,901 @@
+=== CUSTOM PY ===
+=== FUNC sub_A2E7D0 0xa2e7d0..0xa2e87c ===
+0xa2e7d0: push    ebp
+0xa2e7d1: mov     ebp, esp
+0xa2e7d3: push    0FFFFFFFFh
+0xa2e7d5: push    offset SEH_9ACE30
+0xa2e7da: mov     eax, large fs:0
+0xa2e7e0: push    eax
+0xa2e7e1: sub     esp, 24h
+0xa2e7e4: mov     eax, ___security_cookie
+0xa2e7e9: xor     eax, ebp
+0xa2e7eb: mov     [ebp+var_10], eax
+0xa2e7ee: push    esi
+0xa2e7ef: push    eax
+0xa2e7f0: lea     eax, [ebp+var_C]
+0xa2e7f3: mov     large fs:0, eax
+0xa2e7f9: mov     [ebp+var_20], 5612147Bh
+0xa2e800: mov     [ebp+var_1C], 45E3E843h
+0xa2e807: mov     [ebp+var_18], 1606D894h
+0xa2e80e: mov     [ebp+var_14], 178E3C9Eh
+0xa2e815: mov     [ebp+var_24], 0
+0xa2e81c: lea     eax, [ebp+var_24]
+0xa2e81f: push    eax
+0xa2e820: lea     eax, [ebp+var_20]
+0xa2e823: push    eax
+0xa2e824: push    offset aWindowsStorage; "Windows.Storage.ApplicationData" ; U=b'Windows.Storage.ApplicationData'
+0xa2e829: mov     [ebp+var_4], 0
+0xa2e830: call    sub_114281C
+0xa2e835: test    eax, eax
+0xa2e837: jns     short loc_A2E83F
+0xa2e839: push    eax
+0xa2e83a: call    loc_9E1460
+0xa2e83f: push    [ebp+var_24]
+0xa2e842: call    sub_A31700
+0xa2e847: add     esp, 4
+0xa2e84a: mov     esi, eax
+0xa2e84c: mov     [ebp+var_4], 0FFFFFFFFh
+0xa2e853: mov     edx, [ebp+var_24]
+0xa2e856: test    edx, edx
+0xa2e858: jz      short loc_A2E860
+0xa2e85a: mov     ecx, [edx]
+0xa2e85c: push    edx
+0xa2e85d: call    dword ptr [ecx+8]
+0xa2e860: mov     eax, esi
+0xa2e862: mov     ecx, [ebp+var_C]
+0xa2e865: mov     large fs:0, ecx
+0xa2e86c: pop     ecx
+0xa2e86d: pop     esi
+0xa2e86e: mov     ecx, [ebp+var_10]
+0xa2e871: xor     ecx, ebp; StackCookie
+0xa2e873: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xa2e878: mov     esp, ebp
+0xa2e87a: pop     ebp
+0xa2e87b: retn
+=== FUNC sub_A31820 0xa31820..0xa318b1 ===
+0xa31820: push    ebp
+0xa31821: mov     ebp, esp
+0xa31823: push    0FFFFFFFFh
+0xa31825: push    offset SEH_9AE410
+0xa3182a: mov     eax, large fs:0
+0xa31830: push    eax
+0xa31831: sub     esp, 8
+0xa31834: mov     eax, ___security_cookie
+0xa31839: xor     eax, ebp
+0xa3183b: mov     [ebp+var_10], eax
+0xa3183e: push    esi
+0xa3183f: push    eax
+0xa31840: lea     eax, [ebp+var_C]
+0xa31843: mov     large fs:0, eax
+0xa31849: mov     edx, [ebp+arg_0]
+0xa3184c: mov     ecx, [ebp+arg_4]
+0xa3184f: mov     [ebp+var_14], 0
+0xa31856: lea     esi, [ebp+var_14]
+0xa31859: push    esi
+0xa3185a: mov     [ebp+var_4], 0
+0xa31861: mov     eax, [edx]
+0xa31863: push    ecx
+0xa31864: push    edx
+0xa31865: call    dword ptr [eax+18h]
+0xa31868: test    eax, eax
+0xa3186a: jns     short loc_A31872
+0xa3186c: push    eax
+0xa3186d: call    loc_9E1460
+0xa31872: mov     edx, [ebp+var_14]
+0xa31875: mov     esi, edx
+0xa31877: test    edx, edx
+0xa31879: jz      short loc_A31884
+0xa3187b: mov     eax, [edx]
+0xa3187d: push    edx
+0xa3187e: call    dword ptr [eax+4]
+0xa31881: mov     edx, [ebp+var_14]
+0xa31884: mov     [ebp+var_4], 0FFFFFFFFh
+0xa3188b: test    edx, edx
+0xa3188d: jz      short loc_A31895
+0xa3188f: mov     ecx, [edx]
+0xa31891: push    edx
+0xa31892: call    dword ptr [ecx+8]
+0xa31895: mov     eax, esi
+0xa31897: mov     ecx, [ebp+var_C]
+0xa3189a: mov     large fs:0, ecx
+0xa318a1: pop     ecx
+0xa318a2: pop     esi
+0xa318a3: mov     ecx, [ebp+var_10]
+0xa318a6: xor     ecx, ebp; StackCookie
+0xa318a8: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xa318ad: mov     esp, ebp
+0xa318af: pop     ebp
+0xa318b0: retn
+=== FUNC sub_A318C0 0xa318c0..0xa31955 ===
+0xa318c0: push    ebp
+0xa318c1: mov     ebp, esp
+0xa318c3: push    0FFFFFFFFh
+0xa318c5: push    offset SEH_78C8A0
+0xa318ca: mov     eax, large fs:0
+0xa318d0: push    eax
+0xa318d1: sub     esp, 0Ch
+0xa318d4: mov     eax, ___security_cookie
+0xa318d9: xor     eax, ebp
+0xa318db: mov     [ebp+var_10], eax
+0xa318de: push    esi
+0xa318df: push    eax
+0xa318e0: lea     eax, [ebp+var_C]
+0xa318e3: mov     large fs:0, eax
+0xa318e9: mov     ecx, [ebp+arg_0]
+0xa318ec: mov     [ebp+string], 0
+0xa318f3: lea     edx, [ebp+string]
+0xa318f6: mov     [ebp+var_4], 0
+0xa318fd: mov     eax, [ecx]
+0xa318ff: push    edx
+0xa31900: push    ecx
+0xa31901: call    dword ptr [eax+18h]
+0xa31904: test    eax, eax
+0xa31906: jns     short loc_A3190E
+0xa31908: push    eax
+0xa31909: call    loc_9E1460
+0xa3190e: mov     eax, [ebp+string]
+0xa31911: test    eax, eax
+0xa31913: jz      short loc_A31931
+0xa31915: lea     ecx, [ebp+newString]
+0xa31918: push    ecx; newString
+0xa31919: push    eax; string
+0xa3191a: call    WindowsDuplicateString
+0xa3191f: test    eax, eax
+0xa31921: jns     short loc_A31929
+0xa31923: push    eax
+0xa31924: call    loc_9E1460
+0xa31929: mov     esi, [ebp+newString]
+0xa3192c: mov     eax, [ebp+string]
+0xa3192f: jmp     short loc_A31933
+0xa31931: xor     esi, esi
+0xa31933: push    eax; string
+0xa31934: call    WindowsDeleteString
+0xa31939: mov     eax, esi
+0xa3193b: mov     ecx, [ebp+var_C]
+0xa3193e: mov     large fs:0, ecx
+0xa31945: pop     ecx
+0xa31946: pop     esi
+0xa31947: mov     ecx, [ebp+var_10]
+0xa3194a: xor     ecx, ebp; StackCookie
+0xa3194c: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xa31951: mov     esp, ebp
+0xa31953: pop     ebp
+0xa31954: retn
+=== FUNC sub_A3AAD0 0xa3aad0..0xa3ab7d ===
+0xa3aad0: push    ebp
+0xa3aad1: mov     ebp, esp
+0xa3aad3: push    ecx
+0xa3aad4: push    ebx
+0xa3aad5: mov     ebx, [ebp+Size]
+0xa3aad8: push    esi
+0xa3aad9: mov     esi, ecx
+0xa3aadb: or      eax, 0FFFFFFFFh
+0xa3aade: mov     ecx, [esi+10h]
+0xa3aae1: sub     eax, ecx
+0xa3aae3: push    edi
+0xa3aae4: cmp     eax, ebx
+0xa3aae6: ja      short loc_A3AAF3
+0xa3aae8: push    offset aStringTooLong; "string too long" ; S=b'string too long'
+0xa3aaed: call    ds:?_Xlength_error@std@@YAXPBD@Z; MSVCP110
+0xa3aaf3: test    ebx, ebx
+0xa3aaf5: jz      short loc_A3AB73
+0xa3aaf7: lea     edi, [ecx+ebx]
+0xa3aafa: cmp     edi, 0FFFFFFFEh
+0xa3aafd: jbe     short loc_A3AB0A
+0xa3aaff: push    offset aStringTooLong; "string too long" ; S=b'string too long'
+0xa3ab04: call    ds:?_Xlength_error@std@@YAXPBD@Z; MSVCP110
+0xa3ab0a: mov     eax, [esi+14h]
+0xa3ab0d: cmp     eax, edi
+0xa3ab0f: jnb     short loc_A3AB45
+0xa3ab11: push    ecx; Size
+0xa3ab12: push    edi; int
+0xa3ab13: mov     ecx, esi
+0xa3ab15: call    sub_9E33F0
+0xa3ab1a: test    edi, edi
+0xa3ab1c: jz      short loc_A3AB73
+0xa3ab1e: push    dword ptr [ebp+arg_4]; char
+0xa3ab21: mov     ecx, esi
+0xa3ab23: push    ebx; Size
+0xa3ab24: push    dword ptr [esi+10h]; int
+0xa3ab27: call    sub_A3AA90
+0xa3ab2c: cmp     dword ptr [esi+14h], 10h
+0xa3ab30: mov     [esi+10h], edi
+0xa3ab33: jb      short loc_A3AB6D
+0xa3ab35: mov     eax, [esi]
+0xa3ab37: mov     byte ptr [eax+edi], 0
+0xa3ab3b: mov     eax, esi
+0xa3ab3d: pop     edi
+0xa3ab3e: pop     esi
+0xa3ab3f: pop     ebx
+0xa3ab40: pop     ecx
+0xa3ab41: pop     ebp
+0xa3ab42: retn    8
+0xa3ab45: test    edi, edi
+0xa3ab47: jnz     short loc_A3AB1E
+0xa3ab49: mov     [esi+10h], edi
+0xa3ab4c: cmp     eax, 10h
+0xa3ab4f: jb      short loc_A3AB60
+0xa3ab51: mov     eax, [esi]
+0xa3ab53: mov     byte ptr [eax], 0
+0xa3ab56: mov     eax, esi
+0xa3ab58: pop     edi
+0xa3ab59: pop     esi
+0xa3ab5a: pop     ebx
+0xa3ab5b: pop     ecx
+0xa3ab5c: pop     ebp
+0xa3ab5d: retn    8
+0xa3ab60: mov     eax, esi
+0xa3ab62: mov     byte ptr [eax], 0
+0xa3ab65: pop     edi
+0xa3ab66: pop     esi
+0xa3ab67: pop     ebx
+0xa3ab68: pop     ecx
+0xa3ab69: pop     ebp
+0xa3ab6a: retn    8
+0xa3ab6d: mov     eax, esi
+0xa3ab6f: mov     byte ptr [eax+edi], 0
+0xa3ab73: pop     edi
+0xa3ab74: mov     eax, esi
+0xa3ab76: pop     esi
+0xa3ab77: pop     ebx
+0xa3ab78: pop     ecx
+0xa3ab79: pop     ebp
+0xa3ab7a: retn    8
+=== FUNC sub_ED2890 0xed2890..0xed293f ===
+0xed2890: push    ebp
+0xed2891: mov     ebp, esp
+0xed2893: push    0FFFFFFFFh
+0xed2895: push    offset SEH_9ACE30
+0xed289a: mov     eax, large fs:0
+0xed28a0: push    eax
+0xed28a1: sub     esp, 24h
+0xed28a4: mov     eax, ___security_cookie
+0xed28a9: xor     eax, ebp
+0xed28ab: mov     [ebp+var_10], eax
+0xed28ae: push    esi
+0xed28af: push    eax
+0xed28b0: lea     eax, [ebp+var_C]
+0xed28b3: mov     large fs:0, eax
+0xed28b9: mov     esi, ecx
+0xed28bb: mov     [ebp+var_20], 9FAC9741h
+0xed28c2: mov     [ebp+var_1C], 43365CC4h
+0xed28c9: mov     [ebp+var_18], 126238AEh
+0xed28d0: mov     [ebp+var_14], 5A915AB7h
+0xed28d7: mov     [ebp+var_24], 0
+0xed28de: lea     eax, [ebp+var_24]
+0xed28e1: push    eax
+0xed28e2: lea     eax, [ebp+var_20]
+0xed28e5: push    eax
+0xed28e6: push    offset aWindowsSecurit_0; "Windows.Security.Cryptography.Core.Hash"... ; U=b'Windows.Security.Cryptography.Core.HashAlgorithmProvider'
+0xed28eb: mov     [ebp+var_4], 0
+0xed28f2: call    sub_114281C
+0xed28f7: test    eax, eax
+0xed28f9: jns     short loc_ED2901
+0xed28fb: push    eax
+0xed28fc: call    loc_9E1460
+0xed2901: push    esi
+0xed2902: push    [ebp+var_24]
+0xed2905: call    sub_A31820
+0xed290a: add     esp, 8
+0xed290d: mov     esi, eax
+0xed290f: mov     [ebp+var_4], 0FFFFFFFFh
+0xed2916: mov     edx, [ebp+var_24]
+0xed2919: test    edx, edx
+0xed291b: jz      short loc_ED2923
+0xed291d: mov     ecx, [edx]
+0xed291f: push    edx
+0xed2920: call    dword ptr [ecx+8]
+0xed2923: mov     eax, esi
+0xed2925: mov     ecx, [ebp+var_C]
+0xed2928: mov     large fs:0, ecx
+0xed292f: pop     ecx
+0xed2930: pop     esi
+0xed2931: mov     ecx, [ebp+var_10]
+0xed2934: xor     ecx, ebp; StackCookie
+0xed2936: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xed293b: mov     esp, ebp
+0xed293d: pop     ebp
+0xed293e: retn
+=== FUNC sub_ED2A00 0xed2a00..0xed2abd ===
+0xed2a00: push    ebp
+0xed2a01: mov     ebp, esp
+0xed2a03: push    0FFFFFFFFh
+0xed2a05: push    offset SEH_8F2940
+0xed2a0a: mov     eax, large fs:0
+0xed2a10: push    eax
+0xed2a11: sub     esp, 24h
+0xed2a14: mov     eax, ___security_cookie
+0xed2a19: xor     eax, ebp
+0xed2a1b: mov     [ebp+var_10], eax
+0xed2a1e: push    esi
+0xed2a1f: push    eax
+0xed2a20: lea     eax, [ebp+var_C]
+0xed2a23: mov     large fs:0, eax
+0xed2a29: mov     esi, ecx
+0xed2a2b: mov     [ebp+var_20], 320B7E22h
+0xed2a32: mov     [ebp+var_1C], 4CDF3CB0h
+0xed2a39: mov     [ebp+var_18], 281D6386h
+0xed2a40: mov     [ebp+var_14], 0EB650091h
+0xed2a47: mov     [ebp+var_24], 0
+0xed2a4e: lea     eax, [ebp+var_24]
+0xed2a51: push    eax
+0xed2a52: lea     eax, [ebp+var_20]
+0xed2a55: push    eax
+0xed2a56: push    offset aWindowsSecurit_2; "Windows.Security.Cryptography.Cryptogra"... ; U=b'Windows.Security.Cryptography.CryptographicBuffer'
+0xed2a5b: mov     [ebp+var_4], 0
+0xed2a62: call    sub_114281C
+0xed2a67: test    eax, eax
+0xed2a69: jns     short loc_ED2A71
+0xed2a6b: push    eax
+0xed2a6c: call    loc_9E1460
+0xed2a71: push    esi
+0xed2a72: push    [ebp+var_24]
+0xed2a75: call    sub_ED2E10
+0xed2a7a: add     esp, 8
+0xed2a7d: mov     esi, eax
+0xed2a7f: push    0; string
+0xed2a81: call    WindowsDeleteString
+0xed2a86: push    0; string
+0xed2a88: call    WindowsDeleteString
+0xed2a8d: mov     [ebp+var_4], 0FFFFFFFFh
+0xed2a94: mov     ecx, [ebp+var_24]
+0xed2a97: test    ecx, ecx
+0xed2a99: jz      short loc_ED2AA1
+0xed2a9b: mov     eax, [ecx]
+0xed2a9d: push    ecx
+0xed2a9e: call    dword ptr [eax+8]
+0xed2aa1: mov     eax, esi
+0xed2aa3: mov     ecx, [ebp+var_C]
+0xed2aa6: mov     large fs:0, ecx
+0xed2aad: pop     ecx
+0xed2aae: pop     esi
+0xed2aaf: mov     ecx, [ebp+var_10]
+0xed2ab2: xor     ecx, ebp; StackCookie
+0xed2ab4: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xed2ab9: mov     esp, ebp
+0xed2abb: pop     ebp
+0xed2abc: retn
+=== FUNC sub_A318C0 0xa318e0..0xa31955 ===
+0xa318c0: push    ebp
+0xa318c1: mov     ebp, esp
+0xa318c3: push    0FFFFFFFFh
+0xa318c5: push    offset SEH_78C8A0
+0xa318ca: mov     eax, large fs:0
+0xa318d0: push    eax
+0xa318d1: sub     esp, 0Ch
+0xa318d4: mov     eax, ___security_cookie
+0xa318d9: xor     eax, ebp
+0xa318db: mov     [ebp+var_10], eax
+0xa318de: push    esi
+0xa318df: push    eax
+0xa318e0: lea     eax, [ebp+var_C]
+0xa318e3: mov     large fs:0, eax
+0xa318e9: mov     ecx, [ebp+arg_0]
+0xa318ec: mov     [ebp+string], 0
+0xa318f3: lea     edx, [ebp+string]
+0xa318f6: mov     [ebp+var_4], 0
+0xa318fd: mov     eax, [ecx]
+0xa318ff: push    edx
+0xa31900: push    ecx
+0xa31901: call    dword ptr [eax+18h]
+0xa31904: test    eax, eax
+0xa31906: jns     short loc_A3190E
+0xa31908: push    eax
+0xa31909: call    loc_9E1460
+0xa3190e: mov     eax, [ebp+string]
+0xa31911: test    eax, eax
+0xa31913: jz      short loc_A31931
+0xa31915: lea     ecx, [ebp+newString]
+0xa31918: push    ecx; newString
+0xa31919: push    eax; string
+0xa3191a: call    WindowsDuplicateString
+0xa3191f: test    eax, eax
+0xa31921: jns     short loc_A31929
+0xa31923: push    eax
+0xa31924: call    loc_9E1460
+0xa31929: mov     esi, [ebp+newString]
+0xa3192c: mov     eax, [ebp+string]
+0xa3192f: jmp     short loc_A31933
+0xa31931: xor     esi, esi
+0xa31933: push    eax; string
+0xa31934: call    WindowsDeleteString
+0xa31939: mov     eax, esi
+0xa3193b: mov     ecx, [ebp+var_C]
+0xa3193e: mov     large fs:0, ecx
+0xa31945: pop     ecx
+0xa31946: pop     esi
+0xa31947: mov     ecx, [ebp+var_10]
+0xa3194a: xor     ecx, ebp; StackCookie
+0xa3194c: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xa31951: mov     esp, ebp
+0xa31953: pop     ebp
+0xa31954: retn
+=== FUNC sub_A318C0 0xa31900..0xa31955 ===
+0xa318c0: push    ebp
+0xa318c1: mov     ebp, esp
+0xa318c3: push    0FFFFFFFFh
+0xa318c5: push    offset SEH_78C8A0
+0xa318ca: mov     eax, large fs:0
+0xa318d0: push    eax
+0xa318d1: sub     esp, 0Ch
+0xa318d4: mov     eax, ___security_cookie
+0xa318d9: xor     eax, ebp
+0xa318db: mov     [ebp+var_10], eax
+0xa318de: push    esi
+0xa318df: push    eax
+0xa318e0: lea     eax, [ebp+var_C]
+0xa318e3: mov     large fs:0, eax
+0xa318e9: mov     ecx, [ebp+arg_0]
+0xa318ec: mov     [ebp+string], 0
+0xa318f3: lea     edx, [ebp+string]
+0xa318f6: mov     [ebp+var_4], 0
+0xa318fd: mov     eax, [ecx]
+0xa318ff: push    edx
+0xa31900: push    ecx
+0xa31901: call    dword ptr [eax+18h]
+0xa31904: test    eax, eax
+0xa31906: jns     short loc_A3190E
+0xa31908: push    eax
+0xa31909: call    loc_9E1460
+0xa3190e: mov     eax, [ebp+string]
+0xa31911: test    eax, eax
+0xa31913: jz      short loc_A31931
+0xa31915: lea     ecx, [ebp+newString]
+0xa31918: push    ecx; newString
+0xa31919: push    eax; string
+0xa3191a: call    WindowsDuplicateString
+0xa3191f: test    eax, eax
+0xa31921: jns     short loc_A31929
+0xa31923: push    eax
+0xa31924: call    loc_9E1460
+0xa31929: mov     esi, [ebp+newString]
+0xa3192c: mov     eax, [ebp+string]
+0xa3192f: jmp     short loc_A31933
+0xa31931: xor     esi, esi
+0xa31933: push    eax; string
+0xa31934: call    WindowsDeleteString
+0xa31939: mov     eax, esi
+0xa3193b: mov     ecx, [ebp+var_C]
+0xa3193e: mov     large fs:0, ecx
+0xa31945: pop     ecx
+0xa31946: pop     esi
+0xa31947: mov     ecx, [ebp+var_10]
+0xa3194a: xor     ecx, ebp; StackCookie
+0xa3194c: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xa31951: mov     esp, ebp
+0xa31953: pop     ebp
+0xa31954: retn
+=== FUNC sub_A318C0 0xa31920..0xa31955 ===
+0xa318c0: push    ebp
+0xa318c1: mov     ebp, esp
+0xa318c3: push    0FFFFFFFFh
+0xa318c5: push    offset SEH_78C8A0
+0xa318ca: mov     eax, large fs:0
+0xa318d0: push    eax
+0xa318d1: sub     esp, 0Ch
+0xa318d4: mov     eax, ___security_cookie
+0xa318d9: xor     eax, ebp
+0xa318db: mov     [ebp+var_10], eax
+0xa318de: push    esi
+0xa318df: push    eax
+0xa318e0: lea     eax, [ebp+var_C]
+0xa318e3: mov     large fs:0, eax
+0xa318e9: mov     ecx, [ebp+arg_0]
+0xa318ec: mov     [ebp+string], 0
+0xa318f3: lea     edx, [ebp+string]
+0xa318f6: mov     [ebp+var_4], 0
+0xa318fd: mov     eax, [ecx]
+0xa318ff: push    edx
+0xa31900: push    ecx
+0xa31901: call    dword ptr [eax+18h]
+0xa31904: test    eax, eax
+0xa31906: jns     short loc_A3190E
+0xa31908: push    eax
+0xa31909: call    loc_9E1460
+0xa3190e: mov     eax, [ebp+string]
+0xa31911: test    eax, eax
+0xa31913: jz      short loc_A31931
+0xa31915: lea     ecx, [ebp+newString]
+0xa31918: push    ecx; newString
+0xa31919: push    eax; string
+0xa3191a: call    WindowsDuplicateString
+0xa3191f: test    eax, eax
+0xa31921: jns     short loc_A31929
+0xa31923: push    eax
+0xa31924: call    loc_9E1460
+0xa31929: mov     esi, [ebp+newString]
+0xa3192c: mov     eax, [ebp+string]
+0xa3192f: jmp     short loc_A31933
+0xa31931: xor     esi, esi
+0xa31933: push    eax; string
+0xa31934: call    WindowsDeleteString
+0xa31939: mov     eax, esi
+0xa3193b: mov     ecx, [ebp+var_C]
+0xa3193e: mov     large fs:0, ecx
+0xa31945: pop     ecx
+0xa31946: pop     esi
+0xa31947: mov     ecx, [ebp+var_10]
+0xa3194a: xor     ecx, ebp; StackCookie
+0xa3194c: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xa31951: mov     esp, ebp
+0xa31953: pop     ebp
+0xa31954: retn
+str at 0x1262460: ascii=b'storage message config auth alert social leaderboard_ro storage_ro' utf16=None
+str at 0x12624a4: ascii=b'Asphalt 8' utf16=None
+str at 0x12624b0: ascii=b'asphaltinfinity' utf16=None
+str at 0x1262530: ascii=b'level' utf16=None
+=== sub_B89750 tail ===
+0xb89900: call    sub_9E6380
+0xb89903: lea     ecx, [ebp+var_140]
+0xb89909: mov     byte ptr [ebp+var_4], 7
+0xb8990d: call    sub_A0CD80
+0xb89912: call    sub_A2E7D0
+0xb89917: mov     esi, eax
+0xb89919: mov     [ebp+var_74], esi
+0xb8991c: push    esi
+0xb8991d: mov     byte ptr [ebp+var_4], 0Ah
+0xb89921: call    sub_A31670
+0xb89926: mov     ebx, eax
+0xb89928: add     esp, 4
+0xb8992b: mov     [ebp+var_7C], ebx
+0xb8992e: mov     byte ptr [ebp+var_4], 0Bh
+0xb89932: test    ebx, ebx
+0xb89934: jz      short loc_B8993C
+0xb89936: mov     ecx, [ebx]
+0xb89938: push    ebx
+0xb89939: call    dword ptr [ecx+4]
+0xb8993c: mov     [ebp+var_C0], ebx
+0xb89942: mov     byte ptr [ebp+var_4], 0Ah
+0xb89946: test    ebx, ebx
+0xb89948: jz      short loc_B89950
+0xb8994a: mov     eax, [ebx]
+0xb8994c: push    ebx
+0xb8994d: call    dword ptr [eax+8]
+0xb89950: mov     byte ptr [ebp+var_4], 7
+0xb89954: test    esi, esi
+0xb89956: jz      short loc_B8995E
+0xb89958: mov     eax, [esi]
+0xb8995a: push    esi
+0xb8995b: call    dword ptr [eax+8]
+0xb8995e: push    ebx
+0xb8995f: mov     byte ptr [ebp+var_4], 0Ch
+0xb89963: call    sub_A31790
+0xb89968: mov     edi, eax
+0xb8996a: add     esp, 4
+0xb8996d: mov     [ebp+var_74], edi
+0xb89970: mov     byte ptr [ebp+var_4], 0Dh
+0xb89974: test    edi, edi
+0xb89976: jz      short loc_B8997E
+0xb89978: mov     ecx, [edi]
+0xb8997a: push    edi
+0xb8997b: call    dword ptr [ecx+4]
+0xb8997e: mov     [ebp+var_BC], edi
+0xb89984: mov     byte ptr [ebp+var_4], 0Ch
+0xb89988: test    edi, edi
+0xb8998a: jz      short loc_B89992
+0xb8998c: mov     eax, [edi]
+0xb8998e: push    edi
+0xb8998f: call    dword ptr [eax+8]
+0xb89992: mov     byte ptr [ebp+var_4], 0Eh
+0xb89996: mov     esi, [ebp+var_14]
+0xb89999: test    esi, esi
+0xb8999b: jz      short loc_B899A1
+0xb8999d: mov     eax, [esi]
+0xb8999f: jmp     short loc_B899A3
+0xb899a1: xor     eax, eax
+0xb899a3: lea     ecx, [eax+1]
+0xb899a6: mov     [ebp+cbMultiByte], ecx
+0xb899a9: test    esi, esi
+0xb899ab: jz      short loc_B899B2
+0xb899ad: mov     eax, [esi+0Ch]
+0xb899b0: jmp     short loc_B899B7
+0xb899b2: mov     eax, offset thatonestringthing
+0xb899b7: push    0; cchWideChar
+0xb899b9: push    0; lpWideCharStr
+0xb899bb: push    ecx; cbMultiByte
+0xb899bc: push    eax; lpMultiByteStr
+0xb899bd: push    0; dwFlags
+0xb899bf: push    0; CodePage
+0xb899c1: call    ds:MultiByteToWideChar; KERNEL32
+0xb899c7: xor     ecx, ecx
+0xb899c9: mov     [ebp+cchWideChar], eax
+0xb899cc: mov     edx, 2
+0xb899d1: mul     edx
+0xb899d3: seto    cl
+0xb899d6: push    1; Size
+0xb899d8: neg     ecx
+0xb899da: or      ecx, eax
+0xb899dc: push    ecx; Count
+0xb899dd: mov     [ebp+string], ecx
+0xb899e0: call    ds:calloc; MSVCR110
+0xb899e6: add     esp, 8
+0xb899e9: cmp     g_MemoryTrackingEnabled, 0
+0xb899f0: mov     ecx, eax
+0xb899f2: mov     [ebp+var_70], ecx
+0xb899f5: jz      short loc_B89A06
+0xb899f7: test    ecx, ecx
+0xb899f9: jz      short loc_B89A06
+0xb899fb: mov     edx, [ebp+string]
+0xb899fe: call    sub_D9EBF0
+0xb89a03: mov     ecx, [ebp+var_70]
+0xb89a06: mov     eax, dword_13C4228
+0xb89a0b: inc     dword_13C4094
+0xb89a11: imul    eax, 8Ch
+0xb89a17: inc     dword_13C4180[eax]
+0xb89a1d: test    esi, esi
+0xb89a1f: jz      short loc_B89A26
+0xb89a21: mov     eax, [esi+0Ch]
+0xb89a24: jmp     short loc_B89A2B
+0xb89a26: mov     eax, offset thatonestringthing
+0xb89a2b: push    [ebp+cchWideChar]; cchWideChar
+0xb89a2e: push    ecx; lpWideCharStr
+0xb89a2f: push    [ebp+cbMultiByte]; cbMultiByte
+0xb89a32: push    eax; lpMultiByteStr
+0xb89a33: push    0; dwFlags
+0xb89a35: push    0; CodePage
+0xb89a37: call    ds:MultiByteToWideChar; KERNEL32
+0xb89a3d: mov     edx, [ebp+var_70]
+0xb89a40: xor     eax, eax
+0xb89a42: mov     [ebp+var_1C], 7
+0xb89a49: mov     [ebp+var_20], 0
+0xb89a50: mov     word ptr [ebp+String], ax
+0xb89a54: cmp     [edx], ax
+0xb89a57: jnz     short loc_B89A5D
+0xb89a59: xor     ecx, ecx
+0xb89a5b: jmp     short loc_B89A75
+0xb89a5d: mov     ecx, edx
+0xb89a5f: lea     eax, [ecx+2]
+0xb89a62: mov     [ebp+string], eax
+0xb89a65: mov     ax, [ecx]
+0xb89a68: add     ecx, 2
+0xb89a6b: test    ax, ax
+0xb89a6e: jnz     short loc_B89A65
+0xb89a70: sub     ecx, [ebp+string]
+0xb89a73: sar     ecx, 1
+0xb89a75: push    ecx; int
+0xb89a76: push    edx; Src
+0xb89a77: lea     ecx, [ebp+String]
+0xb89a7a: call    sub_9E2E60
+0xb89a7f: mov     byte ptr [ebp+var_4], 0Fh
+0xb89a83: cmp     g_MemoryTrackingEnabled, 0
+0xb89a8a: jz      short loc_B89A94
+0xb89a8c: mov     ecx, [ebp+var_70]
+0xb89a8f: call    MemoryManager_UnregisterAllocation
+0xb89a94: push    [ebp+var_70]; Block
+0xb89a97: call    ds:__imp_free; MSVCR110
+0xb89a9d: add     esp, 4
+0xb89aa0: mov     [ebp+var_74], 0
+0xb89aa7: mov     byte ptr [ebp+var_4], 10h
+0xb89aab: mov     edx, [ebp+newString]
+0xb89aae: mov     edx, [edx]
+0xb89ab0: test    edx, edx
+0xb89ab2: jz      short loc_B89AB9
+0xb89ab4: mov     edx, [edx+0Ch]
+0xb89ab7: jmp     short loc_B89ABE
+0xb89ab9: mov     edx, offset thatonestringthing
+0xb89abe: mov     [ebp+var_84], 0Fh
+0xb89ac8: mov     [ebp+var_88], 0
+0xb89ad2: mov     byte ptr [ebp+var_98], 0
+0xb89ad9: cmp     byte ptr [edx], 0
+0xb89adc: jnz     short loc_B89AE2
+0xb89ade: xor     ecx, ecx
+0xb89ae0: jmp     short loc_B89AFA
+0xb89ae2: mov     ecx, edx
+0xb89ae4: lea     eax, [ecx+1]
+0xb89ae7: mov     [ebp+newString], eax
+0xb89aea: lea     ebx, [ebx+0]
+0xb89af0: mov     al, [ecx]
+0xb89af2: inc     ecx
+0xb89af3: test    al, al
+0xb89af5: jnz     short loc_B89AF0
+0xb89af7: sub     ecx, [ebp+newString]
+0xb89afa: push    ecx; Xrc
+0xb89afb: push    edx; retstr
+0xb89afc: lea     ecx, [ebp+var_98]; this
+0xb89b02: call    std__string__some_thing
+0xb89b07: lea     edx, [ebp+var_98]
+0xb89b0d: lea     ecx, [ebp+var_B0]
+0xb89b13: mov     byte ptr [ebp+var_4], 11h
+0xb89b17: call    sub_D51500
+0xb89b1c: mov     byte ptr [ebp+var_4], 12h
+0xb89b20: cmp     dword ptr [eax+14h], 8
+0xb89b24: jb      short loc_B89B28
+0xb89b26: mov     eax, [eax]
+0xb89b28: push    eax; String
+0xb89b29: push    0; int
+0xb89b2b: call    sub_9E1780
+0xb89b30: add     esp, 8
+0xb89b33: mov     [ebp+string], eax
+0xb89b36: mov     byte ptr [ebp+var_4], 16h
+0xb89b3a: test    eax, eax
+0xb89b3c: jz      short loc_B89B60
+0xb89b3e: lea     ecx, [ebp+newString]
+0xb89b41: push    ecx; newString
+0xb89b42: push    eax; string
+0xb89b43: call    WindowsDuplicateString
+0xb89b48: test    eax, eax
+0xb89b4a: jns     short loc_B89B52
+0xb89b4c: push    eax
+0xb89b4d: call    loc_9E1460
+0xb89b52: mov     eax, [ebp+newString]
+0xb89b55: mov     [ebp+var_70], eax
+0xb89b58: mov     [ebp+var_7C], eax
+0xb89b5b: mov     eax, [ebp+string]
+0xb89b5e: jmp     short loc_B89B68
+0xb89b60: xor     ecx, ecx
+0xb89b62: mov     [ebp+var_70], ecx
+0xb89b65: mov     [ebp+var_7C], ecx
+0xb89b68: push    eax; string
+0xb89b69: call    WindowsDeleteString
+0xb89b6e: mov     byte ptr [ebp+var_4], 14h
+0xb89b72: cmp     [ebp+var_9C], 8
+0xb89b79: jb      short loc_B89BA5
+0xb89b7b: mov     eax, [ebp+var_B0]
+0xb89b81: mov     [ebp+string], eax
+0xb89b84: test    eax, eax
+0xb89b86: jz      short loc_B89BA5
+0xb89b88: cmp     g_MemoryTrackingEnabled, 0
+0xb89b8f: jz      short loc_B89B9B
+0xb89b91: mov     ecx, eax
+0xb89b93: call    MemoryManager_UnregisterAllocation
+0xb89b98: mov     eax, [ebp+string]
+0xb89b9b: push    eax; Block
+0xb89b9c: call    ds:__imp_free; MSVCR110
+0xb89ba2: add     esp, 4
+0xb89ba5: xor     eax, eax
+0xb89ba7: mov     byte ptr [ebp+var_4], 0Fh
+0xb89bab: cmp     [ebp+var_84], 10h
+0xb89bb2: mov     [ebp+var_9C], 7
+0xb89bbc: mov     [ebp+var_A0], 0
+0xb89bc6: mov     word ptr [ebp+var_B0], ax
+0xb89bcd: jb      short loc_B89BF9
+0xb89bcf: mov     eax, [ebp+var_98]
+0xb89bd5: mov     [ebp+string], eax
+0xb89bd8: test    eax, eax
+0xb89bda: jz      short loc_B89BF9
+0xb89bdc: cmp     g_MemoryTrackingEnabled, 0
+0xb89be3: jz      short loc_B89BEF
+0xb89be5: mov     ecx, eax
+0xb89be7: call    MemoryManager_UnregisterAllocation
+0xb89bec: mov     eax, [ebp+string]
+0xb89bef: push    eax; Block
+0xb89bf0: call    ds:__imp_free; MSVCR110
+0xb89bf6: add     esp, 4
+0xb89bf9: mov     [ebp+var_84], 0Fh
+0xb89c03: mov     [ebp+var_88], 0
+0xb89c0d: mov     byte ptr [ebp+var_98], 0
+0xb89c14: mov     [ebp+var_74], 0
+0xb89c1b: mov     byte ptr [ebp+var_4], 18h
+0xb89c1f: cmp     [ebp+var_1C], 8
+0xb89c23: lea     eax, [ebp+String]
+0xb89c26: cmovnb  eax, [ebp+String]
+0xb89c2a: push    eax; String
+0xb89c2b: push    0; int
+0xb89c2d: call    sub_9E1780
+0xb89c32: add     esp, 8
+0xb89c35: mov     [ebp+var_74], eax
+0xb89c38: mov     ecx, eax
+0xb89c3a: mov     byte ptr [ebp+var_4], 1Ah
+0xb89c3e: call    sub_A2E930
+0xb89c43: mov     [ebp+string], eax
+0xb89c46: xor     ecx, ecx
+0xb89c48: mov     byte ptr [ebp+var_4], 1Bh
+0xb89c4c: mov     [ebp+cchWideChar], ecx
+0xb89c4f: mov     [ebp+cbMultiByte], ecx
+0xb89c52: test    edi, edi
+0xb89c54: jz      short loc_B89C74
+0xb89c56: mov     ecx, [edi]
+0xb89c58: lea     eax, [ebp+cbMultiByte]
+0xb89c5b: push    eax
+0xb89c5c: push    (offset stru_1262530._Mypair._Myval2._Bx+8)
+0xb89c61: push    edi
+0xb89c62: call    dword ptr [ecx]
+0xb89c64: test    eax, eax
+0xb89c66: jns     short loc_B89C6E
+0xb89c68: push    eax
+0xb89c69: call    loc_9E1460
+0xb89c6e: mov     ecx, [ebp+cbMultiByte]
+0xb89c71: mov     [ebp+cchWideChar], ecx
+0xb89c74: mov     [ebp+var_80], ecx
+0xb89c77: lea     edx, [ebp+var_15]
+0xb89c7a: push    edx
+0xb89c7b: mov     byte ptr [ebp+var_4], 1Ch
+0xb89c7f: push    [ebp+string]
+0xb89c82: mov     eax, [ecx]
+0xb89c84: push    [ebp+var_70]
+0xb89c87: push    ecx
+0xb89c88: call    dword ptr [eax+28h]
+0xb89c8b: test    eax, eax
+0xb89c8d: jns     short loc_B89C95
+0xb89c8f: push    eax
+0xb89c90: call    loc_9E1460
+0xb89c95: mov     byte ptr [ebp+var_4], 1Bh
+0xb89c99: mov     ecx, [ebp+cchWideChar]
+0xb89c9c: push    ecx
+0xb89c9d: mov     eax, [ecx]
+0xb89c9f: call    dword ptr [eax+8]
+0xb89ca2: mov     byte ptr [ebp+var_4], 1Ah
+0xb89ca6: mov     ecx, [ebp+string]
+0xb89ca9: test    ecx, ecx
+0xb89cab: jz      short loc_B89CB3
+0xb89cad: mov     eax, [ecx]
+0xb89caf: push    ecx
+0xb89cb0: call    dword ptr [eax+8]
+0xb89cb3: push    [ebp+var_74]; string
+0xb89cb6: call    WindowsDeleteString
+0xb89cbb: push    [ebp+var_70]; string
+0xb89cbe: call    WindowsDeleteString
+0xb89cc3: mov     byte ptr [ebp+var_4], 0Eh
+0xb89cc7: cmp     [ebp+var_1C], 8
+0xb89ccb: jb      short loc_B89CF4
+0xb89ccd: mov     eax, [ebp+String]
+0xb89cd0: mov     [ebp+var_74], eax
+0xb89cd3: test    eax, eax
+0xb89cd5: jz      short loc_B89CF4
+0xb89cd7: cmp     g_MemoryTrackingEnabled, 0
+0xb89cde: jz      short loc_B89CEA
+0xb89ce0: mov     ecx, eax
+0xb89ce2: call    MemoryManager_UnregisterAllocation
+0xb89ce7: mov     eax, [ebp+var_74]
+0xb89cea: push    eax; Block
+0xb89ceb: call    ds:__imp_free; MSVCR110
+0xb89cf1: add     esp, 4
+0xb89cf4: xor     eax, eax
+0xb89cf6: mov     [ebp+var_1C], 7
+0xb89cfd: mov     [ebp+var_20], 0
+0xb89d04: mov     word ptr [ebp+String], ax
+0xb89d08: mov     byte ptr [ebp+var_4], 0Ch
+0xb89d0c: test    edi, edi
+0xb89d0e: jz      short loc_B89D16
+0xb89d10: mov     eax, [edi]
+0xb89d12: push    edi
+0xb89d13: call    dword ptr [eax+8]
+0xb89d16: mov     byte ptr [ebp+var_4], 7
+0xb89d1a: test    ebx, ebx
+0xb89d1c: jz      short loc_B89D24
+0xb89d1e: mov     eax, [ebx]
+0xb89d20: push    ebx
+0xb89d21: call    dword ptr [eax+8]
+0xb89d24: test    esi, esi
+0xb89d26: jz      short loc_B89D31
+0xb89d28: mov     eax, [esi+1Ch]
+0xb89d2b: test    eax, eax
+0xb89d2d: jz      short loc_B89D31
+0xb89d2f: dec     dword ptr [eax]
+0xb89d31: mov     byte ptr [ebp+var_4], 0
+0xb89d35: mov     eax, [ebp+var_60]
+0xb89d38: lea     ecx, [ebp+var_60]
+0xb89d3b: mov     eax, [eax+1Ch]
+0xb89d3e: call    eax
+0xb89d40: test    al, al
+0xb89d42: jz      short loc_B89D4D
+0xb89d44: mov     eax, [ebp+var_60]
+0xb89d47: lea     ecx, [ebp+var_60]
+0xb89d4a: call    dword ptr [eax+18h]
+0xb89d4d: mov     [ebp+var_60], offset ??_7MemoryStream@stream@jet@@6B@; const jet::stream::MemoryStream::`vftable'
+0xb89d54: lea     eax, [ebp+var_50]
+0xb89d57: mov     [ebp+var_4], 1Dh
+0xb89d5e: mov     [ebp+var_80], eax
+0xb89d61: mov     eax, offset ??_7memblock@ustl@@6B@; const ustl::memblock::`vftable'
+0xb89d66: mov     [ebp+var_50], eax
+0xb89d69: mov     byte ptr [ebp+var_4], 1Eh
+0xb89d6d: cmp     [ebp+var_44], 0
+0xb89d71: jz      short loc_B89D82
+0xb89d73: push    [ebp+var_4C]; Block
+0xb89d76: call    off_13C8AF4
+0xb89d7c: mov     eax, [ebp+var_50]
+0xb89d7f: add     esp, 4
+0xb89d82: lea     ecx, [ebp+var_50]
+0xb89d85: call    dword ptr [eax+4]
+0xb89d88: mov     ecx, [ebp+var_C]
+0xb89d8b: mov     large fs:0, ecx
+0xb89d92: pop     ecx
+0xb89d93: pop     edi
+0xb89d94: pop     esi
+0xb89d95: pop     ebx
+0xb89d96: mov     ecx, [ebp+var_10]
+0xb89d99: xor     ecx, ebp; StackCookie
+0xb89d9b: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xb89da0: mov     esp, ebp
+0xb89da2: pop     ebp
+0xb89da3: retn

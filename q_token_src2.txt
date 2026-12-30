@@ -1,0 +1,805 @@
+=== CUSTOM PY ===
+=== disasm func sub_ED27E0 0xed27e0 ===
+0xed27e0: push    ebp
+0xed27e1: mov     ebp, esp
+0xed27e3: push    0FFFFFFFFh
+0xed27e5: push    offset SEH_9ACE30
+0xed27ea: mov     eax, large fs:0
+0xed27f0: push    eax
+0xed27f1: sub     esp, 24h
+0xed27f4: mov     eax, ___security_cookie
+0xed27f9: xor     eax, ebp
+0xed27fb: mov     [ebp+var_10], eax
+0xed27fe: push    esi
+0xed27ff: push    eax
+0xed2800: lea     eax, [ebp+var_C]
+0xed2803: mov     large fs:0, eax
+0xed2809: mov     esi, ecx
+0xed280b: mov     [ebp+var_20], 971260E0h
+0xed2812: mov     [ebp+var_1C], 4A42F170h
+0xed2819: mov     [ebp+var_18], (offset loc_A955BC+1)
+0xed2820: mov     [ebp+var_14], 0E2DA12B2h
+0xed2827: mov     [ebp+var_24], 0
+0xed282e: lea     eax, [ebp+var_24]
+0xed2831: push    eax
+0xed2832: lea     eax, [ebp+var_20]
+0xed2835: push    eax
+0xed2836: push    offset aWindowsSystemP; "Windows.System.Profile.HardwareIdentifi"...
+0xed283b: mov     [ebp+var_4], 0
+0xed2842: call    sub_114281C
+0xed2847: test    eax, eax
+0xed2849: jns     short loc_ED2851
+0xed284b: push    eax
+0xed284c: call    loc_9E1460
+0xed2851: push    esi
+0xed2852: push    [ebp+var_24]
+0xed2855: call    sub_A31820
+0xed285a: add     esp, 8
+0xed285d: mov     esi, eax
+0xed285f: mov     [ebp+var_4], 0FFFFFFFFh
+0xed2866: mov     edx, [ebp+var_24]
+0xed2869: test    edx, edx
+0xed286b: jz      short loc_ED2873
+0xed286d: mov     ecx, [edx]
+0xed286f: push    edx
+0xed2870: call    dword ptr [ecx+8]
+0xed2873: mov     eax, esi
+0xed2875: mov     ecx, [ebp+var_C]
+0xed2878: mov     large fs:0, ecx
+0xed287f: pop     ecx
+0xed2880: pop     esi
+0xed2881: mov     ecx, [ebp+var_10]
+0xed2884: xor     ecx, ebp; StackCookie
+0xed2886: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xed288b: mov     esp, ebp
+0xed288d: pop     ebp
+0xed288e: retn
+   str ref at 0xed27f4: b'N'
+   str ref at 0xed2836: b'Windows.System.Profile.HardwareIdentification'
+   str ref at 0xed2842: b'U'
+   str ref at 0xed2849: b'V'
+   str ref at 0xed284c: b'U'
+   str ref at 0xed2855: b'U'
+   str ref at 0xed2886: b';\r'
+   str ref at 0x11b7f24: b'U'
+   str ref at 0x11b7f2f: b'U'
+   str ref at 0x11b7f3a: b'U'
+   str ref at 0x11b7f4d: b';\r'
+   str ref at 0x11b7f57: b';\r'
+   str ref at 0x11b7f5c: b'"'
+=== disasm func sub_ED2940 0xed2940 ===
+0xed2940: push    ebp
+0xed2941: mov     ebp, esp
+0xed2943: push    0FFFFFFFFh
+0xed2945: push    offset SEH_8F2940
+0xed294a: mov     eax, large fs:0
+0xed2950: push    eax
+0xed2951: sub     esp, 24h
+0xed2954: mov     eax, ___security_cookie
+0xed2959: xor     eax, ebp
+0xed295b: mov     [ebp+var_10], eax
+0xed295e: push    esi
+0xed295f: push    eax
+0xed2960: lea     eax, [ebp+var_C]
+0xed2963: mov     large fs:0, eax
+0xed2969: mov     [ebp+var_20], 6B5E0516h
+0xed2970: mov     [ebp+var_1C], 4F0ADE96h
+0xed2977: mov     [ebp+var_18], 0C9DC578Dh
+0xed297e: mov     [ebp+var_14], 766CE3DAh
+0xed2985: mov     [ebp+var_24], 0
+0xed298c: lea     eax, [ebp+var_24]
+0xed298f: push    eax
+0xed2990: lea     eax, [ebp+var_20]
+0xed2993: push    eax
+0xed2994: push    offset aWindowsSecurit_1; "Windows.Security.Cryptography.Core.Hash"...
+0xed2999: mov     [ebp+var_4], 0
+0xed29a0: call    sub_114281C
+0xed29a5: test    eax, eax
+0xed29a7: jns     short loc_ED29AF
+0xed29a9: push    eax
+0xed29aa: call    loc_9E1460
+0xed29af: push    [ebp+var_24]
+0xed29b2: call    sub_A318C0
+0xed29b7: add     esp, 4
+0xed29ba: mov     esi, eax
+0xed29bc: push    0; string
+0xed29be: call    WindowsDeleteString
+0xed29c3: push    0; string
+0xed29c5: call    WindowsDeleteString
+0xed29ca: mov     [ebp+var_4], 0FFFFFFFFh
+0xed29d1: mov     ecx, [ebp+var_24]
+0xed29d4: test    ecx, ecx
+0xed29d6: jz      short loc_ED29DE
+0xed29d8: mov     eax, [ecx]
+0xed29da: push    ecx
+0xed29db: call    dword ptr [eax+8]
+0xed29de: mov     eax, esi
+0xed29e0: mov     ecx, [ebp+var_C]
+0xed29e3: mov     large fs:0, ecx
+0xed29ea: pop     ecx
+0xed29eb: pop     esi
+0xed29ec: mov     ecx, [ebp+var_10]
+0xed29ef: xor     ecx, ebp; StackCookie
+0xed29f1: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xed29f6: mov     esp, ebp
+0xed29f8: pop     ebp
+0xed29f9: retn
+   str ref at 0xed2954: b'N'
+   str ref at 0xed2994: b'Windows.Security.Cryptography.Core.HashAlgorithmNames'
+   str ref at 0xed29a0: b'U'
+   str ref at 0xed29aa: b'U'
+   str ref at 0xed29b2: b'U'
+   str ref at 0xed29f1: b';\r'
+   str ref at 0x11bb054: b'U'
+   str ref at 0x11bb05f: b'U'
+   str ref at 0x11bb06a: b'U'
+   str ref at 0x11bb07d: b';\r'
+   str ref at 0x11bb087: b';\r'
+   str ref at 0x11bb08c: b'"'
+=== disasm func sub_ED2890 0xed2890 ===
+0xed2890: push    ebp
+0xed2891: mov     ebp, esp
+0xed2893: push    0FFFFFFFFh
+0xed2895: push    offset SEH_9ACE30
+0xed289a: mov     eax, large fs:0
+0xed28a0: push    eax
+0xed28a1: sub     esp, 24h
+0xed28a4: mov     eax, ___security_cookie
+0xed28a9: xor     eax, ebp
+0xed28ab: mov     [ebp+var_10], eax
+0xed28ae: push    esi
+0xed28af: push    eax
+0xed28b0: lea     eax, [ebp+var_C]
+0xed28b3: mov     large fs:0, eax
+0xed28b9: mov     esi, ecx
+0xed28bb: mov     [ebp+var_20], 9FAC9741h
+0xed28c2: mov     [ebp+var_1C], 43365CC4h
+0xed28c9: mov     [ebp+var_18], 126238AEh
+0xed28d0: mov     [ebp+var_14], 5A915AB7h
+0xed28d7: mov     [ebp+var_24], 0
+0xed28de: lea     eax, [ebp+var_24]
+0xed28e1: push    eax
+0xed28e2: lea     eax, [ebp+var_20]
+0xed28e5: push    eax
+0xed28e6: push    offset aWindowsSecurit_0; "Windows.Security.Cryptography.Core.Hash"...
+0xed28eb: mov     [ebp+var_4], 0
+0xed28f2: call    sub_114281C
+0xed28f7: test    eax, eax
+0xed28f9: jns     short loc_ED2901
+0xed28fb: push    eax
+0xed28fc: call    loc_9E1460
+0xed2901: push    esi
+0xed2902: push    [ebp+var_24]
+0xed2905: call    sub_A31820
+0xed290a: add     esp, 8
+0xed290d: mov     esi, eax
+0xed290f: mov     [ebp+var_4], 0FFFFFFFFh
+0xed2916: mov     edx, [ebp+var_24]
+0xed2919: test    edx, edx
+0xed291b: jz      short loc_ED2923
+0xed291d: mov     ecx, [edx]
+0xed291f: push    edx
+0xed2920: call    dword ptr [ecx+8]
+0xed2923: mov     eax, esi
+0xed2925: mov     ecx, [ebp+var_C]
+0xed2928: mov     large fs:0, ecx
+0xed292f: pop     ecx
+0xed2930: pop     esi
+0xed2931: mov     ecx, [ebp+var_10]
+0xed2934: xor     ecx, ebp; StackCookie
+0xed2936: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xed293b: mov     esp, ebp
+0xed293d: pop     ebp
+0xed293e: retn
+   str ref at 0xed28a4: b'N'
+   str ref at 0xed28e6: b'Windows.Security.Cryptography.Core.HashAlgorithmProvider'
+   str ref at 0xed28f2: b'U'
+   str ref at 0xed28f9: b'V'
+   str ref at 0xed28fc: b'U'
+   str ref at 0xed2905: b'U'
+   str ref at 0xed2936: b';\r'
+   str ref at 0x11b7f24: b'U'
+   str ref at 0x11b7f2f: b'U'
+   str ref at 0x11b7f3a: b'U'
+   str ref at 0x11b7f4d: b';\r'
+   str ref at 0x11b7f57: b';\r'
+   str ref at 0x11b7f5c: b'"'
+=== disasm func sub_AAA250 0xaaa250 ===
+0xaaa250: push    ebp
+0xaaa251: mov     ebp, esp
+0xaaa253: push    0FFFFFFFFh
+0xaaa255: push    offset SEH_9AE410
+0xaaa25a: mov     eax, large fs:0
+0xaaa260: push    eax
+0xaaa261: sub     esp, 8
+0xaaa264: mov     eax, ___security_cookie
+0xaaa269: xor     eax, ebp
+0xaaa26b: mov     [ebp+var_10], eax
+0xaaa26e: push    esi
+0xaaa26f: push    eax
+0xaaa270: lea     eax, [ebp+var_C]
+0xaaa273: mov     large fs:0, eax
+0xaaa279: mov     ecx, [ebp+arg_0]
+0xaaa27c: mov     [ebp+var_14], 0
+0xaaa283: lea     edx, [ebp+var_14]
+0xaaa286: mov     [ebp+var_4], 0
+0xaaa28d: mov     eax, [ecx]
+0xaaa28f: push    edx
+0xaaa290: push    ecx
+0xaaa291: call    dword ptr [eax+24h]
+0xaaa294: test    eax, eax
+0xaaa296: jns     short loc_AAA29E
+0xaaa298: push    eax
+0xaaa299: call    loc_9E1460
+0xaaa29e: mov     edx, [ebp+var_14]
+0xaaa2a1: mov     esi, edx
+0xaaa2a3: test    edx, edx
+0xaaa2a5: jz      short loc_AAA2B0
+0xaaa2a7: mov     eax, [edx]
+0xaaa2a9: push    edx
+0xaaa2aa: call    dword ptr [eax+4]
+0xaaa2ad: mov     edx, [ebp+var_14]
+0xaaa2b0: mov     [ebp+var_4], 0FFFFFFFFh
+0xaaa2b7: test    edx, edx
+0xaaa2b9: jz      short loc_AAA2C1
+0xaaa2bb: mov     ecx, [edx]
+0xaaa2bd: push    edx
+0xaaa2be: call    dword ptr [ecx+8]
+0xaaa2c1: mov     eax, esi
+0xaaa2c3: mov     ecx, [ebp+var_C]
+0xaaa2c6: mov     large fs:0, ecx
+0xaaa2cd: pop     ecx
+0xaaa2ce: pop     esi
+0xaaa2cf: mov     ecx, [ebp+var_10]
+0xaaa2d2: xor     ecx, ebp; StackCookie
+0xaaa2d4: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xaaa2d9: mov     esp, ebp
+0xaaa2db: pop     ebp
+0xaaa2dc: retn
+   str ref at 0xaaa264: b'N'
+   str ref at 0xaaa299: b'U'
+   str ref at 0xaaa2d4: b';\r'
+   str ref at 0x1169734: b'U'
+   str ref at 0x1169747: b';\r'
+   str ref at 0x1169751: b';\r'
+   str ref at 0x1169756: b'"'
+=== disasm func sub_D70350 0xd70350 ===
+0xd70350: push    ebp
+0xd70351: mov     ebp, esp
+0xd70353: push    0FFFFFFFFh
+0xd70355: push    offset SEH_9AE410
+0xd7035a: mov     eax, large fs:0
+0xd70360: push    eax
+0xd70361: sub     esp, 8
+0xd70364: mov     eax, ___security_cookie
+0xd70369: xor     eax, ebp
+0xd7036b: mov     [ebp+var_10], eax
+0xd7036e: push    esi
+0xd7036f: push    eax
+0xd70370: lea     eax, [ebp+var_C]
+0xd70373: mov     large fs:0, eax
+0xd70379: mov     ecx, [ebp+arg_0]
+0xd7037c: mov     [ebp+var_14], 0
+0xd70383: lea     edx, [ebp+var_14]
+0xd70386: mov     [ebp+var_4], 0
+0xd7038d: mov     eax, [ecx]
+0xd7038f: push    edx
+0xd70390: push    ecx
+0xd70391: call    dword ptr [eax+1Ch]
+0xd70394: test    eax, eax
+0xd70396: jns     short loc_D7039E
+0xd70398: push    eax
+0xd70399: call    loc_9E1460
+0xd7039e: mov     edx, [ebp+var_14]
+0xd703a1: mov     esi, edx
+0xd703a3: test    edx, edx
+0xd703a5: jz      short loc_D703B0
+0xd703a7: mov     eax, [edx]
+0xd703a9: push    edx
+0xd703aa: call    dword ptr [eax+4]
+0xd703ad: mov     edx, [ebp+var_14]
+0xd703b0: mov     [ebp+var_4], 0FFFFFFFFh
+0xd703b7: test    edx, edx
+0xd703b9: jz      short loc_D703C1
+0xd703bb: mov     ecx, [edx]
+0xd703bd: push    edx
+0xd703be: call    dword ptr [ecx+8]
+0xd703c1: mov     eax, esi
+0xd703c3: mov     ecx, [ebp+var_C]
+0xd703c6: mov     large fs:0, ecx
+0xd703cd: pop     ecx
+0xd703ce: pop     esi
+0xd703cf: mov     ecx, [ebp+var_10]
+0xd703d2: xor     ecx, ebp; StackCookie
+0xd703d4: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xd703d9: mov     esp, ebp
+0xd703db: pop     ebp
+0xd703dc: retn
+   str ref at 0xd70364: b'N'
+   str ref at 0xd70399: b'U'
+   str ref at 0xd703d4: b';\r'
+   str ref at 0x1169734: b'U'
+   str ref at 0x1169747: b';\r'
+   str ref at 0x1169751: b';\r'
+   str ref at 0x1169756: b'"'
+=== disasm func sub_ED2A00 0xed2a00 ===
+0xed2a00: push    ebp
+0xed2a01: mov     ebp, esp
+0xed2a03: push    0FFFFFFFFh
+0xed2a05: push    offset SEH_8F2940
+0xed2a0a: mov     eax, large fs:0
+0xed2a10: push    eax
+0xed2a11: sub     esp, 24h
+0xed2a14: mov     eax, ___security_cookie
+0xed2a19: xor     eax, ebp
+0xed2a1b: mov     [ebp+var_10], eax
+0xed2a1e: push    esi
+0xed2a1f: push    eax
+0xed2a20: lea     eax, [ebp+var_C]
+0xed2a23: mov     large fs:0, eax
+0xed2a29: mov     esi, ecx
+0xed2a2b: mov     [ebp+var_20], 320B7E22h
+0xed2a32: mov     [ebp+var_1C], 4CDF3CB0h
+0xed2a39: mov     [ebp+var_18], 281D6386h
+0xed2a40: mov     [ebp+var_14], 0EB650091h
+0xed2a47: mov     [ebp+var_24], 0
+0xed2a4e: lea     eax, [ebp+var_24]
+0xed2a51: push    eax
+0xed2a52: lea     eax, [ebp+var_20]
+0xed2a55: push    eax
+0xed2a56: push    offset aWindowsSecurit_2; "Windows.Security.Cryptography.Cryptogra"...
+0xed2a5b: mov     [ebp+var_4], 0
+0xed2a62: call    sub_114281C
+0xed2a67: test    eax, eax
+0xed2a69: jns     short loc_ED2A71
+0xed2a6b: push    eax
+0xed2a6c: call    loc_9E1460
+0xed2a71: push    esi
+0xed2a72: push    [ebp+var_24]
+0xed2a75: call    sub_ED2E10
+0xed2a7a: add     esp, 8
+0xed2a7d: mov     esi, eax
+0xed2a7f: push    0; string
+0xed2a81: call    WindowsDeleteString
+0xed2a86: push    0; string
+0xed2a88: call    WindowsDeleteString
+0xed2a8d: mov     [ebp+var_4], 0FFFFFFFFh
+0xed2a94: mov     ecx, [ebp+var_24]
+0xed2a97: test    ecx, ecx
+0xed2a99: jz      short loc_ED2AA1
+0xed2a9b: mov     eax, [ecx]
+0xed2a9d: push    ecx
+0xed2a9e: call    dword ptr [eax+8]
+0xed2aa1: mov     eax, esi
+0xed2aa3: mov     ecx, [ebp+var_C]
+0xed2aa6: mov     large fs:0, ecx
+0xed2aad: pop     ecx
+0xed2aae: pop     esi
+0xed2aaf: mov     ecx, [ebp+var_10]
+0xed2ab2: xor     ecx, ebp; StackCookie
+0xed2ab4: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xed2ab9: mov     esp, ebp
+0xed2abb: pop     ebp
+0xed2abc: retn
+   str ref at 0xed2a14: b'N'
+   str ref at 0xed2a56: b'Windows.Security.Cryptography.CryptographicBuffer'
+   str ref at 0xed2a62: b'U'
+   str ref at 0xed2a69: b'V'
+   str ref at 0xed2a6c: b'U'
+   str ref at 0xed2a75: b'U'
+   str ref at 0xed2ab4: b';\r'
+   str ref at 0x11bb054: b'U'
+   str ref at 0x11bb05f: b'U'
+   str ref at 0x11bb06a: b'U'
+   str ref at 0x11bb07d: b';\r'
+   str ref at 0x11bb087: b';\r'
+   str ref at 0x11bb08c: b'"'
+=== disasm func sub_A31700 0xa31700 ===
+0xa31700: push    ebp
+0xa31701: mov     ebp, esp
+0xa31703: push    0FFFFFFFFh
+0xa31705: push    offset SEH_9AE410
+0xa3170a: mov     eax, large fs:0
+0xa31710: push    eax
+0xa31711: sub     esp, 8
+0xa31714: mov     eax, ___security_cookie
+0xa31719: xor     eax, ebp
+0xa3171b: mov     [ebp+var_10], eax
+0xa3171e: push    esi
+0xa3171f: push    eax
+0xa31720: lea     eax, [ebp+var_C]
+0xa31723: mov     large fs:0, eax
+0xa31729: mov     ecx, [ebp+arg_0]
+0xa3172c: mov     [ebp+var_14], 0
+0xa31733: lea     edx, [ebp+var_14]
+0xa31736: mov     [ebp+var_4], 0
+0xa3173d: mov     eax, [ecx]
+0xa3173f: push    edx
+0xa31740: push    ecx
+0xa31741: call    dword ptr [eax+18h]
+0xa31744: test    eax, eax
+0xa31746: jns     short loc_A3174E
+0xa31748: push    eax
+0xa31749: call    loc_9E1460
+0xa3174e: mov     edx, [ebp+var_14]
+0xa31751: mov     esi, edx
+0xa31753: test    edx, edx
+0xa31755: jz      short loc_A31760
+0xa31757: mov     eax, [edx]
+0xa31759: push    edx
+0xa3175a: call    dword ptr [eax+4]
+0xa3175d: mov     edx, [ebp+var_14]
+0xa31760: mov     [ebp+var_4], 0FFFFFFFFh
+0xa31767: test    edx, edx
+0xa31769: jz      short loc_A31771
+0xa3176b: mov     ecx, [edx]
+0xa3176d: push    edx
+0xa3176e: call    dword ptr [ecx+8]
+0xa31771: mov     eax, esi
+0xa31773: mov     ecx, [ebp+var_C]
+0xa31776: mov     large fs:0, ecx
+0xa3177d: pop     ecx
+0xa3177e: pop     esi
+0xa3177f: mov     ecx, [ebp+var_10]
+0xa31782: xor     ecx, ebp; StackCookie
+0xa31784: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xa31789: mov     esp, ebp
+0xa3178b: pop     ebp
+0xa3178c: retn
+   str ref at 0xa31714: b'N'
+   str ref at 0xa31749: b'U'
+   str ref at 0xa31784: b';\r'
+   str ref at 0x1169734: b'U'
+   str ref at 0x1169747: b';\r'
+   str ref at 0x1169751: b';\r'
+   str ref at 0x1169756: b'"'
+=== disasm func sub_D51500 0xd51500 ===
+0xd51500: push    ebp
+0xd51501: mov     ebp, esp
+0xd51503: sub     esp, 14h
+0xd51506: push    ebx
+0xd51507: push    esi
+0xd51508: mov     esi, edx
+0xd5150a: push    edi
+0xd5150b: mov     eax, [esi+10h]
+0xd5150e: inc     eax
+0xd5150f: cmp     dword ptr [esi+14h], 10h
+0xd51513: mov     ebx, ecx
+0xd51515: mov     [ebp+var_10], 0
+0xd5151c: mov     [ebp+cbMultiByte], eax
+0xd5151f: jb      short loc_D51525
+0xd51521: mov     ecx, [esi]
+0xd51523: jmp     short loc_D51527
+0xd51525: mov     ecx, esi
+0xd51527: push    0; cchWideChar
+0xd51529: push    0; lpWideCharStr
+0xd5152b: push    eax; cbMultiByte
+0xd5152c: push    ecx; lpMultiByteStr
+0xd5152d: push    0; dwFlags
+0xd5152f: push    0; CodePage
+0xd51531: call    ds:MultiByteToWideChar; KERNEL32
+0xd51537: xor     ecx, ecx
+0xd51539: mov     [ebp+cchWideChar], eax
+0xd5153c: mov     edx, 2
+0xd51541: mul     edx
+0xd51543: seto    cl
+0xd51546: push    1; Size
+0xd51548: neg     ecx
+0xd5154a: or      ecx, eax
+0xd5154c: push    ecx; Count
+0xd5154d: mov     [ebp+var_4], ecx
+0xd51550: call    ds:calloc; MSVCR110
+0xd51556: add     esp, 8
+0xd51559: cmp     g_MemoryTrackingEnabled, 0
+0xd51560: mov     edi, eax
+0xd51562: jz      short loc_D51572
+0xd51564: test    edi, edi
+0xd51566: jz      short loc_D51572
+0xd51568: mov     edx, [ebp+var_4]
+0xd5156b: mov     ecx, edi
+0xd5156d: call    sub_D9EBF0
+0xd51572: mov     eax, dword_13C4228
+0xd51577: inc     dword_13C4094
+0xd5157d: imul    eax, 8Ch
+0xd51583: inc     dword_13C4180[eax]
+0xd51589: cmp     dword ptr [esi+14h], 10h
+0xd5158d: jb      short loc_D51591
+0xd5158f: mov     esi, [esi]
+0xd51591: push    [ebp+cchWideChar]; cchWideChar
+0xd51594: push    edi; lpWideCharStr
+0xd51595: push    [ebp+cbMultiByte]; cbMultiByte
+0xd51598: push    esi; lpMultiByteStr
+0xd51599: push    0; dwFlags
+0xd5159b: push    0; CodePage
+0xd5159d: call    ds:MultiByteToWideChar; KERNEL32
+0xd515a3: push    edi; Src
+0xd515a4: mov     ecx, ebx
+0xd515a6: call    sub_B8AAA0
+0xd515ab: test    edi, edi
+0xd515ad: jz      short loc_D515C9
+0xd515af: cmp     g_MemoryTrackingEnabled, 0
+0xd515b6: jz      short loc_D515BF
+0xd515b8: mov     ecx, edi
+0xd515ba: call    MemoryManager_UnregisterAllocation
+0xd515bf: push    edi; Block
+0xd515c0: call    ds:__imp_free; MSVCR110
+0xd515c6: add     esp, 4
+0xd515c9: pop     edi
+0xd515ca: pop     esi
+0xd515cb: mov     eax, ebx
+0xd515cd: pop     ebx
+0xd515ce: mov     esp, ebp
+0xd515d0: pop     ebp
+0xd515d1: retn
+   str ref at 0xd51523: b'j'
+   str ref at 0xd5156d: b'U'
+   str ref at 0xd515a6: b'U'
+   str ref at 0xd515ad: b'_^'
+   str ref at 0xd515b6: b'W'
+   str ref at 0xd515ba: b'U'
+=== sub_B8AB10 disasm ===
+0xb8ab10: push    ebp
+0xb8ab11: mov     ebp, esp
+0xb8ab13: push    0FFFFFFFFh
+0xb8ab15: push    offset SEH_5AAB10
+0xb8ab1a: mov     eax, large fs:0
+0xb8ab20: push    eax
+0xb8ab21: sub     esp, 0A4h
+0xb8ab27: mov     eax, ___security_cookie
+0xb8ab2c: xor     eax, ebp
+0xb8ab2e: mov     [ebp+var_14], eax
+0xb8ab31: push    esi
+0xb8ab32: push    edi
+0xb8ab33: push    eax
+0xb8ab34: lea     eax, [ebp+var_C]
+0xb8ab37: mov     large fs:0, eax
+0xb8ab3d: mov     esi, ecx
+0xb8ab3f: mov     edi, [ebp+arg_0]
+0xb8ab42: sub     esp, 8
+0xb8ab45: lea     ecx, [ebp+var_AC]
+0xb8ab4b: mov     [ebp+var_B0], 0
+0xb8ab55: mov     [ebp+var_70], 0
+0xb8ab5c: call    sub_B31B00
+0xb8ab61: mov     [ebp+var_4], 0
+0xb8ab68: push    dword ptr [esi+0Ch]
+0xb8ab6b: push    ecx
+0xb8ab6c: push    dword ptr [esi+8]
+0xb8ab6f: push    ecx
+0xb8ab70: push    dword ptr [esi+4]
+0xb8ab73: push    ecx
+0xb8ab74: push    dword ptr [esi]
+0xb8ab76: lea     ecx, [ebp+var_AC]
+0xb8ab7c: call    ds:??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@I@Z; MSVCP110
+0xb8ab82: mov     edx, offset asc_125F1C4; " "
+0xb8ab87: mov     ecx, eax
+0xb8ab89: call    sub_B31070
+0xb8ab8e: add     esp, 4
+0xb8ab91: mov     ecx, eax
+0xb8ab93: call    ds:??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@I@Z; MSVCP110
+0xb8ab99: mov     edx, offset asc_125F1C4; " "
+0xb8ab9e: mov     ecx, eax
+0xb8aba0: call    sub_B31070
+0xb8aba5: add     esp, 4
+0xb8aba8: mov     ecx, eax
+0xb8abaa: call    ds:??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@I@Z; MSVCP110
+0xb8abb0: mov     edx, offset asc_125F1C4; " "
+0xb8abb5: mov     ecx, eax
+0xb8abb7: call    sub_B31070
+0xb8abbc: add     esp, 4
+0xb8abbf: mov     ecx, eax
+0xb8abc1: call    ds:??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@I@Z; MSVCP110
+0xb8abc7: push    edi; void *
+0xb8abc8: lea     ecx, [ebp+var_AC]
+0xb8abce: call    sub_B31000
+0xb8abd3: mov     eax, [ebp+var_AC]
+0xb8abd9: mov     eax, [eax+4]
+0xb8abdc: mov     [ebp+eax+var_AC], offset ??_7?$basic_ostringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@6B@; const std::ostringstream::`vftable'
+0xb8abe7: mov     eax, [ebp+var_AC]
+0xb8abed: mov     ecx, [eax+4]
+0xb8abf0: lea     eax, [ecx-50h]
+0xb8abf3: mov     [ebp+ecx+var_B0], eax
+0xb8abfa: lea     ecx, [ebp+var_A8]
+0xb8ac00: call    sub_B31A70
+0xb8ac05: mov     ecx, [ebp+var_AC]
+0xb8ac0b: mov     edx, [ecx+4]
+0xb8ac0e: mov     ecx, ds:??_7?$basic_ostream@DU?$char_traits@D@std@@@std@@6B@; MSVCP110
+0xb8ac14: mov     [ebp+edx+var_AC], ecx
+0xb8ac1b: mov     ecx, [ebp+var_AC]
+0xb8ac21: mov     edx, [ecx+4]
+0xb8ac24: lea     ecx, [edx-8]
+0xb8ac27: mov     [ebp+edx+var_B0], ecx
+0xb8ac2e: lea     ecx, [ebp+var_5C]
+0xb8ac31: call    ds:??1?$basic_ios@DU?$char_traits@D@std@@@std@@UAE@XZ; MSVCP110
+0xb8ac37: mov     eax, edi
+0xb8ac39: mov     ecx, [ebp+var_C]
+0xb8ac3c: mov     large fs:0, ecx
+0xb8ac43: pop     ecx
+0xb8ac44: pop     edi
+0xb8ac45: pop     esi
+0xb8ac46: mov     ecx, [ebp+var_14]
+0xb8ac49: xor     ecx, ebp; StackCookie
+0xb8ac4b: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xb8ac50: mov     esp, ebp
+0xb8ac52: pop     ebp
+0xb8ac53: retn    4
+=== CheckStoredToken compare region 0xb8a280..0xb8a325 ===
+0xb8a280: mov     esi, [esp+0E4h+var_78]
+0xb8a281: test    esi, esi
+0xb8a283: jz      short loc_B8A29F
+0xb8a285: cmp     g_MemoryTrackingEnabled, 0
+0xb8a28c: jz      short loc_B8A295
+0xb8a28e: mov     ecx, esi
+0xb8a290: call    MemoryManager_UnregisterAllocation
+0xb8a295: push    esi; Block
+0xb8a296: call    ds:__imp_free; MSVCR110
+0xb8a29c: add     esp, 4
+0xb8a29f: mov     byte ptr [esp+0E4h+var_4], 10h
+0xb8a2a7: cmp     [esp+0E4h+var_24], 10h
+0xb8a2af: mov     [esp+0E4h+var_64], 0Fh
+0xb8a2ba: mov     [esp+0E4h+var_68], 0
+0xb8a2c2: mov     byte ptr [esp+0E4h+var_78], 0
+0xb8a2c7: jb      short loc_B8A2EE
+0xb8a2c9: mov     esi, [esp+0E4h+var_38]
+0xb8a2d0: test    esi, esi
+0xb8a2d2: jz      short loc_B8A2EE
+0xb8a2d4: cmp     g_MemoryTrackingEnabled, 0
+0xb8a2db: jz      short loc_B8A2E4
+0xb8a2dd: mov     ecx, esi
+0xb8a2df: call    MemoryManager_UnregisterAllocation
+0xb8a2e4: push    esi; Block
+0xb8a2e5: call    ds:__imp_free; MSVCR110
+0xb8a2eb: add     esp, 4
+0xb8a2ee: mov     eax, [esp+0E4h+var_50]
+0xb8a2f5: test    eax, eax
+0xb8a2f7: jz      short loc_B8A2FE
+0xb8a2f9: mov     eax, [eax+8]
+0xb8a2fc: jmp     short loc_B8A300
+0xb8a2fe: xor     eax, eax
+0xb8a300: mov     esi, [esp+0E4h+var_4C]
+0xb8a307: test    esi, esi
+0xb8a309: jz      short loc_B8A310
+0xb8a30b: mov     ecx, [esi+8]
+0xb8a30e: jmp     short loc_B8A312
+0xb8a310: xor     ecx, ecx
+0xb8a312: push    [esp+0E4h+var_CC]; string
+0xb8a316: cmp     eax, ecx
+0xb8a318: setz    byte ptr [esp+0E8h+var_54+3]
+0xb8a320: call    WindowsDeleteString
+=== CheckStoredToken key build 0xb89f80..0xba0200? find call to sub_D51500 ===
+=== CheckStoredToken 0xb8a240..0xb8a290 ===
+0xb8a240: mov     ecx, eax
+0xb8a241: mov     byte ptr [esp+0E8h+var_4], 16h
+0xb8a249: call    sub_B8AB10
+0xb8a24e: mov     byte ptr [esp+0E4h+var_4], 17h
+0xb8a256: cmp     dword ptr [eax+14h], 10h
+0xb8a25a: jb      short loc_B8A25E
+0xb8a25c: mov     eax, [eax]
+0xb8a25e: push    eax
+0xb8a25f: lea     ecx, [esp+0E8h+var_4C]
+0xb8a266: call    String_AssignCString
+0xb8a26b: mov     byte ptr [esp+0E4h+var_4], 16h
+0xb8a273: cmp     [esp+0E4h+var_64], 10h
+0xb8a27b: jb      short loc_B8A29F
+0xb8a27d: mov     esi, [esp+0E4h+var_78]
+0xb8a281: test    esi, esi
+0xb8a283: jz      short loc_B8A29F
+0xb8a285: cmp     g_MemoryTrackingEnabled, 0
+0xb8a28c: jz      short loc_B8A295
+0xb8a28e: mov     ecx, esi
+=== sub_ED1B20 disasm around calls ===
+0xed1b20: push    ebx
+0xed1b21: mov     ebx, esp
+0xed1b23: sub     esp, 8
+0xed1b26: and     esp, 0FFFFFFF0h
+0xed1b29: add     esp, 4
+0xed1b2c: push    ebp
+0xed1b2d: mov     ebp, [ebx+4]
+0xed1b30: mov     [esp+0Ch+var_8], ebp
+0xed1b34: mov     ebp, esp
+0xed1b36: push    0FFFFFFFFh
+0xed1b38: push    offset loc_11D20A1
+0xed1b3d: mov     eax, large fs:0
+0xed1b43: push    eax
+0xed1b44: push    ebx
+0xed1b45: sub     esp, 58h
+0xed1b48: mov     eax, ___security_cookie
+0xed1b4d: xor     eax, ebp
+0xed1b4f: mov     [ebp-14h], eax
+0xed1b52: push    esi
+0xed1b53: push    edi
+0xed1b54: push    eax
+0xed1b55: lea     eax, [ebp-0Ch]
+0xed1b58: mov     large fs:0, eax
+0xed1b5e: xorps   xmm0, xmm0
+0xed1b61: xor     ecx, ecx
+0xed1b63: movdqa  xmmword ptr [ebp-30h], xmm0
+0xed1b68: call    sub_ED27E0
+0xed1b6d: mov     [ebp-54h], eax
+0xed1b70: mov     dword ptr [ebp-4], 1
+0xed1b77: call    sub_ED2940
+0xed1b7c: mov     esi, eax
+0xed1b7e: mov     [ebp-50h], esi
+0xed1b81: mov     ecx, esi
+0xed1b83: mov     byte ptr [ebp-4], 2
+0xed1b87: call    sub_ED2890
+0xed1b8c: mov     edi, eax
+0xed1b8e: mov     [ebp-50h], edi
+0xed1b91: push    esi; string
+0xed1b92: call    WindowsDeleteString
+0xed1b97: push    edi
+0xed1b98: mov     byte ptr [ebp-4], 4
+0xed1b9c: call    sub_AAA250
+0xed1ba1: mov     edi, eax
+0xed1ba3: add     esp, 4
+0xed1ba6: mov     [ebp-58h], edi
+0xed1ba9: mov     byte ptr [ebp-4], 6
+0xed1bad: push    dword ptr [ebp-54h]
+0xed1bb0: call    sub_A31700
+0xed1bb5: mov     esi, eax
+0xed1bb7: add     esp, 4
+0xed1bba: mov     [ebp-4Ch], esi
+0xed1bbd: mov     byte ptr [ebp-4], 7
+0xed1bc1: mov     ecx, [edi]
+0xed1bc3: push    esi
+0xed1bc4: push    edi
+0xed1bc5: call    dword ptr [ecx+18h]
+0xed1bc8: test    eax, eax
+0xed1bca: jns     short loc_ED1BD2
+0xed1bcc: push    eax
+0xed1bcd: call    loc_9E1460
+0xed1bd2: mov     byte ptr [ebp-4], 6
+0xed1bd6: test    esi, esi
+0xed1bd8: jz      short loc_ED1BE0
+0xed1bda: mov     eax, [esi]
+0xed1bdc: push    esi
+0xed1bdd: call    dword ptr [eax+8]
+0xed1be0: push    edi
+0xed1be1: call    sub_D70350
+0xed1be6: mov     esi, eax
+0xed1be8: add     esp, 4
+0xed1beb: mov     [ebp-4Ch], esi
+0xed1bee: mov     ecx, esi
+0xed1bf0: mov     byte ptr [ebp-4], 8
+0xed1bf4: call    sub_ED2A00
+0xed1bf9: mov     [ebp-4Ch], eax
+0xed1bfc: push    0; string
+0xed1bfe: call    WindowsDeleteString
+0xed1c03: mov     byte ptr [ebp-4], 6
+0xed1c07: test    esi, esi
+0xed1c09: jz      short loc_ED1C11
+0xed1c0b: mov     ecx, [esi]
+0xed1c0d: push    esi
+0xed1c0e: call    dword ptr [ecx+8]
+0xed1c11: push    0; length
+0xed1c13: mov     byte ptr [ebp-4], 0Ah
+0xed1c17: push    dword ptr [ebp-4Ch]; string
+0xed1c1a: call    WindowsGetStringRawBuffer
+0xed1c1f: push    dword ptr [ebp-4Ch]; string
+0xed1c22: mov     esi, eax
+0xed1c24: call    WindowsGetStringLen
+0xed1c29: push    0; length
+0xed1c2b: push    dword ptr [ebp-4Ch]; string
+0xed1c2e: lea     esi, [esi+eax*2]
+0xed1c31: call    WindowsGetStringRawBuffer
+0xed1c36: push    dword ptr [ebp-58h]
+0xed1c39: lea     ecx, [ebp-48h]
+0xed1c3c: push    esi
+0xed1c3d: push    eax
+0xed1c3e: mov     dword ptr [ebp-34h], 0Fh
+0xed1c45: mov     dword ptr [ebp-38h], 0
+0xed1c4c: mov     byte ptr [ebp-48h], 0
+0xed1c50: call    sub_A34B30
+0xed1c55: mov     byte ptr [ebp-4], 0Bh
+0xed1c59: cmp     dword ptr [ebp-34h], 10h
+0xed1c5d: mov     ecx, [ebp-30h]
+0xed1c60: lea     edx, [ebp-48h]
+0xed1c63: cmovnb  edx, [ebp-48h]
+0xed1c67: push    1; Size
+0xed1c69: movzx   eax, byte ptr [edx]
+0xed1c6c: shl     eax, 18h
+0xed1c6f: or      ecx, eax
+0xed1c71: movzx   eax, byte ptr [edx+1]
+0xed1c75: shl     eax, 10h
+0xed1c78: or      ecx, eax
+0xed1c7a: movzx   eax, byte ptr [edx+2]
+0xed1c7e: shl     eax, 8
