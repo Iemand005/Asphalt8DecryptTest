@@ -49,6 +49,7 @@
 //
 // NOTE: Always close the game before replacing files in LocalState, and back up originals.
 
+#include <algorithm>
 #include <array>
 #include <cstdint>
 #include <cstring>
@@ -167,12 +168,17 @@ int hex_digit(char c) {
 Bytes hex_decode(const std::string& s, bool allow_spaces = true) {
     Bytes out;
     int hi = -1;
-    for (char c : s) {
+    size_t i = 0;
+    while (i < s.size()) {
+        char c = s[i];
         if (c == '\0') break;
-        if (allow_spaces && (c == ' ' || c == '\t' || c == ',')) continue;
-        if (c == '0' && hi == -1) {
-            // Allow optional "0x" prefix per byte group only when followed by hex digit;
-            // simpler: reject bare 0x unless whole string is pure hex. Handle "0x" cleanly below.
+        if (allow_spaces && (c == ' ' || c == '\t' || c == '\r' || c == '\n' || c == ',')) {
+            ++i;
+            continue;
+        }
+        if (hi == -1 && c == '0' && i + 1 < s.size() && (s[i + 1] == 'x' || s[i + 1] == 'X')) {
+            i += 2;  // optional 0x prefix at start of a byte group
+            continue;
         }
         int v = hex_digit(c);
         if (v < 0) throw std::runtime_error("Invalid hex character in: " + s);
@@ -181,6 +187,7 @@ Bytes hex_decode(const std::string& s, bool allow_spaces = true) {
             out.push_back(static_cast<uint8_t>((hi << 4) | v));
             hi = -1;
         }
+        ++i;
     }
     if (hi != -1) throw std::runtime_error("Odd number of hex digits in: " + s);
     return out;
@@ -657,7 +664,7 @@ void print_kv_list(const Bytes& payload) {
 // ---------------------------------------------------------------------------
 
 Bytes read_file(const std::string& path) {
-    std::ifstream f(std::filesystem::u8path(path), std::ios::binary);
+    std::ifstream f(std::filesystem::path(path), std::ios::binary);
     if (!f) throw std::runtime_error("Cannot open input file: " + path);
     f.seekg(0, std::ios::end);
     std::streamoff sz = f.tellg();
@@ -671,7 +678,7 @@ Bytes read_file(const std::string& path) {
 }
 
 void write_file(const std::string& path, const Bytes& data) {
-    std::ofstream f(std::filesystem::u8path(path), std::ios::binary | std::ios::trunc);
+    std::ofstream f(std::filesystem::path(path), std::ios::binary | std::ios::trunc);
     if (!f) throw std::runtime_error("Cannot open output file for writing: " + path);
     if (!data.empty()) {
         f.write(reinterpret_cast<const char*>(data.data()), static_cast<std::streamoff>(data.size()));
@@ -682,14 +689,14 @@ void write_file(const std::string& path, const Bytes& data) {
 
 bool same_file_path(const std::string& a, const std::string& b) {
     std::error_code ec;
-    if (std::filesystem::exists(std::filesystem::u8path(b), ec)) {
-        if (std::filesystem::equivalent(std::filesystem::u8path(a),
-                                        std::filesystem::u8path(b), ec)) {
+    if (std::filesystem::exists(std::filesystem::path(b), ec)) {
+        if (std::filesystem::equivalent(std::filesystem::path(a),
+                                        std::filesystem::path(b), ec)) {
             return true;
         }
     }
-    return std::filesystem::absolute(std::filesystem::u8path(a)).lexically_normal() ==
-           std::filesystem::absolute(std::filesystem::u8path(b)).lexically_normal();
+    return std::filesystem::absolute(std::filesystem::path(a)).lexically_normal() ==
+           std::filesystem::absolute(std::filesystem::path(b)).lexically_normal();
 }
 
 enum class Kind { Profile, LocalProfile, Settings };
