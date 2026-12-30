@@ -1,0 +1,156 @@
+{
+  "source_file": "C:\\Users\\Lasse\\Documents\\Projects\\Asphalt8DecryptTest\\localprofile.live",
+  "kind": "localprofile",
+  "key_source": "ERROR: cannot open stream '%s'",
+  "redundant_stream": {
+    "copies_found": 10,
+    "copies_crc_ok": 10,
+    "identical_valid_copies": true
+  },
+  "enc_mode": 1,
+  "inner_len": 850,
+  "crc32": "79a813bd",
+  "crc_ok": true,
+  "xtea_roundtrip_byte_exact": true,
+  "kv_entries_consumed": "846/846",
+  "values": {
+    "ERROR: corrupted file %s": {
+      "type": "string",
+      "value": "845427558 875652148 828728372 1630746674",
+      "parts": [
+        "845427558",
+        "875652148",
+        "828728372",
+        "1630746674"
+      ]
+    },
+    "MMBannerConfig": {
+      "type": "blob",
+      "size": 16,
+      "hex": "01000000000000000000000000000000"
+    },
+    "CarsReadyToBuy": {
+      "type": "blob",
+      "size": 4,
+      "hex": "00000000"
+    },
+    "LastUsedCars": {
+      "type": "blob",
+      "size": 20,
+      "hex": "ffffffffffffffffffffffffffffffffffffffff"
+    },
+    "newEvents": {
+      "type": "blob",
+      "size": 4,
+      "hex": "00000000"
+    },
+    "Played1stSeasonEvent": {
+      "type": "bool",
+      "value": false,
+      "raw_u32": 0
+    },
+    "lastUnlockedSeason": {
+      "type": "int32",
+      "value": -1,
+      "hex": "ffffffff"
+    },
+    "isBannedCrackedGame": {
+      "type": "bool",
+      "value": false,
+      "raw_u32": 0
+    },
+    "Played2ndSeasonEvent": {
+      "type": "bool",
+      "value": false,
+      "raw_u32": 0
+    },
+    "lastPlayedEvent": {
+      "type": "int32",
+      "value": -1,
+      "hex": "ffffffff"
+    },
+    "firstLaunchSeasonEventHighlight": {
+      "type": "bool",
+      "value": false,
+      "raw_u32": 0
+    },
+    "lastVisitedProfileTab": {
+      "type": "string",
+      "value": ""
+    },
+    "Version": {
+      "type": "int32",
+      "value": 204,
+      "hex": "cc000000"
+    },
+    "Played3rdSeasonEvent": {
+      "type": "bool",
+      "value": false,
+      "raw_u32": 0
+    },
+    "lastPlayerStars": {
+      "type": "int32",
+      "value": -1,
+      "hex": "ffffffff"
+    },
+    "musicGenreSelected": {
+      "type": "string",
+      "value": "NONE"
+    },
+    "bannedFromSocialPopupShown": {
+      "type": "bool",
+      "value": false,
+      "raw_u32": 0
+    },
+    "tutorialPending": {
+      "type": "bool",
+      "value": true,
+      "raw_u32": 1
+    },
+    "lastSeasonSelected": {
+      "type": "int32",
+      "value": -1,
+      "hex": "ffffffff"
+    },
+    "isBannedJailbrokenDevices": {
+      "type": "bool",
+      "value": false,
+      "raw_u32": 0
+    },
+    "GenericEventScreenConfig": {
+      "type": "blob",
+      "size": 4,
+      "hex": "00000000"
+    },
+    "GameModeTips": {
+      "type": "blob",
+      "size": 4,
+      "hex": "00000000"
+    },
+    "lastUnlockedCar": {
+      "type": "int32",
+      "value": -1,
+      "hex": "ffffffff"
+    },
+    "currentSeasonInMenu": {
+      "type": "int32",
+      "value": -1,
+      "hex": "ffffffff"
+    },
+    "RewardData": {
+      "type": "blob",
+      "size": 12,
+      "hex": "000000000000000000000000"
+    },
+    "ReadWallPosts": {
+      "type": "blob",
+      "size": 4,
+      "hex": "00000000"
+    },
+    "introMoviePending": {
+      "type": "bool",
+      "value": true,
+      "raw_u32": 1
+    }
+  }
+}

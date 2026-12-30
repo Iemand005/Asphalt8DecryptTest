@@ -1,0 +1,51 @@
+{
+  "source_file": "C:\\Users\\Lasse\\Documents\\Projects\\Asphalt8DecryptTest\\settings.live",
+  "kind": "settings",
+  "key_source": "trying to map a file opened for writing !",
+  "redundant_stream": null,
+  "enc_mode": 1,
+  "inner_len": 303,
+  "crc32": "c69ca3d7",
+  "crc_ok": true,
+  "xtea_roundtrip_byte_exact": true,
+  "kv_entries_consumed": "299/299",
+  "values": {
+    "GameTrackingLastSentUserDeviceDate": {
+      "type": "int64",
+      "value": 1798419962
+    },
+    "GameTrackingLastLaunchOrResumeDate": {
+      "type": "int64",
+      "value": 1798419962
+    },
+    "GameTrackingLastSuspendDate": {
+      "type": "int64",
+      "value": 1798419966
+    },
+    "Language": {
+      "type": "int32",
+      "value": 25966,
+      "hex": "6e650000"
+    },
+    "GameTrackingSessionCounter": {
+      "type": "int32",
+      "value": 1,
+      "hex": "01000000"
+    },
+    "ERROR: corrupted file %s": {
+      "type": "string",
+      "value": "845427558 875652148 828728372 1630746674",
+      "parts": [
+        "845427558",
+        "875652148",
+        "828728372",
+        "1630746674"
+      ]
+    },
+    "AutoOrientation": {
+      "type": "bool",
+      "value": true,
+      "raw_u32": 1
+    }
+  }
+}

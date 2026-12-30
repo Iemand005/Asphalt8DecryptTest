@@ -1,5 +1,78 @@
 # Asphalt 8 Decryption Analysis Findings
 
+> **SOLVED & VERIFIED (see `asphalt8_decrypt.py`).** All three save types decrypt with matching inner CRC32, matching outer RedundantStream CRC32s, and byte-exact XTEA re-encryption round-trips. The sections below this summary are earlier exploratory notes (some offsets/fold rules/vault guesses below were superseded by the verified facts here).
+
+## Verified Solution Summary
+
+### 1. Encryption & Key Derivation (no vault / no hardware ID involved)
+- Cipher: **XTEA**, 32 rounds, delta `0x9E3779B9`, little-endian u32 words, standard shifts `<<4` / `>>5`.
+  - Decrypt block: `XTEA_DecryptBlock` (`0xE0D060`), bulk `XTEA_TransformBlocks8` (`0xE0D1F0`).
+- Key derivation: `XTEA_DeriveKey_XorFold16` (`0xE0D0E0`):
+  - Zero 16 bytes; for each **byte** `b` at index `i` of the keySource C-string: `key_bytes[i & 0xF] ^= b` (**byte-wise modulo 16**, NOT word-wise).
+- Checksum: standard **CRC32** (`sub_DD8B70` / `sub_DD8BA0`, table `dword_1239610`, `init=0xFFFFFFFF`, final `~crc`) — identical to `zlib.crc32`.
+
+### 2. Exact Key Sources (`PlayerProfile + 0xA0` GameString)
+| File | `+0xA0` global | Literal C-string (GameString init) | Derived 16-byte key (hex) |
+|------|----------------|-----------------------------------|---------------------------|
+| `settings` | `0x13C5170` (`maybeErrorMessage`, set in `Settings_Load` `0xA4C2C0`) | `"trying to map a file opened for writing !"` (init at `0x11FED82` from `0x12635FC`) | `65697c782766373120450941164f1300` |
+| `profile` | `0x13C5D64` (`dword_13C5D64`, set in `PlayerProfileMgr_InitializeProfiles` `0xB88F60`) | `"ERROR: cannot open stream '%s'"` (init at `0x120ABE2` from `0x127531C`) | `203c723c264845020c4e494a07076f70` |
+| `localprofile` | `0x13C5D64` (same as `profile`) | `"ERROR: cannot open stream '%s'"` | `203c723c264845020c4e494a07076f70` |
+
+Web Credential vault entries (`_GAIA_ANON_GLUID`, etc.) are **not** used for these three files' encryption keys. WinRT `HardwareIdentification` token check in `ProfileDocument` is a separate save-ownership/"___was_deleted" check, not the XTEA key.
+
+### 3. Outer `RedundantStream` Container (`profile`, `localprofile`)
+- `profile` and `localprofile` are written through `jet::stream::RedundantStream` (`RedundantStream` ctor `sub_E0C260` with `redudnancyConfig` = N; writer `sub_E0CB90`, reader scan `sub_E0C6E0`/`sub_E0C800`).
+- Let `data` be the inner `0xED...` `PlayerProfile` stream, `size = len(data)`, `crc = crc32(data)`:
+  - `MAGIC176` = 176-byte constant array `dword_1239B78` (starts `3c 71 05 50 ...`).
+  - `MAGIC144` = 144-byte constant array `dword_1239AE8` (36 dwords).
+  - `HDR184` = `MAGIC176 || u32le(crc) || u32le(size)` (184 bytes).
+- File layout written by `sub_E0CB90`:
+  1. `2 * HDR184` (offsets 0 and 184)
+  2. `N - 1` copies of: `MAGIC144 || data || 2 * HDR184`
+  3. `5 * HDR184 || MAGIC144 || data`
+- Every copy of `data` is immediately preceded by `MAGIC144`.
+  - First copy of `data` starts at offset `368 + 144 = 512`; its `size` and `crc` are at offsets `180` and `176`.
+  - Verified file sizes: `profile` `size=2525` -> `368 + 9*(2525+512) + 920 + 144 + 2525 = 31290` bytes (exact); `localprofile` `size=869` -> `14730` bytes (exact).
+  - All **10/10** copies in `profile` and `localprofile` pass outer CRC32 and are byte-identical.
+
+### 4. Inner `PlayerProfile` Stream (`PlayerProfile::LoadFromStream` `0xD971E0`)
+- Byte `0`: `0xED` (binary mode).
+- Bytes `1..4`: `u32le encMode` (`1` = XTEA encrypted; `0` = plaintext).
+- Bytes `5..8`: `u32le outerLen` (`= align8(innerLen) + 4`).
+- Bytes `9..12`: `u32le innerLen`.
+- Bytes `13 .. 13+align8(innerLen)`: XTEA ciphertext (`align8(innerLen)` bytes).
+- Decrypted plaintext (`innerLen` bytes) = `[u32le crc32(payload)][payload]`.
+  - Note: `fileStream` inside `PlayerProfile` is `this + 0x40` region (`PlayerProfile` stack docs in `PlayerProfileMgr_InitializeProfiles` have `+0x98`/`+0x9C` flags, `+0xA0` keySource GameString, `+0xA4` redundancy config).
+
+### 5. Decrypted Payload Format (`PlayerProfile::ParseStream`)
+Binary key-value map (NOT XML):
+- `u32le entryCount`
+- Per entry:
+  - `u16le nameLen`, `name` (UTF-8 bytes)
+  - `u8 type`:
+    - `1` = bool (`u32le`, 0/1)
+    - `2` = int64 (`i64le`, e.g. unix timestamps)
+    - `3` = int32 (`i32le`; `Language` = `0x656E` = `'ne'`)
+    - `4` = float32 (`f32le`)
+    - `6` = string (`u16le len` + UTF-8 chars inside `valLen`)
+    - `7` = custom serialized blob (`valLen` raw bytes, e.g. `playerMedals`, `ownedCars`)
+  - `u32le valLen`, `val[valLen]`
+- All decrypted files consume 100% of payload bytes with 0 leftover.
+- Funny anti-tamper key name: each file stores a 4-number seed string under the literal key `"ERROR: corrupted file %s"`.
+
+### 6. Usage
+```powershell
+python asphalt8_decrypt.py                 # decrypts settings, profile, localprofile and .live variants if present
+python asphalt8_decrypt.py path\to\profile # decrypt specific files
+```
+Outputs per input file:
+- `<file>.decrypted.bin`: exact decrypted inner stream (`u32 CRC32 || payload`)
+- `<file>.decrypted.json`: parsed key-value entries with types + verification metadata.
+
+---
+
+## Earlier Exploratory Notes (superseded where conflicting)
+
 ## Objective
 Determine from the Asphalt 8 exe how `profile`, `localprofile`, and `settings` are encrypted, where every key comes from, recover keys for this install, and decrypt copies of the saves.
 
