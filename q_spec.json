@@ -1,3 +1,3 @@
 {
-  "py": "\nfor ea in [0xce60d0, 0xce6370, 0xce6a50, 0xce6030, 0xce6180, 0xb7d070, 0xb83230, 0xb850a0]:\n    dump_func(ea)\n"
+  "py": "\nimport idc, ida_funcs\n\nfor ea in [0xa31700, 0xaaa250, 0xd70350, 0xed2a00, 0xed2890]:\n    f = ida_funcs.get_func(ea)\n    w('=== FUNC %s %s..%s ===' % (idc.get_func_name(ea), hex(ea), hex(f.end_ea) if f else 0))\n    if f and f.end_ea - ea < 0x800:\n        cur = ea\n        while cur < f.end_ea:\n            w('%s: %s' % (hex(cur), idc.generate_disasm_line(cur, 0)))\n            cur = idc.next_head(cur, f.end_ea)\n\nw('=== sub_ED1B20 rest 0xed1c60..0xed1df0 ===')\ncur = 0xed1c60\nwhile cur < 0xed1df0:\n    w('%s: %s' % (hex(cur), idc.generate_disasm_line(cur, 0)))\n    cur = idc.next_head(cur, 0xed1df0)\n"
 }

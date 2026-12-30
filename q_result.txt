@@ -1,1043 +1,400 @@
 === CUSTOM PY ===
-====================================================================================================
-FUNC sub_CE60D0 0xce60d0..0xce617c
-char __thiscall sub_CE60D0(void *this)
-{
-  char v2; // al
-  char v3; // bl
-  void *v4; // esi
-  size_t v6; // [esp+0h] [ebp-38h]
-  void *Block[5]; // [esp+10h] [ebp-28h] BYREF
-  unsigned int v8; // [esp+24h] [ebp-14h]
-  int v9; // [esp+34h] [ebp-4h]
-
-  v8 = 15;
-  Block[4] = nullptr;
-  LOBYTE(Block[0]) = 0;
-  std::string::some_thing(Block, (std::string *)&stru_127F2B8, (const char *)0xC, v6);
-  v9 = 0;
-  v2 = sub_CE6180((int)this, (int)Block);
-  v9 = -1;
-  v3 = v2;
-  if ( v8 >= 0x10 )
-  {
-    v4 = Block[0];
-    if ( Block[0] != nullptr )
-    {
-      if ( g_MemoryTrackingEnabled != 0 )
-        MemoryManager_UnregisterAllocation(Block[0]);
-      free(v4);
-    }
-  }
-  return v3;
-}
-
-====================================================================================================
-FUNC sub_CE6370 0xce6370..0xce63c7
-int __thiscall sub_CE6370(_DWORD *this)
-{
-  _DWORD *v1; // esi
-  _DWORD *i; // edi
-  void *v3; // ebx
-
-  v1 = (_DWORD *)*(this + 7);
-  for ( i = (_DWORD *)*(this + 8); v1 != i; ++v1 )
-  {
-    v3 = (void *)*v1;
-    if ( *v1 != 0 )
-    {
-      sub_10D58B0(*v1);
-      if ( g_MemoryTrackingEnabled != 0 )
-        MemoryManager_UnregisterAllocation(v3);
-      free(v3);
-    }
-  }
-  return sub_9E4C60(this);
-}
-
-====================================================================================================
-FUNC sub_CE6A50 0xce6a50..0xce6a68
-bool __thiscall sub_CE6A50(_DWORD *this)
-{
-  int v1; // eax
-
-  v1 = *(this + 20);
-  return v1 == 1 || v1 == 5 || v1 == 11;
-}
-
-====================================================================================================
-FUNC sub_CE6030 0xce6030..0xce60c6
-char __thiscall sub_CE6030(int this)
-{
-  char result; // al
-  int v3; // ecx
-
-  result = 0;
-  v3 = *(_DWORD *)(this + 80);
-  if ( v3 == 1 || v3 == 5 || v3 == 4 || v3 == 11 )
-  {
-    ++*(_DWORD *)(this + 152);
-    *(_DWORD *)(this + 44) = 1;
-    *(_DWORD *)(this + 40) = 1;
-    sub_CE6370((_DWORD *)this);
-    if ( sub_10D76C0(this + 156, this + 28, 1, sub_CE63D0, this) != 0 )
-    {
-      *(_DWORD *)(this + 80) = 11;
-      *(_DWORD *)(this + 40) = 5;
-      *(_BYTE *)(this + 189) = 0;
-      return 0;
-    }
-    else
-    {
-      *(_DWORD *)(this + 80) = 3;
-      *(_BYTE *)(this + 189) = 0;
-      return 1;
-    }
-  }
-  else if ( v3 != 0 )
-  {
-    *(_BYTE *)(this + 189) = 1;
-  }
-  else
-  {
-    *(_DWORD *)(this + 40) = 4;
-  }
-  return result;
-}
-
-====================================================================================================
-FUNC sub_CE6180 0xce6180..0xce6368
-char __thiscall sub_CE6180(int this, int arg0)
-{
-  void (__thiscall ***v3)(_DWORD, int); // ecx
-  int v4; // edi
-  JetStream *v5; // ecx
-  int v6; // ecx
-  PlayerProfile *v7; // eax
-  int v8; // ecx
-  PlayerProfile *mmemory; // edi
-  PlayerProfile *inited; // eax
-  char v11; // al
-  int v12; // esi
-  void *v14; // [esp-4h] [ebp-108h]
-  void *Block; // [esp+10h] [ebp-F4h] BYREF
-  size_t Size; // [esp+14h] [ebp-F0h] BYREF
-  int a2[42]; // [esp+18h] [ebp-ECh] BYREF
-  JetStream v18; // [esp+C0h] [ebp-44h] BYREF
-  int v19; // [esp+100h] [ebp-4h]
-
-  if ( *(_DWORD *)(this + 80) == 0 )
-  {
-    *(_DWORD *)(this + 44) = 4;
-    *(_DWORD *)(this + 80) = 11;
-    return 0;
-  }
-  *(_DWORD *)(this + 152) = 2;
-  if ( sub_10DA620(arg0) != 0 )
-  {
-    *(_DWORD *)(this + 80) = 11;
-LABEL_13:
-    *(_DWORD *)(this + 44) = 2;
-    goto LABEL_14;
-  }
-  v3 = *(void (__thiscall ****)(_DWORD, int))(this + 212);
-  if ( v3 != nullptr )
-    (**v3)(v3, 1);
-  *(_DWORD *)(this + 212) = 0;
-  v4 = sub_10DA790(&Block, &Size);
-  if ( v4 == 0 )
-  {
-    v18.data = nullptr;
-    sub_E022D0(&v18);
-    v19 = 0;
-    ++v18.mode;
-    TheJetStreaminstep(v5, Block, Size);
-    v18.vftable->gap48(&v18);
-    v18.bufferAddress = nullptr;
-    sub_A1F0F0(v6);
-    sub_D97050(a2);
-    LOBYTE(v19) = 1;
-    PlayerProfile::LoadFromStream(a2, &v18);
-    v7 = (PlayerProfile *)MemoryManager_Calloc(0x3A0u);
-    mmemory = v7;
-    Size = (size_t)v7;
-    LOBYTE(v19) = 2;
-    if ( v7 != nullptr )
-    {
-      PlayerProfile::PlayerProfile(v7, v8);
-      inited = PlayerProfile::InitProfile(mmemory);
-    }
-    else
-    {
-      inited = nullptr;
-    }
-    LOBYTE(v19) = 1;
-    *(_DWORD *)(this + 212) = inited;
-    v11 = PlayerProfile::LoadFromDocument(inited, (int)a2);
-    v14 = Block;
-    --v18.mode;
-    *(_BYTE *)(this + 216) = v11 == 0;
-    *(_DWORD *)(this + 44) = 0;
-    *(_DWORD *)(this + 80) = 5;
-    free(v14);
-    LOBYTE(v19) = 0;
-    sub_D97140(a2);
-    v19 = -1;
-    jet::stream::IStreamThing(&v18);
-    goto LABEL_14;
-  }
-  sub_CE6AD0(this);
-  *(_DWORD *)(this + 80) = 11;
-  if ( v4 == -16 )
-    goto LABEL_13;
-  *(_DWORD *)(this + 44) = 5;
-LABEL_14:
-  v12 = *(_DWORD *)(this + 12);
-  fclose(*(FILE **)(v12 + 60));
-  *(_BYTE *)(v12 + 81) = 0;
-  return 0;
-}
-
-====================================================================================================
-FUNC sub_B7D070 0xb7d070..0xb7e13f
-int __thiscall sub_B7D070(int this, int a2)
-{
-  PlayerProfile *v3; // eax
-  _DWORD *v4; // eax
-  int *refCount; // eax
-  int v6; // eax
-  PlayerProfile *v7; // eax
-  _DWORD *v8; // eax
-  int *v9; // eax
-  int v10; // eax
-  PlayerProfile *v11; // eax
-  _DWORD *v12; // eax
-  int *v13; // eax
-  int v14; // eax
-  PlayerProfile *v15; // eax
-  _DWORD *v16; // eax
-  int *v17; // eax
-  int v18; // eax
-  PlayerProfile *v19; // eax
-  _DWORD *v20; // eax
-  int *v21; // eax
-  int v22; // eax
-  PlayerProfile *v23; // eax
-  _DWORD *v24; // eax
-  int *v25; // eax
-  PlayerProfile *v26; // eax
-  _DWORD *v27; // eax
-  int *v28; // eax
-  PlayerProfile *v29; // eax
-  _DWORD *v30; // eax
-  int *v31; // eax
-  char v32; // cl
-  PlayerProfile *v33; // eax
-  _DWORD *v34; // eax
-  int *v35; // eax
-  char v36; // cl
-  PlayerProfile *v37; // eax
-  _DWORD *v38; // eax
-  int *v39; // eax
-  char v40; // cl
-  PlayerProfile *v41; // eax
-  _DWORD *v42; // eax
-  int *v43; // eax
-  char v44; // cl
-  PlayerProfile *v45; // eax
-  _DWORD *v46; // eax
-  int *v47; // eax
-  char v48; // cl
-  PlayerProfile *v49; // eax
-  _DWORD *v50; // eax
-  int *v51; // eax
-  int v52; // eax
-  int v53; // ecx
-  PlayerProfile *v54; // eax
-  _DWORD *v55; // eax
-  int *v56; // eax
-  int v57; // eax
-  int v58; // ecx
-  int *v59; // eax
-  int *v60; // eax
-  int *v61; // eax
-  GameString v63; // [esp+10h] [ebp-BCh] BYREF
-  _BYTE v64[4]; // [esp+14h] [ebp-B8h] BYREF
-  int v65; // [esp+18h] [ebp-B4h]
-  int v66; // [esp+1Ch] [ebp-B0h]
-  int v67; // [esp+20h] [ebp-ACh]
-  void **v68; // [esp+24h] [ebp-A8h]
-  int v69; // [esp+28h] [ebp-A4h]
-  int v70; // [esp+2Ch] [ebp-A0h]
-  int v71; // [esp+30h] [ebp-9Ch]
-  int v72; // [esp+34h] [ebp-98h]
-  int v73; // [esp+38h] [ebp-94h]
-  char v74; // [esp+3Ch] [ebp-90h]
-  int v75; // [esp+4Ch] [ebp-80h]
-  int v76; // [esp+50h] [ebp-7Ch]
-  _BYTE v77[12]; // [esp+58h] [ebp-74h] BYREF
-  int v78; // [esp+64h] [ebp-68h]
-  _BYTE v79[64]; // [esp+74h] [ebp-58h] BYREF
-  int v80; // [esp+B4h] [ebp-18h]
-  int v81; // [esp+C8h] [ebp-4h]
-
-  v63.data = nullptr;
-  v81 = 0;
-  String_AssignCString(&v63, "Version");
-  v81 = 2;
-  v64[0] = 0;
-  v65 = 3;
-  v66 = 200;
-  v69 = 0;
-  v70 = 0;
-  v68 = &ustl::memblock::`vftable';
-  v71 = 0;
-  v72 = 0;
-  v73 = 0;
-  v76 = 15;
-  v75 = 0;
-  v74 = 0;
-  v3 = LooksLikeDestroyFileStream((PlayerProfile *)v77, &v63);
-  LOBYTE(v81) = 3;
-  sub_D98BD0(v3, v64);
-  LOBYTE(v81) = 2;
-  if ( v78 != 0 )
-  {
-    v4 = *(_DWORD **)(v78 + 28);
-    if ( v4 != nullptr )
-      --*v4;
-  }
-  sub_9E6380((PlayerProfile *)v77);
-  LOBYTE(v81) = 1;
-  sub_A0CD80(v64);
-  v81 = -1;
-  if ( v63.data != nullptr )
-  {
-    refCount = v63.data->refCount;
-    if ( refCount != nullptr )
-      --*refCount;
-  }
-  sub_B816B0(a2);
-  sub_B81960(a2);
-  sub_B81C60(a2);
-  sub_B83D10(a2);
-  sub_B81EA0(a2);
-  sub_B82040(a2);
-  sub_B823D0(a2);
-  sub_B825F0(a2);
-  sub_B82750(a2);
-  sub_B828B0(a2);
-  sub_B82A10(a2);
-  sub_B84AC0(a2);
-  sub_B82BC0(a2);
-  sub_B82D20(a2);
-  sub_B84CA0(a2);
-  sub_B82E80(a2);
-  sub_B830B0(a2);
-  sub_B83230(a2);
-  v63.data = nullptr;
-  v81 = 4;
-  String_AssignCString(&v63, "currentPlayerCar");
-  v81 = 5;
-  v6 = *(_DWORD *)(this + 40);
-  v64[0] = 0;
-  v65 = 3;
-  v66 = v6;
-  v69 = 0;
-  v70 = 0;
-  v68 = &ustl::memblock::`vftable';
-  v71 = 0;
-  v72 = 0;
-  v73 = 0;
-  v76 = 15;
-  v75 = 0;
-  v74 = 0;
-  LOBYTE(v81) = 6;
-  v7 = LooksLikeDestroyFileStream((PlayerProfile *)v77, &v63);
-  LOBYTE(v81) = 7;
-  sub_D98BD0(v7, v64);
-  LOBYTE(v81) = 6;
-  if ( v78 != 0 )
-  {
-    v8 = *(_DWORD **)(v78 + 28);
-    if ( v8 != nullptr )
-      --*v8;
-  }
-  sub_9E6380((PlayerProfile *)v77);
-  LOBYTE(v81) = 5;
-  sub_A0CD80(v64);
-  if ( v63.data != nullptr )
-  {
-    v9 = v63.data->refCount;
-    if ( v9 != nullptr )
-      --*v9;
-  }
-  v63.data = nullptr;
-  v81 = 8;
-  String_AssignCString(&v63, "playerMoney");
-  v81 = 9;
-  v10 = __ROL4__(*(_DWORD *)(this + 356) ^ 0xBAADF00D, 14);
-  v80 = 0;
-  v64[0] = 0;
-  v65 = 3;
-  v66 = v10;
-  v69 = 0;
-  v70 = 0;
-  v68 = &ustl::memblock::`vftable';
-  v71 = 0;
-  v72 = 0;
-  v73 = 0;
-  v76 = 15;
-  v75 = 0;
-  v74 = 0;
-  LOBYTE(v81) = 10;
-  v11 = LooksLikeDestroyFileStream((PlayerProfile *)v77, &v63);
-  LOBYTE(v81) = 11;
-  sub_D98BD0(v11, v64);
-  LOBYTE(v81) = 10;
-  if ( v78 != 0 )
-  {
-    v12 = *(_DWORD **)(v78 + 28);
-    if ( v12 != nullptr )
-      --*v12;
-  }
-  sub_9E6380((PlayerProfile *)v77);
-  LOBYTE(v81) = 9;
-  sub_A0CD80(v64);
-  if ( v63.data != nullptr )
-  {
-    v13 = v63.data->refCount;
-    if ( v13 != nullptr )
-      --*v13;
-  }
-  v63.data = nullptr;
-  v81 = 12;
-  String_AssignCString(&v63, "playerLevel");
-  v81 = 13;
-  v14 = __ROL4__(*(_DWORD *)(this + 396) ^ 0xBAADF00D, 14);
-  v80 = 0;
-  v64[0] = 0;
-  v65 = 3;
-  v66 = v14;
-  v69 = 0;
-  v70 = 0;
-  v68 = &ustl::memblock::`vftable';
-  v71 = 0;
-  v72 = 0;
-  v73 = 0;
-  v76 = 15;
-  v75 = 0;
-  v74 = 0;
-  LOBYTE(v81) = 14;
-  v15 = LooksLikeDestroyFileStream((PlayerProfile *)v77, &v63);
-  LOBYTE(v81) = 15;
-  sub_D98BD0(v15, v64);
-  LOBYTE(v81) = 14;
-  if ( v78 != 0 )
-  {
-    v16 = *(_DWORD **)(v78 + 28);
-    if ( v16 != nullptr )
-      --*v16;
-  }
-  sub_9E6380((PlayerProfile *)v77);
-  LOBYTE(v81) = 13;
-  sub_A0CD80(v64);
-  if ( v63.data != nullptr )
-  {
-    v17 = v63.data->refCount;
-    if ( v17 != nullptr )
-      --*v17;
-  }
-  v63.data = nullptr;
-  v81 = 16;
-  String_AssignCString(&v63, "multiplayerRacesWon");
-  v81 = 17;
-  v18 = *(_DWORD *)(this + 720);
-  v64[0] = 0;
-  v65 = 3;
-  v66 = v18;
-  v69 = 0;
-  v70 = 0;
-  v68 = &ustl::memblock::`vftable';
-  v71 = 0;
-  v72 = 0;
-  v73 = 0;
-  v76 = 15;
-  v75 = 0;
-  v74 = 0;
-  LOBYTE(v81) = 18;
-  v19 = LooksLikeDestroyFileStream((PlayerProfile *)v77, &v63);
-  LOBYTE(v81) = 19;
-  sub_D98BD0(v19, v64);
-  LOBYTE(v81) = 18;
-  if ( v78 != 0 )
-  {
-    v20 = *(_DWORD **)(v78 + 28);
-    if ( v20 != nullptr )
-      --*v20;
-  }
-  sub_9E6380((PlayerProfile *)v77);
-  LOBYTE(v81) = 17;
-  sub_A0CD80(v64);
-  if ( v63.data != nullptr )
-  {
-    v21 = v63.data->refCount;
-    if ( v21 != nullptr )
-      --*v21;
-  }
-  v63.data = nullptr;
-  v81 = 20;
-  String_AssignCString(&v63, "PreferredControlScheme");
-  v81 = 21;
-  v22 = *(_DWORD *)(this + 844);
-  v64[0] = 0;
-  v65 = 3;
-  v66 = v22;
-  v69 = 0;
-  v70 = 0;
-  v68 = &ustl::memblock::`vftable';
-  v71 = 0;
-  v72 = 0;
-  v73 = 0;
-  v76 = 15;
-  v75 = 0;
-  v74 = 0;
-  LOBYTE(v81) = 22;
-  v23 = LooksLikeDestroyFileStream((PlayerProfile *)v77, &v63);
-  LOBYTE(v81) = 23;
-  sub_D98BD0(v23, v64);
-  LOBYTE(v81) = 22;
-  if ( v78 != 0 )
-  {
-    v24 = *(_DWORD **)(v78 + 28);
-    if ( v24 != nullptr )
-      --*v24;
-  }
-  sub_9E6380((PlayerProfile *)v77);
-  LOBYTE(v81) = 21;
-  sub_A0CD80(v64);
-  if ( v63.data != nullptr )
-  {
-    v25 = v63.data->refCount;
-    if ( v25 != nullptr )
-      --*v25;
-  }
-  v63.data = nullptr;
-  v81 = 24;
-  String_AssignCString(&v63, "IsBannedFromSocialFeatures");
-  v81 = 25;
-  v80 = __ROL4__(*(_DWORD *)(this + 848) ^ 0xBAADF00D, 14);
-  v64[0] = 0;
-  v65 = 1;
-  v69 = 0;
-  v70 = 0;
-  v68 = &ustl::memblock::`vftable';
-  v71 = 0;
-  v72 = 0;
-  v66 = (_BYTE)v80 != 0;
-  v73 = 0;
-  v76 = 15;
-  v75 = 0;
-  v74 = 0;
-  LOBYTE(v81) = 26;
-  v26 = LooksLikeDestroyFileStream((PlayerProfile *)v77, &v63);
-  LOBYTE(v81) = 27;
-  sub_D98BD0(v26, v64);
-  LOBYTE(v81) = 26;
-  if ( v78 != 0 )
-  {
-    v27 = *(_DWORD **)(v78 + 28);
-    if ( v27 != nullptr )
-      --*v27;
-  }
-  sub_9E6380((PlayerProfile *)v77);
-  LOBYTE(v81) = 25;
-  sub_A0CD80(v64);
-  if ( v63.data != nullptr )
-  {
-    v28 = v63.data->refCount;
-    if ( v28 != nullptr )
-      --*v28;
-  }
-  v63.data = nullptr;
-  v81 = 28;
-  String_AssignCString(&v63, "IsBannedFromGame");
-  v81 = 29;
-  v80 = __ROL4__(*(_DWORD *)(this + 888) ^ 0xBAADF00D, 14);
-  v64[0] = 0;
-  v65 = 1;
-  v69 = 0;
-  v70 = 0;
-  v68 = &ustl::memblock::`vftable';
-  v71 = 0;
-  v72 = 0;
-  v66 = (_BYTE)v80 != 0;
-  v73 = 0;
-  v76 = 15;
-  v75 = 0;
-  v74 = 0;
-  LOBYTE(v81) = 30;
-  v29 = LooksLikeDestroyFileStream((PlayerProfile *)v77, &v63);
-  LOBYTE(v81) = 31;
-  sub_D98BD0(v29, v64);
-  LOBYTE(v81) = 30;
-  if ( v78 != 0 )
-  {
-    v30 = *(_DWORD **)(v78 + 28);
-    if ( v30 != nullptr )
-      --*v30;
-  }
-  sub_9E6380((PlayerProfile *)v77);
-  LOBYTE(v81) = 29;
-  sub_A0CD80(v64);
-  if ( v63.data != nullptr )
-  {
-    v31 = v63.data->refCount;
-    if ( v31 != nullptr )
-      --*v31;
-  }
-  v32 = *(_BYTE *)(this + 808);
-  v64[0] = 0;
-  v65 = 1;
-  v69 = 0;
-  v70 = 0;
-  v68 = &ustl::memblock::`vftable';
-  v71 = 0;
-  v66 = v32 != 0;
-  v72 = 0;
-  v73 = 0;
-  v76 = 15;
-  v75 = 0;
-  v74 = 0;
-  v81 = 33;
-  v63.data = nullptr;
-  String_AssignCString(&v63, "AutoPost");
-  LOBYTE(v81) = 34;
-  v33 = LooksLikeDestroyFileStream((PlayerProfile *)v77, &v63);
-  LOBYTE(v81) = 35;
-  sub_D98BD0(v33, v64);
-  LOBYTE(v81) = 34;
-  if ( v78 != 0 )
-  {
-    v34 = *(_DWORD **)(v78 + 28);
-    if ( v34 != nullptr )
-      --*v34;
-  }
-  sub_9E6380((PlayerProfile *)v77);
-  if ( v63.data != nullptr )
-  {
-    v35 = v63.data->refCount;
-    if ( v35 != nullptr )
-      --*v35;
-  }
-  v81 = -1;
-  sub_A0CD80(v64);
-  v36 = *(_BYTE *)(this + 809);
-  v64[0] = 0;
-  v65 = 1;
-  v69 = 0;
-  v70 = 0;
-  v68 = &ustl::memblock::`vftable';
-  v71 = 0;
-  v66 = v36 != 0;
-  v72 = 0;
-  v73 = 0;
-  v76 = 15;
-  v75 = 0;
-  v74 = 0;
-  v81 = 37;
-  v63.data = nullptr;
-  String_AssignCString(&v63, "LocalNotificationsEnabled");
-  LOBYTE(v81) = 38;
-  v37 = LooksLikeDestroyFileStream((PlayerProfile *)v77, &v63);
-  LOBYTE(v81) = 39;
-  sub_D98BD0(v37, v64);
-  LOBYTE(v81) = 38;
-  if ( v78 != 0 )
-  {
-    v38 = *(_DWORD **)(v78 + 28);
-    if ( v38 != nullptr )
-      --*v38;
-  }
-  sub_9E6380((PlayerProfile *)v77);
-  if ( v63.data != nullptr )
-  {
-    v39 = v63.data->refCount;
-    if ( v39 != nullptr )
-      --*v39;
-  }
-  v81 = -1;
-  sub_A0CD80(v64);
-  v40 = *(_BYTE *)(this + 810);
-  v64[0] = 0;
-  v65 = 1;
-  v69 = 0;
-  v70 = 0;
-  v68 = &ustl::memblock::`vftable';
-  v71 = 0;
-  v66 = v40 != 0;
-  v72 = 0;
-  v73 = 0;
-  v76 = 15;
-  v75 = 0;
-  v74 = 0;
-  v81 = 41;
-  v63.data = nullptr;
-  String_AssignCString(&v63, "checkazerty");
-  LOBYTE(v81) = 42;
-  v41 = LooksLikeDestroyFileStream((PlayerProfile *)v77, &v63);
-  LOBYTE(v81) = 43;
-  sub_D98BD0(v41, v64);
-  LOBYTE(v81) = 42;
-  if ( v78 != 0 )
-  {
-    v42 = *(_DWORD **)(v78 + 28);
-    if ( v42 != nullptr )
-      --*v42;
-  }
-  sub_9E6380((PlayerProfile *)v77);
-  if ( v63.data != nullptr )
-  {
-    v43 = v63.data->refCount;
-    if ( v43 != nullptr )
-      --*v43;
-  }
-  v81 = -1;
-  sub_A0CD80(v64);
-  v44 = *(_BYTE *)(this + 811);
-  v64[0] = 0;
-  v65 = 1;
-  v69 = 0;
-  v70 = 0;
-  v68 = &ustl::memblock::`vftable';
-  v71 = 0;
-  v66 = v44 != 0;
-  v72 = 0;
-  v73 = 0;
-  v76 = 15;
-  v75 = 0;
-  v74 = 0;
-  v81 = 45;
-  v63.data = nullptr;
-  String_AssignCString(&v63, "InputKeyBoardAccelerate");
-  LOBYTE(v81) = 46;
-  v45 = LooksLikeDestroyFileStream((PlayerProfile *)v77, &v63);
-  LOBYTE(v81) = 47;
-  sub_D98BD0(v45, v64);
-  LOBYTE(v81) = 46;
-  if ( v78 != 0 )
-  {
-    v46 = *(_DWORD **)(v78 + 28);
-    if ( v46 != nullptr )
-      --*v46;
-  }
-  sub_9E6380((PlayerProfile *)v77);
-  if ( v63.data != nullptr )
-  {
-    v47 = v63.data->refCount;
-    if ( v47 != nullptr )
-      --*v47;
-  }
-  v81 = -1;
-  sub_A0CD80(v64);
-  v48 = *(_BYTE *)(this + 812);
-  v64[0] = 0;
-  v65 = 1;
-  v69 = 0;
-  v70 = 0;
-  v68 = &ustl::memblock::`vftable';
-  v71 = 0;
-  v66 = v48 != 0;
-  v72 = 0;
-  v73 = 0;
-  v76 = 15;
-  v75 = 0;
-  v74 = 0;
-  v81 = 49;
-  v63.data = nullptr;
-  String_AssignCString(&v63, "InputGamePadAccelerate");
-  LOBYTE(v81) = 50;
-  v49 = LooksLikeDestroyFileStream((PlayerProfile *)v77, &v63);
-  LOBYTE(v81) = 51;
-  sub_D98BD0(v49, v64);
-  LOBYTE(v81) = 50;
-  if ( v78 != 0 )
-  {
-    v50 = *(_DWORD **)(v78 + 28);
-    if ( v50 != nullptr )
-      --*v50;
-  }
-  sub_9E6380((PlayerProfile *)v77);
-  if ( v63.data != nullptr )
-  {
-    v51 = v63.data->refCount;
-    if ( v51 != nullptr )
-      --*v51;
-  }
-  v81 = -1;
-  sub_A0CD80(v64);
-  v63.data = nullptr;
-  v81 = 52;
-  String_AssignCString(&v63, "TotalPlayTime");
-  v81 = 53;
-  v52 = *(_DWORD *)(this + 680);
-  v53 = *(_DWORD *)(this + 684);
-  v64[0] = 0;
-  v65 = 2;
-  v66 = v52;
-  v67 = v53;
-  v69 = 0;
-  v70 = 0;
-  v68 = &ustl::memblock::`vftable';
-  v71 = 0;
-  v72 = 0;
-  v73 = 0;
-  v76 = 15;
-  v75 = 0;
-  v74 = 0;
-  LOBYTE(v81) = 54;
-  v54 = LooksLikeDestroyFileStream((PlayerProfile *)v77, &v63);
-  LOBYTE(v81) = 55;
-  sub_D98BD0(v54, v64);
-  LOBYTE(v81) = 54;
-  if ( v78 != 0 )
-  {
-    v55 = *(_DWORD **)(v78 + 28);
-    if ( v55 != nullptr )
-      --*v55;
-  }
-  sub_9E6380((PlayerProfile *)v77);
-  LOBYTE(v81) = 53;
-  sub_A0CD80(v64);
-  if ( v63.data != nullptr )
-  {
-    v56 = v63.data->refCount;
-    if ( v56 != nullptr )
-      --*v56;
-  }
-  v63.data = nullptr;
-  v81 = 56;
-  String_AssignCString(&v63, "LastPlayedDate");
-  v81 = 57;
-  v57 = *(_DWORD *)(this + 728);
-  v58 = *(_DWORD *)(this + 732);
-  v64[0] = 0;
-  v65 = 2;
-  v66 = v57;
-  v67 = v58;
-  v69 = 0;
-  v70 = 0;
-  v68 = &ustl::memblock::`vftable';
-  v71 = 0;
-  v72 = 0;
-  v73 = 0;
-  v76 = 15;
-  v75 = 0;
-  v74 = 0;
-  LOBYTE(v81) = 58;
-  sub_D986C0(&v63, (int)v64);
-  LOBYTE(v81) = 57;
-  sub_A0CD80(v64);
-  if ( v63.data != nullptr )
-  {
-    v59 = v63.data->refCount;
-    if ( v59 != nullptr )
-      --*v59;
-  }
-  sub_A13610(*(_BYTE *)(this + 80));
-  v81 = 60;
-  v63.data = nullptr;
-  String_AssignCString(&v63, "FirstTimePlaying");
-  LOBYTE(v81) = 61;
-  sub_D986C0(&v63, (int)v64);
-  if ( v63.data != nullptr )
-  {
-    v60 = v63.data->refCount;
-    if ( v60 != nullptr )
-      --*v60;
-  }
-  v81 = -1;
-  sub_A0CD80(v64);
-  sub_B70930(*(_DWORD *)(this + 84));
-  v81 = 63;
-  v63.data = nullptr;
-  String_AssignCString(&v63, "NumberOfFriends");
-  LOBYTE(v81) = 64;
-  sub_D986C0(&v63, (int)v79);
-  if ( v63.data != nullptr )
-  {
-    v61 = v63.data->refCount;
-    if ( v61 != nullptr )
-      --*v61;
-  }
-  v81 = -1;
-  return sub_A0CD80(v79);
-}
-
-====================================================================================================
-FUNC sub_B83230 0xb83230..0xb83379
-_DWORD *__thiscall sub_B83230(_DWORD *this, int a2)
-{
-  GameStringData **v2; // eax
-  GameStringData *v3; // eax
-  char *chars; // eax
-  int *refCount; // eax
-  int v6; // esi
-  PlayerProfile *v7; // eax
-  _DWORD *v8; // eax
-  int *v9; // eax
-  _DWORD *result; // eax
-  _BYTE v11[68]; // [esp+10h] [ebp-7Ch] BYREF
-  _BYTE v12[12]; // [esp+54h] [ebp-38h] BYREF
-  int v13; // [esp+60h] [ebp-2Ch]
-  GameStringData *a1; // [esp+70h] [ebp-1Ch] BYREF
-  GameString v15; // [esp+74h] [ebp-18h] BYREF
-  int v16; // [esp+88h] [ebp-4h]
-
-  v2 = GameString_FormatV(
-         &a1,
-         "%d-%d-%d %d:%d:%d",
-         *(this + 206),
-         *(this + 205),
-         *(this + 204),
-         *(this + 207),
-         *(this + 208),
-         *(this + 209));
-  v16 = 0;
-  v3 = *v2;
-  if ( v3 != nullptr )
-    chars = v3->chars;
-  else
-    chars = thatonestringthing;
-  v15.data = nullptr;
-  LOBYTE(v16) = 1;
-  String_AssignCString(&v15, chars);
-  if ( a1 != nullptr )
-  {
-    refCount = a1->refCount;
-    if ( refCount != nullptr )
-      --*refCount;
-  }
-  a1 = nullptr;
-  LOBYTE(v16) = 4;
-  String_AssignCString((GameString *)&a1, "CloudSave");
-  LOBYTE(v16) = 5;
-  v6 = sub_A81FA0(&v15);
-  LOBYTE(v16) = 6;
-  v7 = LooksLikeDestroyFileStream((PlayerProfile *)v12, (GameString *)&a1);
-  LOBYTE(v16) = 7;
-  sub_D98BD0(v7, v6);
-  LOBYTE(v16) = 6;
-  if ( v13 != 0 )
-  {
-    v8 = *(_DWORD **)(v13 + 28);
-    if ( v8 != nullptr )
-      --*v8;
-  }
-  sub_9E6380((PlayerProfile *)v12);
-  LOBYTE(v16) = 5;
-  sub_A0CD80(v11);
-  if ( a1 != nullptr )
-  {
-    v9 = a1->refCount;
-    if ( v9 != nullptr )
-      --*v9;
-  }
-  result = v15.data;
-  if ( v15.data != nullptr )
-  {
-    result = v15.data->refCount;
-    if ( result != nullptr )
-      --*result;
-  }
-  return result;
-}
-
-====================================================================================================
-FUNC sub_B850A0 0xb850a0..0xb85221
-_DWORD *__thiscall sub_B850A0(int this, int a2, int a3)
-{
-  _DWORD *v4; // eax
-  PlayerProfile *v5; // eax
-  _DWORD *v6; // ecx
-  int *refCount; // eax
-  _DWORD *result; // eax
-  int v9; // eax
-  bool v10; // cf
-  void *v11; // esi
-  int v12; // [esp-4h] [ebp-64h] BYREF
-  void *Block[7]; // [esp+10h] [ebp-50h] BYREF
-  _QWORD v14[3]; // [esp+2Ch] [ebp-34h] BYREF
-  int v15; // [esp+44h] [ebp-1Ch]
-  GameString v16; // [esp+48h] [ebp-18h] BYREF
-  int v17; // [esp+4Ch] [ebp-14h] BYREF
-  int v18; // [esp+5Ch] [ebp-4h]
-
-  v17 = 0;
-  v16.data = nullptr;
-  v18 = 0;
-  String_AssignCString(&v16, "CloudSave");
-  v18 = 1;
-  Block[6] = &v12;
-  v12 = dword_13C65AC[0];
-  if ( dword_13C65AC[0] != 0 )
-  {
-    v4 = *(_DWORD **)(dword_13C65AC[0] + 28);
-    if ( v4 != nullptr )
-      ++*v4;
-  }
-  LOBYTE(v18) = 2;
-  v5 = LooksLikeDestroyFileStream((PlayerProfile *)v14, &v16);
-  LOBYTE(v18) = 3;
-  sub_D98AA0(v5);
-  LOBYTE(v18) = 2;
-  if ( HIDWORD(v14[1]) != 0 )
-  {
-    v6 = *(_DWORD **)(HIDWORD(v14[1]) + 28);
-    if ( v6 != nullptr )
-      --*v6;
-  }
-  sub_9E6380((PlayerProfile *)v14);
-  LOBYTE(v18) = 1;
-  sub_D96610(&v17, v12);
-  LOBYTE(v18) = 5;
-  if ( v16.data != nullptr )
-  {
-    refCount = v16.data->refCount;
-    if ( refCount != nullptr )
-      --*refCount;
-  }
-  result = (_DWORD *)v17;
-  if ( v17 != 0 )
-  {
-    std_string_ctor_cstr(Block, *(const char **)(v17 + 12));
-    LOBYTE(v18) = 6;
-    BYTE1(v15) = 1;
-    sub_B7BD00(Block);
-    v9 = v15;
-    *(_QWORD *)(this + 816) = v14[0];
-    *(_QWORD *)(this + 824) = v14[1];
-    LOBYTE(v18) = 5;
-    v10 = Block[5] < (void *)0x10;
-    *(_QWORD *)(this + 832) = v14[2];
-    *(_DWORD *)(this + 840) = v9;
-    if ( !v10 )
-    {
-      v11 = Block[0];
-      if ( Block[0] != nullptr )
-      {
-        if ( g_MemoryTrackingEnabled != 0 )
-          MemoryManager_UnregisterAllocation(Block[0]);
-        free(v11);
-      }
-    }
-    result = (_DWORD *)v17;
-    if ( v17 != 0 )
-    {
-      result = *(_DWORD **)(v17 + 28);
-      if ( result != nullptr )
-        --*result;
-    }
-  }
-  return result;
-}
+=== FUNC sub_A31700 0xa31700..0xa3178d ===
+0xa31700: push    ebp
+0xa31701: mov     ebp, esp
+0xa31703: push    0FFFFFFFFh
+0xa31705: push    offset SEH_9AE410
+0xa3170a: mov     eax, large fs:0
+0xa31710: push    eax
+0xa31711: sub     esp, 8
+0xa31714: mov     eax, ___security_cookie
+0xa31719: xor     eax, ebp
+0xa3171b: mov     [ebp+var_10], eax
+0xa3171e: push    esi
+0xa3171f: push    eax
+0xa31720: lea     eax, [ebp+var_C]
+0xa31723: mov     large fs:0, eax
+0xa31729: mov     ecx, [ebp+arg_0]
+0xa3172c: mov     [ebp+var_14], 0
+0xa31733: lea     edx, [ebp+var_14]
+0xa31736: mov     [ebp+var_4], 0
+0xa3173d: mov     eax, [ecx]
+0xa3173f: push    edx
+0xa31740: push    ecx
+0xa31741: call    dword ptr [eax+18h]
+0xa31744: test    eax, eax
+0xa31746: jns     short loc_A3174E
+0xa31748: push    eax
+0xa31749: call    loc_9E1460
+0xa3174e: mov     edx, [ebp+var_14]
+0xa31751: mov     esi, edx
+0xa31753: test    edx, edx
+0xa31755: jz      short loc_A31760
+0xa31757: mov     eax, [edx]
+0xa31759: push    edx
+0xa3175a: call    dword ptr [eax+4]
+0xa3175d: mov     edx, [ebp+var_14]
+0xa31760: mov     [ebp+var_4], 0FFFFFFFFh
+0xa31767: test    edx, edx
+0xa31769: jz      short loc_A31771
+0xa3176b: mov     ecx, [edx]
+0xa3176d: push    edx
+0xa3176e: call    dword ptr [ecx+8]
+0xa31771: mov     eax, esi
+0xa31773: mov     ecx, [ebp+var_C]
+0xa31776: mov     large fs:0, ecx
+0xa3177d: pop     ecx
+0xa3177e: pop     esi
+0xa3177f: mov     ecx, [ebp+var_10]
+0xa31782: xor     ecx, ebp; StackCookie
+0xa31784: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xa31789: mov     esp, ebp
+0xa3178b: pop     ebp
+0xa3178c: retn
+=== FUNC sub_AAA250 0xaaa250..0xaaa2dd ===
+0xaaa250: push    ebp
+0xaaa251: mov     ebp, esp
+0xaaa253: push    0FFFFFFFFh
+0xaaa255: push    offset SEH_9AE410
+0xaaa25a: mov     eax, large fs:0
+0xaaa260: push    eax
+0xaaa261: sub     esp, 8
+0xaaa264: mov     eax, ___security_cookie
+0xaaa269: xor     eax, ebp
+0xaaa26b: mov     [ebp+var_10], eax
+0xaaa26e: push    esi
+0xaaa26f: push    eax
+0xaaa270: lea     eax, [ebp+var_C]
+0xaaa273: mov     large fs:0, eax
+0xaaa279: mov     ecx, [ebp+arg_0]
+0xaaa27c: mov     [ebp+var_14], 0
+0xaaa283: lea     edx, [ebp+var_14]
+0xaaa286: mov     [ebp+var_4], 0
+0xaaa28d: mov     eax, [ecx]
+0xaaa28f: push    edx
+0xaaa290: push    ecx
+0xaaa291: call    dword ptr [eax+24h]
+0xaaa294: test    eax, eax
+0xaaa296: jns     short loc_AAA29E
+0xaaa298: push    eax
+0xaaa299: call    loc_9E1460
+0xaaa29e: mov     edx, [ebp+var_14]
+0xaaa2a1: mov     esi, edx
+0xaaa2a3: test    edx, edx
+0xaaa2a5: jz      short loc_AAA2B0
+0xaaa2a7: mov     eax, [edx]
+0xaaa2a9: push    edx
+0xaaa2aa: call    dword ptr [eax+4]
+0xaaa2ad: mov     edx, [ebp+var_14]
+0xaaa2b0: mov     [ebp+var_4], 0FFFFFFFFh
+0xaaa2b7: test    edx, edx
+0xaaa2b9: jz      short loc_AAA2C1
+0xaaa2bb: mov     ecx, [edx]
+0xaaa2bd: push    edx
+0xaaa2be: call    dword ptr [ecx+8]
+0xaaa2c1: mov     eax, esi
+0xaaa2c3: mov     ecx, [ebp+var_C]
+0xaaa2c6: mov     large fs:0, ecx
+0xaaa2cd: pop     ecx
+0xaaa2ce: pop     esi
+0xaaa2cf: mov     ecx, [ebp+var_10]
+0xaaa2d2: xor     ecx, ebp; StackCookie
+0xaaa2d4: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xaaa2d9: mov     esp, ebp
+0xaaa2db: pop     ebp
+0xaaa2dc: retn
+=== FUNC sub_D70350 0xd70350..0xd703dd ===
+0xd70350: push    ebp
+0xd70351: mov     ebp, esp
+0xd70353: push    0FFFFFFFFh
+0xd70355: push    offset SEH_9AE410
+0xd7035a: mov     eax, large fs:0
+0xd70360: push    eax
+0xd70361: sub     esp, 8
+0xd70364: mov     eax, ___security_cookie
+0xd70369: xor     eax, ebp
+0xd7036b: mov     [ebp+var_10], eax
+0xd7036e: push    esi
+0xd7036f: push    eax
+0xd70370: lea     eax, [ebp+var_C]
+0xd70373: mov     large fs:0, eax
+0xd70379: mov     ecx, [ebp+arg_0]
+0xd7037c: mov     [ebp+var_14], 0
+0xd70383: lea     edx, [ebp+var_14]
+0xd70386: mov     [ebp+var_4], 0
+0xd7038d: mov     eax, [ecx]
+0xd7038f: push    edx
+0xd70390: push    ecx
+0xd70391: call    dword ptr [eax+1Ch]
+0xd70394: test    eax, eax
+0xd70396: jns     short loc_D7039E
+0xd70398: push    eax
+0xd70399: call    loc_9E1460
+0xd7039e: mov     edx, [ebp+var_14]
+0xd703a1: mov     esi, edx
+0xd703a3: test    edx, edx
+0xd703a5: jz      short loc_D703B0
+0xd703a7: mov     eax, [edx]
+0xd703a9: push    edx
+0xd703aa: call    dword ptr [eax+4]
+0xd703ad: mov     edx, [ebp+var_14]
+0xd703b0: mov     [ebp+var_4], 0FFFFFFFFh
+0xd703b7: test    edx, edx
+0xd703b9: jz      short loc_D703C1
+0xd703bb: mov     ecx, [edx]
+0xd703bd: push    edx
+0xd703be: call    dword ptr [ecx+8]
+0xd703c1: mov     eax, esi
+0xd703c3: mov     ecx, [ebp+var_C]
+0xd703c6: mov     large fs:0, ecx
+0xd703cd: pop     ecx
+0xd703ce: pop     esi
+0xd703cf: mov     ecx, [ebp+var_10]
+0xd703d2: xor     ecx, ebp; StackCookie
+0xd703d4: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xd703d9: mov     esp, ebp
+0xd703db: pop     ebp
+0xd703dc: retn
+=== FUNC sub_ED2A00 0xed2a00..0xed2abd ===
+0xed2a00: push    ebp
+0xed2a01: mov     ebp, esp
+0xed2a03: push    0FFFFFFFFh
+0xed2a05: push    offset SEH_8F2940
+0xed2a0a: mov     eax, large fs:0
+0xed2a10: push    eax
+0xed2a11: sub     esp, 24h
+0xed2a14: mov     eax, ___security_cookie
+0xed2a19: xor     eax, ebp
+0xed2a1b: mov     [ebp+var_10], eax
+0xed2a1e: push    esi
+0xed2a1f: push    eax
+0xed2a20: lea     eax, [ebp+var_C]
+0xed2a23: mov     large fs:0, eax
+0xed2a29: mov     esi, ecx
+0xed2a2b: mov     [ebp+var_20], 320B7E22h
+0xed2a32: mov     [ebp+var_1C], 4CDF3CB0h
+0xed2a39: mov     [ebp+var_18], 281D6386h
+0xed2a40: mov     [ebp+var_14], 0EB650091h
+0xed2a47: mov     [ebp+var_24], 0
+0xed2a4e: lea     eax, [ebp+var_24]
+0xed2a51: push    eax
+0xed2a52: lea     eax, [ebp+var_20]
+0xed2a55: push    eax
+0xed2a56: push    offset aWindowsSecurit_2; "Windows.Security.Cryptography.Cryptogra"...
+0xed2a5b: mov     [ebp+var_4], 0
+0xed2a62: call    sub_114281C
+0xed2a67: test    eax, eax
+0xed2a69: jns     short loc_ED2A71
+0xed2a6b: push    eax
+0xed2a6c: call    loc_9E1460
+0xed2a71: push    esi
+0xed2a72: push    [ebp+var_24]
+0xed2a75: call    sub_ED2E10
+0xed2a7a: add     esp, 8
+0xed2a7d: mov     esi, eax
+0xed2a7f: push    0; string
+0xed2a81: call    WindowsDeleteString
+0xed2a86: push    0; string
+0xed2a88: call    WindowsDeleteString
+0xed2a8d: mov     [ebp+var_4], 0FFFFFFFFh
+0xed2a94: mov     ecx, [ebp+var_24]
+0xed2a97: test    ecx, ecx
+0xed2a99: jz      short loc_ED2AA1
+0xed2a9b: mov     eax, [ecx]
+0xed2a9d: push    ecx
+0xed2a9e: call    dword ptr [eax+8]
+0xed2aa1: mov     eax, esi
+0xed2aa3: mov     ecx, [ebp+var_C]
+0xed2aa6: mov     large fs:0, ecx
+0xed2aad: pop     ecx
+0xed2aae: pop     esi
+0xed2aaf: mov     ecx, [ebp+var_10]
+0xed2ab2: xor     ecx, ebp; StackCookie
+0xed2ab4: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xed2ab9: mov     esp, ebp
+0xed2abb: pop     ebp
+0xed2abc: retn
+=== FUNC sub_ED2890 0xed2890..0xed293f ===
+0xed2890: push    ebp
+0xed2891: mov     ebp, esp
+0xed2893: push    0FFFFFFFFh
+0xed2895: push    offset SEH_9ACE30
+0xed289a: mov     eax, large fs:0
+0xed28a0: push    eax
+0xed28a1: sub     esp, 24h
+0xed28a4: mov     eax, ___security_cookie
+0xed28a9: xor     eax, ebp
+0xed28ab: mov     [ebp+var_10], eax
+0xed28ae: push    esi
+0xed28af: push    eax
+0xed28b0: lea     eax, [ebp+var_C]
+0xed28b3: mov     large fs:0, eax
+0xed28b9: mov     esi, ecx
+0xed28bb: mov     [ebp+var_20], 9FAC9741h
+0xed28c2: mov     [ebp+var_1C], 43365CC4h
+0xed28c9: mov     [ebp+var_18], 126238AEh
+0xed28d0: mov     [ebp+var_14], 5A915AB7h
+0xed28d7: mov     [ebp+var_24], 0
+0xed28de: lea     eax, [ebp+var_24]
+0xed28e1: push    eax
+0xed28e2: lea     eax, [ebp+var_20]
+0xed28e5: push    eax
+0xed28e6: push    offset aWindowsSecurit_0; "Windows.Security.Cryptography.Core.Hash"...
+0xed28eb: mov     [ebp+var_4], 0
+0xed28f2: call    sub_114281C
+0xed28f7: test    eax, eax
+0xed28f9: jns     short loc_ED2901
+0xed28fb: push    eax
+0xed28fc: call    loc_9E1460
+0xed2901: push    esi
+0xed2902: push    [ebp+var_24]
+0xed2905: call    sub_A31820
+0xed290a: add     esp, 8
+0xed290d: mov     esi, eax
+0xed290f: mov     [ebp+var_4], 0FFFFFFFFh
+0xed2916: mov     edx, [ebp+var_24]
+0xed2919: test    edx, edx
+0xed291b: jz      short loc_ED2923
+0xed291d: mov     ecx, [edx]
+0xed291f: push    edx
+0xed2920: call    dword ptr [ecx+8]
+0xed2923: mov     eax, esi
+0xed2925: mov     ecx, [ebp+var_C]
+0xed2928: mov     large fs:0, ecx
+0xed292f: pop     ecx
+0xed2930: pop     esi
+0xed2931: mov     ecx, [ebp+var_10]
+0xed2934: xor     ecx, ebp; StackCookie
+0xed2936: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xed293b: mov     esp, ebp
+0xed293d: pop     ebp
+0xed293e: retn
+=== sub_ED1B20 rest 0xed1c60..0xed1df0 ===
+0xed1c60: lea     edx, [ebp-48h]
+0xed1c63: cmovnb  edx, [ebp-48h]
+0xed1c67: push    1; Size
+0xed1c69: movzx   eax, byte ptr [edx]
+0xed1c6c: shl     eax, 18h
+0xed1c6f: or      ecx, eax
+0xed1c71: movzx   eax, byte ptr [edx+1]
+0xed1c75: shl     eax, 10h
+0xed1c78: or      ecx, eax
+0xed1c7a: movzx   eax, byte ptr [edx+2]
+0xed1c7e: shl     eax, 8
+0xed1c81: or      ecx, eax
+0xed1c83: movzx   eax, byte ptr [edx+3]
+0xed1c87: or      ecx, eax
+0xed1c89: movzx   eax, byte ptr [edx+4]
+0xed1c8d: shl     eax, 18h
+0xed1c90: mov     [ebp-30h], ecx
+0xed1c93: mov     ecx, [ebp-2Ch]
+0xed1c96: or      ecx, eax
+0xed1c98: movzx   eax, byte ptr [edx+5]
+0xed1c9c: shl     eax, 10h
+0xed1c9f: or      ecx, eax
+0xed1ca1: movzx   eax, byte ptr [edx+6]
+0xed1ca5: shl     eax, 8
+0xed1ca8: or      ecx, eax
+0xed1caa: movzx   eax, byte ptr [edx+7]
+0xed1cae: or      ecx, eax
+0xed1cb0: movzx   eax, byte ptr [edx+8]
+0xed1cb4: shl     eax, 18h
+0xed1cb7: mov     [ebp-2Ch], ecx
+0xed1cba: mov     ecx, [ebp-28h]
+0xed1cbd: or      ecx, eax
+0xed1cbf: movzx   eax, byte ptr [edx+9]
+0xed1cc3: shl     eax, 10h
+0xed1cc6: or      ecx, eax
+0xed1cc8: movzx   eax, byte ptr [edx+0Ah]
+0xed1ccc: shl     eax, 8
+0xed1ccf: or      ecx, eax
+0xed1cd1: movzx   eax, byte ptr [edx+0Bh]
+0xed1cd5: or      ecx, eax
+0xed1cd7: movzx   eax, byte ptr [edx+0Ch]
+0xed1cdb: mov     [ebp-28h], ecx
+0xed1cde: mov     ecx, [ebp-24h]
+0xed1ce1: shl     eax, 18h
+0xed1ce4: or      ecx, eax
+0xed1ce6: movzx   eax, byte ptr [edx+0Dh]
+0xed1cea: shl     eax, 10h
+0xed1ced: or      ecx, eax
+0xed1cef: movzx   eax, byte ptr [edx+0Eh]
+0xed1cf3: shl     eax, 8
+0xed1cf6: or      ecx, eax
+0xed1cf8: movzx   eax, byte ptr [edx+0Fh]
+0xed1cfc: or      ecx, eax
+0xed1cfe: push    28h ; '('; Count
+0xed1d00: mov     [ebp-24h], ecx
+0xed1d03: call    ds:calloc; MSVCR110
+0xed1d09: add     esp, 8
+0xed1d0c: cmp     g_MemoryTrackingEnabled, 0
+0xed1d13: mov     esi, eax
+0xed1d15: jz      short loc_ED1D27
+0xed1d17: test    esi, esi
+0xed1d19: jz      short loc_ED1D27
+0xed1d1b: mov     edx, 28h ; '('
+0xed1d20: mov     ecx, esi
+0xed1d22: call    sub_D9EBF0
+0xed1d27: mov     eax, dword_13C4228
+0xed1d2c: inc     dword_13C4094
+0xed1d32: imul    eax, 8Ch
+0xed1d38: inc     dword_13C4180[eax]
+0xed1d3e: test    esi, esi
+0xed1d40: jz      short loc_ED1D69
+0xed1d42: movdqa  xmm0, xmmword ptr [ebp-30h]
+0xed1d47: mov     dword ptr [esi+24h], 0Fh
+0xed1d4e: mov     dword ptr [esi+20h], 0
+0xed1d55: mov     byte ptr [esi+10h], 0
+0xed1d59: movq    qword ptr [esi], xmm0
+0xed1d5d: movsd   xmm0, qword ptr [ebp-28h]
+0xed1d62: movq    qword ptr [esi+8], xmm0
+0xed1d67: jmp     short loc_ED1D6B
+0xed1d69: xor     esi, esi
+0xed1d6b: mov     byte ptr [ebp-4], 0Ah
+0xed1d6f: cmp     dword ptr [ebp-34h], 10h
+0xed1d73: jb      short loc_ED1D99
+0xed1d75: mov     eax, [ebp-48h]
+0xed1d78: test    eax, eax
+0xed1d7a: jz      short loc_ED1D99
+0xed1d7c: cmp     g_MemoryTrackingEnabled, 0
+0xed1d83: jz      short loc_ED1D8F
+0xed1d85: mov     ecx, eax
+0xed1d87: call    MemoryManager_UnregisterAllocation
+0xed1d8c: mov     eax, [ebp-48h]
+0xed1d8f: push    eax; Block
+0xed1d90: call    ds:__imp_free; MSVCR110
+0xed1d96: add     esp, 4
+0xed1d99: push    dword ptr [ebp-4Ch]; string
+0xed1d9c: call    WindowsDeleteString
+0xed1da1: mov     byte ptr [ebp-4], 4
+0xed1da5: mov     eax, [edi]
+0xed1da7: push    edi
+0xed1da8: call    dword ptr [eax+8]
+0xed1dab: mov     byte ptr [ebp-4], 1
+0xed1daf: mov     ecx, [ebp-50h]
+0xed1db2: test    ecx, ecx
+0xed1db4: jz      short loc_ED1DBC
+0xed1db6: mov     eax, [ecx]
+0xed1db8: push    ecx
+0xed1db9: call    dword ptr [eax+8]
+0xed1dbc: mov     dword ptr [ebp-4], 0FFFFFFFFh
+0xed1dc3: mov     eax, [ebp-54h]
+0xed1dc6: test    eax, eax
+0xed1dc8: jz      short loc_ED1DD0
+0xed1dca: mov     ecx, [eax]
+0xed1dcc: push    eax
+0xed1dcd: call    dword ptr [ecx+8]
+0xed1dd0: mov     eax, esi
+0xed1dd2: mov     ecx, [ebp-0Ch]
+0xed1dd5: mov     large fs:0, ecx
+0xed1ddc: pop     ecx
+0xed1ddd: pop     edi
+0xed1dde: pop     esi
+0xed1ddf: mov     ecx, [ebp-14h]
+0xed1de2: xor     ecx, ebp; StackCookie
+0xed1de4: call    @__security_check_cookie@4; __security_check_cookie(x)
+0xed1de9: mov     esp, ebp
+0xed1deb: pop     ebp
+0xed1dec: mov     esp, ebx
+0xed1dee: pop     ebx
+0xed1def: retn
