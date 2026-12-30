@@ -1,0 +1,293 @@
+=== CUSTOM PY ===
+=== FUNC sub_E0C400 0xe0c400..0xe0c44d ===
+0xe0c400: push    esi
+0xe0c401: mov     esi, ecx
+0xe0c403: cmp     dword ptr [esi+10h], 0
+0xe0c407: jz      short loc_E0C42A
+0xe0c409: mov     ecx, [esi+18h]
+0xe0c40c: test    ecx, ecx
+0xe0c40e: jnz     short loc_E0C424
+0xe0c410: mov     ecx, esi
+0xe0c412: call    sub_E0C930
+0xe0c417: test    al, al
+0xe0c419: jz      short loc_E0C44B
+0xe0c41b: mov     ecx, [esi+18h]
+0xe0c41e: pop     esi
+0xe0c41f: mov     eax, [ecx]
+0xe0c421: jmp     dword ptr [eax+14h]
+0xe0c424: mov     eax, [ecx]
+0xe0c426: pop     esi
+0xe0c427: jmp     dword ptr [eax+14h]
+0xe0c42a: mov     ecx, [esi+1Ch]
+0xe0c42d: test    ecx, ecx
+0xe0c42f: jnz     short loc_E0C445
+0xe0c431: mov     ecx, esi
+0xe0c433: call    sub_E0CAE0
+0xe0c438: test    al, al
+0xe0c43a: jz      short loc_E0C44B
+0xe0c43c: mov     ecx, [esi+1Ch]
+0xe0c43f: pop     esi
+0xe0c440: mov     eax, [ecx]
+0xe0c442: jmp     dword ptr [eax+14h]
+0xe0c445: mov     eax, [ecx]
+0xe0c447: pop     esi
+0xe0c448: jmp     dword ptr [eax+14h]
+0xe0c44b: pop     esi
+0xe0c44c: retn
+=== FUNC sub_E0C450 0xe0c450..0xe0c4af ===
+0xe0c450: push    esi
+0xe0c451: mov     esi, ecx
+0xe0c453: mov     eax, [esi]
+0xe0c455: mov     eax, [eax+1Ch]
+0xe0c458: call    eax
+0xe0c45a: test    al, al
+0xe0c45c: jz      short loc_E0C48F
+0xe0c45e: cmp     dword ptr [esi+10h], 0
+0xe0c462: jz      short loc_E0C491
+0xe0c464: mov     ecx, [esi+18h]
+0xe0c467: mov     eax, [ecx]
+0xe0c469: call    dword ptr [eax+18h]
+0xe0c46c: mov     ecx, [esi+18h]
+0xe0c46f: mov     eax, [ecx]
+0xe0c471: mov     eax, [eax+1Ch]
+0xe0c474: call    eax
+0xe0c476: test    al, al
+0xe0c478: jnz     short loc_E0C48F
+0xe0c47a: mov     ecx, [esi+18h]
+0xe0c47d: mov     dword ptr [esi+18h], 0
+0xe0c484: test    ecx, ecx
+0xe0c486: jz      short loc_E0C48F
+0xe0c488: mov     eax, [ecx]
+0xe0c48a: push    1
+0xe0c48c: call    dword ptr [eax+10h]
+0xe0c48f: pop     esi
+0xe0c490: retn
+0xe0c491: mov     ecx, [esi+1Ch]
+0xe0c494: mov     eax, [ecx]
+0xe0c496: call    dword ptr [eax+18h]
+0xe0c499: mov     ecx, [esi+1Ch]
+0xe0c49c: mov     eax, [ecx]
+0xe0c49e: mov     eax, [eax+1Ch]
+0xe0c4a1: call    eax
+0xe0c4a3: test    al, al
+0xe0c4a5: jnz     short loc_E0C48F
+0xe0c4a7: mov     ecx, esi
+0xe0c4a9: pop     esi
+0xe0c4aa: jmp     sub_E0CB90
+=== FUNC sub_E0C1C0 0xe0c1c0..0xe0c257 ===
+0xe0c1c0: push    ebp
+0xe0c1c1: mov     ebp, esp
+0xe0c1c3: push    0FFFFFFFFh
+0xe0c1c5: push    offset SEH_A0C1C0
+0xe0c1ca: mov     eax, large fs:0
+0xe0c1d0: push    eax
+0xe0c1d1: push    ecx
+0xe0c1d2: push    esi
+0xe0c1d3: mov     eax, ___security_cookie
+0xe0c1d8: xor     eax, ebp
+0xe0c1da: push    eax
+0xe0c1db: lea     eax, [ebp+var_C]
+0xe0c1de: mov     large fs:0, eax
+0xe0c1e4: mov     esi, ecx
+0xe0c1e6: mov     [ebp+var_10], esi
+0xe0c1e9: mov     dword ptr [esi], offset ??_7RedundantStream@stream@jet@@6B@; const jet::stream::RedundantStream::`vftable'
+0xe0c1ef: mov     [ebp+var_4], 1
+0xe0c1f6: mov     ecx, [esi+1Ch]
+0xe0c1f9: test    ecx, ecx
+0xe0c1fb: jz      short loc_E0C204
+0xe0c1fd: mov     eax, [ecx]
+0xe0c1ff: push    1
+0xe0c201: call    dword ptr [eax+10h]
+0xe0c204: mov     byte ptr [ebp+var_4], 0
+0xe0c208: mov     ecx, [esi+18h]
+0xe0c20b: test    ecx, ecx
+0xe0c20d: jz      short loc_E0C216
+0xe0c20f: mov     eax, [ecx]
+0xe0c211: push    1
+0xe0c213: call    dword ptr [eax+10h]
+0xe0c216: test    [ebp+arg_0], 1
+0xe0c21a: mov     [ebp+var_4], 0FFFFFFFFh
+0xe0c221: mov     dword ptr [esi], offset ??_7IStream@stream@jet@@6B@; const jet::stream::IStream::`vftable'
+0xe0c227: jz      short loc_E0C243
+0xe0c229: cmp     g_MemoryTrackingEnabled, 0
+0xe0c230: jz      short loc_E0C239
+0xe0c232: mov     ecx, esi
+0xe0c234: call    MemoryManager_UnregisterAllocation
+0xe0c239: push    esi; Block
+0xe0c23a: call    ds:__imp_free; MSVCR110
+0xe0c240: add     esp, 4
+0xe0c243: mov     eax, esi
+0xe0c245: mov     ecx, [ebp+var_C]
+0xe0c248: mov     large fs:0, ecx
+0xe0c24f: pop     ecx
+0xe0c250: pop     esi
+0xe0c251: mov     esp, ebp
+0xe0c253: pop     ebp
+0xe0c254: retn    4
+=== FUNC sub_E0C140 0xe0c140..0xe0c167 ===
+0xe0c140: push    ebp
+0xe0c141: mov     ebp, esp
+0xe0c143: mov     eax, [ebp+arg_0]
+0xe0c146: cmp     eax, offset unk_13CC114
+0xe0c14b: jz      short loc_E0C161
+0xe0c14d: cmp     eax, offset unk_13CC0C4
+0xe0c152: jz      short loc_E0C161
+0xe0c154: cmp     eax, offset unk_13CC0C8
+0xe0c159: jz      short loc_E0C161
+0xe0c15b: xor     al, al
+0xe0c15d: pop     ebp
+0xe0c15e: retn    4
+0xe0c161: mov     al, 1
+0xe0c163: pop     ebp
+0xe0c164: retn    4
+=== FUNC sub_E0C170 0xe0c170..0xe0c199 ===
+0xe0c170: push    ebp
+0xe0c171: mov     ebp, esp
+0xe0c173: mov     edx, [ebp+arg_0]
+0xe0c176: cmp     edx, offset unk_13CC114
+0xe0c17c: jz      short loc_E0C193
+0xe0c17e: cmp     edx, offset unk_13CC0C4
+0xe0c184: jz      short loc_E0C193
+0xe0c186: xor     eax, eax
+0xe0c188: cmp     edx, offset unk_13CC0C8
+0xe0c18e: cmovz   eax, ecx
+0xe0c191: mov     ecx, eax
+0xe0c193: mov     eax, ecx
+0xe0c195: pop     ebp
+0xe0c196: retn    4
+====================================================================================================
+FUNC sub_E0C930 0xe0c930..0xe0cada
+char __thiscall sub_E0C930(int this)
+{
+  int v2; // ecx
+  int v3; // esi
+  int v5; // edi
+  int v6; // ebx
+  int v7; // edi
+  int v8; // ebx
+  GameStringData *v9; // eax
+  int v10; // eax
+  int v11; // ecx
+  _DWORD *v12; // edx
+  int v13; // ecx
+  int v14; // eax
+  char v15; // bl
+  int v16; // [esp+0h] [ebp-3Ch]
+  int v18; // [esp+18h] [ebp-24h]
+  int v19; // [esp+20h] [ebp-1Ch] BYREF
+  int v20; // [esp+24h] [ebp-18h] BYREF
+  int v21; // [esp+38h] [ebp-4h]
+
+  v2 = *(_DWORD *)(this + 24);
+  *(_DWORD *)(this + 24) = 0;
+  if ( v2 != 0 )
+    (*(void (__thiscall **)(int, int))(*(_DWORD *)v2 + 16))(v2, 1);
+  v3 = *(_DWORD *)(this + 16);
+  if ( v3 == 0 )
+    return 0;
+  (*(void (__thiscall **)(_DWORD))(*(_DWORD *)v3 + 20))(*(_DWORD *)(this + 16));
+  v21 = 0;
+  if ( (*(unsigned __int8 (__thiscall **)(_DWORD))(**(_DWORD **)(this + 16) + 28))(*(_DWORD *)(this + 16)) != 0 )
+  {
+    v5 = *(_DWORD *)(this + 16);
+    v20 = 0;
+    v19 = 0;
+    v6 = sub_E0C6E0();
+    if ( v6 >= 0 )
+    {
+      while ( 1 )
+      {
+        (*(void (__thiscall **)(int, int))(*(_DWORD *)v5 + 48))(v5, v6);
+        (*(void (__thiscall **)(int, int *))(*(_DWORD *)v5 + 44))(v5, &v20);
+        (*(void (__thiscall **)(int, int *))(*(_DWORD *)v5 + 44))(v5, &v19);
+        v18 = sub_E0C800(v19, v16);
+        if ( v18 >= 0 )
+          break;
+        (*(void (__thiscall **)(int, int))(*(_DWORD *)v5 + 48))(v5, v6);
+        v6 = sub_E0C6E0();
+        if ( v6 < 0 )
+          goto LABEL_9;
+      }
+      v7 = this;
+      v8 = v18;
+      goto LABEL_12;
+    }
+LABEL_9:
+    v7 = this;
+    if ( *(_BYTE *)(this + 36) == 0 )
+    {
+      v8 = 0;
+      v19 = (*(int (__thiscall **)(_DWORD))(**(_DWORD **)(this + 16) + 72))(*(_DWORD *)(this + 16));
+LABEL_12:
+      v9 = MemoryManager_Calloc(0x30u);
+      if ( v9 != nullptr )
+      {
+        v9->unk_10 = 0;
+        v9->unk_14 = 0;
+        v10 = sub_E30770(v9);
+      }
+      else
+      {
+        v10 = 0;
+      }
+      v11 = *(_DWORD *)(v7 + 24);
+      *(_DWORD *)(v7 + 24) = v10;
+      if ( v11 != 0 )
+        (*(void (__thiscall **)(int, int))(*(_DWORD *)v11 + 16))(v11, 1);
+      v12 = *(_DWORD **)(v7 + 24);
+      v13 = v19;
+      v14 = *(_DWORD *)(v7 + 16);
+      v12[6] = v8;
+      v12[4] = v14;
+      v12[5] = 0;
+      v12[7] = v13;
+      v15 = 1;
+      goto LABEL_19;
+    }
+  }
+  v15 = 0;
+LABEL_19:
+  v21 = -1;
+  if ( (*(unsigned __int8 (__thiscall **)(int))(*(_DWORD *)v3 + 28))(v3) != 0 )
+    (*(void (__thiscall **)(int))(*(_DWORD *)v3 + 24))(v3);
+  return v15;
+}
+
+====================================================================================================
+FUNC sub_E0CAE0 0xe0cae0..0xe0cb8a
+char __thiscall sub_E0CAE0(_DWORD *this)
+{
+  _DWORD *v2; // eax
+  _DWORD *v3; // esi
+  int v4; // ecx
+
+  v2 = calloc(0x30u, 1u);
+  v3 = v2;
+  if ( g_MemoryTrackingEnabled != 0 && v2 != nullptr )
+    sub_D9EBF0((int)v2, 0x30u);
+  ++dword_13C4094;
+  ++dword_13C4180[35 * dword_13C4228];
+  if ( v3 != nullptr )
+  {
+    v3[5] = 0;
+    v3[2] = 0;
+    v3[3] = 0;
+    *v3 = &jet::stream::MemoryStream::`vftable';
+    v3[5] = 0;
+    v3[6] = 0;
+    v3[4] = &ustl::memblock::`vftable';
+    v3[7] = 0;
+    v3[8] = 0;
+    *((_BYTE *)v3 + 36) = 0;
+    v3[10] = 0;
+  }
+  else
+  {
+    v3 = nullptr;
+  }
+  v4 = *(this + 7);
+  *(this + 7) = v3;
+  if ( v4 != 0 )
+    (*(void (__thiscall **)(int, int))(*(_DWORD *)v4 + 16))(v4, 1);
+  return 1;
+}

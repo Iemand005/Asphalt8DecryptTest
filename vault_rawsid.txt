@@ -1,0 +1,33 @@
+ITEM 0 RES=CCredentialsManager
+  PSidBin hr=00000057 len=0 | AllStr hr=000006c5 len=0
+ITEM 1 RES=CCredentialsManager
+  PSidBin hr=00000057 len=0 | AllStr hr=000006c5 len=0
+ITEM 2 RES=SnapshotEncryptionIV
+  PSidBin hr=00000057 len=0 | AllStr hr=000006c5 len=0
+ITEM 3 RES=577c775553b0ed7b61df173fc2bc5cfd
+  PSidBin hr=00000057 len=0 | AllStr hr=000006c5 len=0
+ITEM 4 RES=http://localhost/
+  PSidBin hr=00000000 len=12 | AllStr hr=000006c5 len=0
+  CRED_HEX=4C6F75776572696A73303035
+ITEM 5 RES=_GAIA_ANON_GLUID
+  PSidBin hr=00000057 len=0 | AllStr hr=000006c5 len=0
+ITEM 6 RES=SAClientApp
+  PSidBin hr=00000057 len=0 | AllStr hr=000006c5 len=0
+ITEM 7 RES=a57770e278a146882e4294cf4640b36c
+  PSidBin hr=00000057 len=0 | AllStr hr=000006c5 len=0
+ITEM 8 RES=SnapshotEncryptionKey
+  PSidBin hr=00000057 len=0 | AllStr hr=000006c5 len=0
+ITEM 9 RES=301d284eb010e729e48b7f4a5ebcbd4f
+  PSidBin hr=00000057 len=0 | AllStr hr=000006c5 len=0
+ITEM 10 RES=SnapshotEncryptionKey
+  PSidBin hr=00000057 len=0 | AllStr hr=000006c5 len=0
+ITEM 11 RES=GeodeAuth
+  PSidBin hr=00000057 len=0 | AllStr hr=000006c5 len=0
+ITEM 12 RES=cdca739dfd0cd300f8fe13d82b9f63f4
+  PSidBin hr=00000057 len=0 | AllStr hr=000006c5 len=0
+ITEM 13 RES=SnapshotEncryptionIV
+  PSidBin hr=00000057 len=0 | AllStr hr=000006c5 len=0
+ITEM 14 RES=41016eadb58a78ab9e30a2b3b190f21d
+  PSidBin hr=00000057 len=0 | AllStr hr=000006c5 len=0
+ITEM 15 RES=GlideX.CredentialService
+  PSidBin hr=00000057 len=0 | AllStr hr=000006c5 len=0

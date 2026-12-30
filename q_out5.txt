@@ -1,0 +1,333 @@
+====================================================================================================
+FUNC DecryptingStream_Process 0xe25b50..0xe25ca1
+void __thiscall DecryptingStream_Process(DecryptingStream *this)
+{
+  _DWORD *input; // ecx
+  int *v3; // edi
+  int v4; // esi
+  int v5; // eax
+  int v6; // edi
+  _DWORD v7[5]; // [esp+20h] [ebp-14h] BYREF
+
+  (*(void (__thiscall **)(int *, _DWORD))(*this->input + 48))(this->input, 0);
+  if ( !this->processed && (*(int (__thiscall **)(int *))(*this->input + 72))(this->input) != 0 )
+  {
+    input = this->input;
+    v7[0] = 0;
+    (*(void (__thiscall **)(_DWORD *, _DWORD *))(*input + 40))(input, v7);
+    v7[4] = 0;
+    v3 = this->input;
+    v4 = (*(int (__thiscall **)(int *))(*v3 + 72))(v3);
+    v5 = (*(int (__thiscall **)(int *))(*v3 + 56))(v3);
+    sub_C95790(v4 - v5);
+    (*(void (__thiscall **)(int *, _DWORD, _DWORD))(*this->input + 32))(this->input, 0, 0);
+    if ( LOWORD(v7[0]) == 0 )
+    {
+      (*((void (__thiscall **)(int **, _DWORD, _DWORD))this->output + 21))(&this->output, 0, 0);
+LABEL_9:
+      (*((void (__thiscall **)(int **, _DWORD))this->output + 12))(&this->output, 0);
+      this->processed = true;
+      return;
+    }
+    if ( LOWORD(v7[0]) != 1 )
+      goto LABEL_9;
+    XTEA_TransformBlocks8(nullptr, 0, (GameString *)this->keySource);
+    v6 = MEMORY[0];
+    if ( MEMORY[0] <= 0xFFFFFFF8 && sub_DD8B70((_BYTE *)8, MEMORY[0]) == MEMORY[4] )
+    {
+      (*((void (__thiscall **)(int **, int, int))this->output + 21))(&this->output, 8, v6);
+      goto LABEL_9;
+    }
+  }
+}
+
+====================================================================================================
+FUNC sub_1226160 0x1226160..0x1226173
+_DWORD *__cdecl sub_1226160()
+{
+  _DWORD *result; // eax
+
+  result = (_DWORD *)dword_13C5D64;
+  if ( dword_13C5D64 != 0 )
+  {
+    result = *(_DWORD **)(dword_13C5D64 + 28);
+    if ( result != nullptr )
+      --*result;
+  }
+  return result;
+}
+
+====================================================================================================
+DISASM 0x11988b0..0x1198978
+0x11988b0: mov     ecx, offset dword_13C5D60
+0x11988b5: jmp     sub_9E4800
+0x11988ba: mov     edx, [esp-4+arg_4]
+0x11988be: lea     eax, [edx+0Ch]
+0x11988c1: mov     ecx, [edx-4]
+0x11988c4: xor     ecx, eax; StackCookie
+0x11988c6: call    @__security_check_cookie@4; __security_check_cookie(x)
+0x11988cb: mov     eax, offset unk_130FDC0
+0x11988d0: jmp     __CxxFrameHandler3
+0x11988d5: align 10h
+0x11988e0: mov     ecx, offset dword_13C5D64
+0x11988e5: jmp     sub_9E4800
+0x11988ea: mov     edx, [esp-4+arg_4]
+0x11988ee: lea     eax, [edx+0Ch]
+0x11988f1: mov     ecx, [edx-4]
+0x11988f4: xor     ecx, eax; StackCookie
+0x11988f6: call    @__security_check_cookie@4; __security_check_cookie(x)
+0x11988fb: mov     eax, offset unk_130FD94
+0x1198900: jmp     __CxxFrameHandler3
+0x1198905: align 10h
+0x1198910: mov     ecx, offset dword_13C5D68
+0x1198915: jmp     sub_9E4800
+0x119891a: mov     edx, [esp-4+arg_4]
+0x119891e: lea     eax, [edx+0Ch]
+0x1198921: mov     ecx, [edx-4]
+0x1198924: xor     ecx, eax; StackCookie
+0x1198926: call    @__security_check_cookie@4; __security_check_cookie(x)
+0x119892b: mov     eax, offset unk_130FD68
+0x1198930: jmp     __CxxFrameHandler3
+0x1198935: align 10h
+0x1198940: lea     ecx, [ebp+a2]
+0x1198946: jmp     sub_D97140
+0x119894b: lea     ecx, [ebp+Block]
+0x1198951: jmp     sub_9E4800
+0x1198956: lea     ecx, [ebp+var_160]
+0x119895c: jmp     sub_D97140
+0x1198961: lea     ecx, [ebp+Block]
+0x1198967: jmp     sub_9E4800
+0x119896c: mov     eax, [ebp+Block]
+0x1198972: push    eax; Block
+0x1198973: call    sub_9E6600
+NAME 0x127efd4 aCredentialList
+NAME 0x127fa00 aCredentialType
+NAME 0x128c01c aCredentialtype
+NAME 0x128c0f8 aForcredentials
+NAME 0x128c13c aCredentialUser
+NAME 0x128c150 aCredentialstol
+NAME 0x128c224 aForcredential
+NAME 0x128c240 aCredentials
+NAME 0x128c3e8 aForCredential
+NAME 0x128c9bc aForCredentialT
+NAME 0x128c9f8 aAuthCredential
+NAME 0x128d078 aFromCredential
+NAME 0x128d278 aForCredentialT_0
+NAME 0x128d558 aCredentials_0
+NAME 0x138360c aCredential_2
+STR 0x127c1b4 'public/api/%s/post_seshat_and_leaderboard.php'
+STR 0x127c3dc 'seshatSaveKey'
+STR 0x12a3838 'SeshatFileKey'
+STR 0x12a38a4 'seshatKeyValue'
+STR 0x12a4a8c 'Error saving Seshat Data'
+STR 0x13b57a0 '.?AVSeshat@gaia@@'
+STR 0x13c22a8 '.?AV?$SimpleManager@VBinaryDataSeshat@social@@$0A@@social@@'
+STR 0x13c22f0 '.?AV?$SSingleton@V?$SimpleManager@VBinaryDataSeshat@social@@$00@social@@@social@@'
+STR 0x13c2f58 '.?AVBinaryDataSeshat@social@@'
+=== CUSTOM PY ===
+maybeErrorMessage EA = 0x13c5170
+  me xref 0xa4c2ee in Settings_Load: mov     eax, maybeErrorMessage
+  me xref 0xa4c3ce in SettingsManager_SaveSettings: mov     eax, maybeErrorMessage
+  me xref 0xa4c4ae in DebugSettings_Load: mov     eax, maybeErrorMessage
+  me xref 0xa4c58e in SettingsManager_SaveDebugSettings: mov     eax, maybeErrorMessage
+  me xref 0xb2cff6 in sub_B2CFC0: mov     eax, maybeErrorMessage
+  me xref 0xb2d62f in GhostEventsConfiguration_ImportAndSave: mov     eax, maybeErrorMessage
+  me xref 0x116cab0 in sub_11FED60: mov     ecx, offset maybeErrorMessage
+  me xref 0x11fed87 in sub_11FED60: mov     ecx, offset maybeErrorMessage
+  me xref 0x1220ab0 in sub_1220AB0: mov     eax, maybeErrorMessage
+--- disasm 0x1198880..0x1198920
+0x1198880: mov     ecx, offset dword_13C5D54
+0x1198885: jmp     sub_9E4800
+0x119888a: mov     edx, [esp-4+arg_4]
+0x119888e: lea     eax, [edx+0Ch]
+0x1198891: mov     ecx, [edx-4]
+0x1198894: xor     ecx, eax; StackCookie
+0x1198896: call    @__security_check_cookie@4; __security_check_cookie(x)
+0x119889b: mov     eax, offset unk_130FE44
+0x11988a0: jmp     __CxxFrameHandler3
+0x11988a5: align 10h
+0x11988b0: mov     ecx, offset dword_13C5D60
+0x11988b5: jmp     sub_9E4800
+0x11988ba: mov     edx, [esp-4+arg_4]
+0x11988be: lea     eax, [edx+0Ch]
+0x11988c1: mov     ecx, [edx-4]
+0x11988c4: xor     ecx, eax; StackCookie
+0x11988c6: call    @__security_check_cookie@4; __security_check_cookie(x)
+0x11988cb: mov     eax, offset unk_130FDC0
+0x11988d0: jmp     __CxxFrameHandler3
+0x11988d5: align 10h
+0x11988e0: mov     ecx, offset dword_13C5D64
+0x11988e5: jmp     sub_9E4800
+0x11988ea: mov     edx, [esp-4+arg_4]
+0x11988ee: lea     eax, [edx+0Ch]
+0x11988f1: mov     ecx, [edx-4]
+0x11988f4: xor     ecx, eax; StackCookie
+0x11988f6: call    @__security_check_cookie@4; __security_check_cookie(x)
+0x11988fb: mov     eax, offset unk_130FD94
+0x1198900: jmp     __CxxFrameHandler3
+0x1198905: align 10h
+0x1198910: mov     ecx, offset dword_13C5D68
+0x1198915: jmp     sub_9E4800
+0x119891a: mov     edx, [esp-4+arg_4]
+0x119891e: lea     eax, [edx+0Ch]
+FileBuffer_LoadAndProcess = 0xe0b4e0
+====================================================================================================
+FUNC FileBuffer_LoadAndProcess 0xe0b4e0..0xe0b71f
+char __thiscall FileBuffer_LoadAndProcess(JetStream *this, GameString *fileName_1, FileBufferMode mode)
+{
+  GameStringData *pFilePath; // eax
+  int *refCount; // ecx
+  GameStringData *data; // ecx
+  int *v7; // eax
+  int *v8; // eax
+  GameStringData *v9; // eax
+  char *chars; // eax
+  unsigned int v11; // eax
+  WCHAR *v12; // edx
+  int v13; // ecx
+  int v14; // ebx
+  GameStringData *v15; // eax
+  char *v16; // eax
+  int hFile; // ebx
+  int v18; // eax
+  char v19; // bl
+  WCHAR *v20; // esi
+  FileBuffer_vftable *vftable; // eax
+  FileBuffer_vftable *pThis; // eax
+  GameStringData *fullPath; // [esp+14h] [ebp-524h] BYREF
+  WCHAR WideCharStr[128]; // [esp+18h] [ebp-520h] BYREF
+  unsigned int v26; // [esp+118h] [ebp-420h]
+  WCHAR *fileName; // [esp+11Ch] [ebp-41Ch]
+  int v28; // [esp+120h] [ebp-418h]
+  _BYTE buffer[1024]; // [esp+128h] [ebp-410h] BYREF
+  int v30; // [esp+534h] [ebp-4h]
+
+  this->mode = mode;
+  pFilePath = *GetFilePath(&fullPath, (int **)fileName_1);
+  if ( pFilePath != nullptr )
+  {
+    refCount = pFilePath->refCount;
+    if ( refCount != nullptr )
+      ++*refCount;
+  }
+  data = this->fileName.data;
+  this->fileName.data = pFilePath;
+  if ( data != nullptr )
+  {
+    v7 = data->refCount;
+    if ( v7 != nullptr )
+      --*v7;
+  }
+  if ( fullPath != nullptr )
+  {
+    v8 = fullPath->refCount;
+    if ( v8 != nullptr )
+      --*v8;
+  }
+  this->field_2C = 0;
+  sub_C95790(0);
+  if ( this->mode != FileBufferMode_Read )
+  {
+    pThis = this->vftable;
+    BYTE1(this->data) = 1;
+    (*((void (__thiscall **)(JetStream *))&pThis->gap48 + 2))(this);
+    return 1;
+  }
+  v9 = this->fileName.data;
+  if ( v9 != nullptr )
+    chars = v9->chars;
+  else
+    chars = thatonestringthing;
+  v11 = MultiByteToWideChar(0xFDE9u, 0, chars, -1, nullptr, 0);
+  v12 = WideCharStr;
+  v13 = 0;
+  v14 = v11;
+  v26 = 128;
+  fileName = WideCharStr;
+  v28 = 0;
+  v30 = 0;
+  if ( v11 != 0 )
+  {
+    if ( v11 > 0x80 )
+    {
+      sub_DD27F0(v11);
+      v13 = v28;
+      v12 = fileName;
+    }
+    v28 = v14 + v13;
+  }
+  v15 = this->fileName.data;
+  if ( v15 != nullptr )
+    v16 = v15->chars;
+  else
+    v16 = thatonestringthing;
+  MultiByteToWideChar(0xFDE9u, 0, v16, -1, v12, v14);
+  hFile = _wopen(fileName, 0x8000, 0);
+  if ( hFile >= 0 )
+  {
+    if ( (unsigned int)(this->bufferCapacityEnd - (uint8_t *)this->bufferBegin) < 0x2000 )
+      sub_C95940(0x2000u);
+    v18 = read(hFile, buffer, 0x400u);
+    if ( v18 >= 0 )
+    {
+      for ( ; v18 > 0; v18 = read(hFile, buffer, 0x400u) )
+        sub_E0BF10(this->bufferAddress, (int)buffer, (int)&buffer[v18], (int)fullPath);
+      close(hFile);
+      vftable = this->vftable;
+      BYTE1(this->data) = 1;
+      (*((void (__thiscall **)(JetStream *))&vftable->gap48 + 2))(this);
+      v19 = 1;
+      goto LABEL_27;
+    }
+    close(hFile);
+  }
+  v19 = 0;
+LABEL_27:
+  v30 = -1;
+  v20 = fileName;
+  if ( fileName != nullptr && v26 > 0x80 )
+  {
+    if ( g_MemoryTrackingEnabled != 0 )
+      MemoryManager_UnregisterAllocation(fileName);
+    free(v20);
+  }
+  return v19;
+}
+
+--- data around 0x13b1930..0x13b19b0
+  0x13b1930: 00404074 
+  0x13b1934: 012388bc off_12388BC
+  0x13b1938: 00000000 
+  0x13b193c: 56413f2e 
+  0x13b1940: 72636e45 
+  0x13b1944: 65747079 
+  0x13b1948: 72745364 
+  0x13b194c: 406d6165 
+  0x13b1950: 65727473 
+  0x13b1954: 6a406d61 
+  0x13b1958: 40407465 
+  0x13b195c: 00000000 
+  0x13b1960: 012c5180 ??_R4EncryptedStream@stream@jet@@6B@
+  0x13b1964: 00e257c0 sub_E257C0
+  0x13b1968: 00e257e0 sub_E257E0
+  0x13b196c: 00e25810 sub_E25810
+  0x13b1970: 00e25820 sub_E25820
+  0x13b1974: 00e258b0 sub_E258B0
+  0x13b1978: 00e259b0 sub_E259B0
+  0x13b197c: 00e259d0 sub_E259D0
+  0x13b1980: 00e259f0 sub_E259F0
+  0x13b1984: 00e25a30 sub_E25A30
+  0x13b1988: 00e25a50 sub_E25A50
+  0x13b198c: 00e25a70 sub_E25A70
+  0x13b1990: 00e25a90 sub_E25A90
+  0x13b1994: 00e25ab0 sub_E25AB0
+  0x13b1998: 00e25ad0 sub_E25AD0
+  0x13b199c: 00e25af0 sub_E25AF0
+  0x13b19a0: 00e25b10 sub_E25B10
+  0x13b19a4: 00e25b30 sub_E25B30
+  0x13b19a8: 00e25b40 sub_E25B40
+  0x13b19ac: 00e25a00 sub_E25A00
+  vt xref to 0x13b1934 from 0x12c518c (): dd offset ??_R0?AVEncryptedStream@stream@jet@@@8; reference to type description
+  vt xref to 0x13b1934 from 0x12c51a4 (): dd offset ??_R0?AVEncryptedStream@stream@jet@@@8; reference to type description
+  vt xref to 0x13b1964 from 0xe2584a (sub_E25830): mov     dword ptr [ecx], offset ??_7EncryptedStream@stream@jet@@6B@; const jet::stream::EncryptedStream::`vftable'
+  vt xref to 0x13b1964 from 0xe2591d (sub_E258F0): mov     dword ptr [esi], offset ??_7EncryptedStream@stream@jet@@6B@; const jet::stream::EncryptedStream::`vftable'

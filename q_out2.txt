@@ -1,0 +1,1002 @@
+====================================================================================================
+FUNC ProfileDocument_Save 0xd991e0..0xd9937e
+void __thiscall ProfileDocument_Save(PlayerProfile *this)
+{
+  GameStringData *outStr; // esi
+  logog::Message *v3; // edi
+  logog::Message *v4; // eax
+  struct _RTL_CRITICAL_SECTION *lpCriticalSection; // edi
+  struct_v6 *v6; // eax
+  logog::Message *v7; // eax
+  char *chars; // edx
+  int *refCount; // eax
+  int v10; // [esp-10h] [ebp-40h]
+  int v11; // [esp-Ch] [ebp-3Ch]
+  int v12; // [esp-8h] [ebp-38h]
+  GameString outString; // [esp+20h] [ebp-10h] BYREF
+  int v14; // [esp+2Ch] [ebp-4h]
+
+  outString.data = nullptr;
+  ProfileDocument_GetSourceString(this, &outString);
+  v14 = 0;
+  FileBuffer_LoadAndProcess(&this->fileStream, &outString, FileBufferMode_Unknown2);
+  outStr = outString.data;
+  if ( BYTE1(this->fileStream.data) != 0 )
+  {
+    ProfileDocument_SaveToStream(this, &this->fileStream);
+  }
+  else
+  {
+    v3 = (logog::Message *)dword_13C8938;
+    if ( dword_13C8938 == 0 )
+    {
+      v4 = (logog::Message *)off_13C8914(28);
+      v3 = v4;
+      if ( v4 != nullptr )
+      {
+        v4->vftable = &logog::Mutex::`vftable';
+        InitializeCriticalSectionEx(&v4->criticalSection2, 0, 0);
+      }
+      else
+      {
+        v3 = nullptr;
+      }
+      dword_13C8938 = (int)v3;
+    }
+    lpCriticalSection = &v3->criticalSection2;
+    EnterCriticalSection(lpCriticalSection);
+    if ( byte_13CC093 == 0 )
+    {
+      v6 = off_13C8914(240);
+      LOBYTE(v14) = 1;
+      if ( v6 != nullptr )
+      {
+        v6->dword4 = 0;
+        v6->dword8 = 0;
+        v6->dword28 = 0;
+        v6->dword4C = 0;
+        v6->dwordEC = 0;
+        v7 = logog::Message::Construct(
+               (logog::Message *)v6,
+               32,
+               (int)(&stru_128527C + 1),
+               1341,
+               v10,
+               v11,
+               v12,
+               &byte_13CC093,
+               0.0);
+      }
+      else
+      {
+        v7 = nullptr;
+      }
+      LOBYTE(v14) = 0;
+      errorObject = v7;
+    }
+    LeaveCriticalSection(lpCriticalSection);
+    EnterCriticalSection(&errorObject->criticalSection);
+    if ( outStr != nullptr )
+      chars = outStr->chars;
+    else
+      chars = thatonestringthing;
+    (*(void (**)(logog::Message *, const char *, ...))(errorObject->vftable + 72))(
+      errorObject,
+      "Cannot open record for saving - '%s'",
+      chars);
+    (*(void (__thiscall **)(logog::Message *))(errorObject->vftable + 60))(errorObject);
+    LeaveCriticalSection(&errorObject->criticalSection);
+  }
+  if ( outStr != nullptr )
+  {
+    refCount = outStr->refCount;
+    if ( refCount != nullptr )
+      --*refCount;
+  }
+}
+
+====================================================================================================
+FUNC ProfileDocument_LoadFromFile 0xd99380..0xd99418
+char __thiscall ProfileDocument_LoadFromFile(PlayerProfile *this)
+{
+  char v2; // cl
+  int *refCount; // eax
+  GameString outString; // [esp+10h] [ebp-10h] BYREF
+  int v6; // [esp+1Ch] [ebp-4h]
+
+  ClearOrReset((_DWORD *)&this->fileStream + 12);
+  outString.data = nullptr;
+  ProfileDocument_GetSourceString(this, &outString);
+  v6 = 0;
+  FileBuffer_LoadAndProcess(&this->fileStream, &outString, FileBufferMode_Read);
+  if ( BYTE1(this->fileStream.data) != 0 )
+    v2 = PlayerProfile::LoadFromStream(this, &this->fileStream.vftable);
+  else
+    v2 = 0;
+  if ( outString.data != nullptr )
+  {
+    refCount = outString.data->refCount;
+    if ( refCount != nullptr )
+      --*refCount;
+  }
+  return v2;
+}
+
+====================================================================================================
+FUNC PlayerProfile::SetSerializationMode 0xd98310..0xd984a4
+void __thiscall PlayerProfile::SetSerializationMode(PlayerProfile *this, ProfileFormat format)
+{
+  int v3; // esi
+  struct_v6 *v4; // eax
+  struct _RTL_CRITICAL_SECTION *v5; // esi
+  struct_v6 *v6; // eax
+  logog::Message *v7; // eax
+  int v8; // [esp-10h] [ebp-9Ch]
+  int v9; // [esp-Ch] [ebp-98h]
+  int v10; // [esp-8h] [ebp-94h]
+
+  if ( *(&this->unk_04Cunta + 13) == 0 || format == PROFILE_FORMAT_BINARY )
+  {
+    *(&this->unk_04Cunta + 10) = format;
+  }
+  else
+  {
+    v3 = dword_13C8938;
+    if ( dword_13C8938 == 0 )
+    {
+      v4 = off_13C8914(28);
+      v3 = (int)v4;
+      if ( v4 != nullptr )
+      {
+        v4->gap0 = (logog::Message *)&logog::Mutex::`vftable';
+        InitializeCriticalSectionEx((LPCRITICAL_SECTION)&v4->dword4, 0, 0);
+      }
+      else
+      {
+        v3 = 0;
+      }
+      dword_13C8938 = v3;
+    }
+    v5 = (struct _RTL_CRITICAL_SECTION *)(v3 + 4);
+    EnterCriticalSection(v5);
+    if ( byte_13CC094 == 0 )
+    {
+      v6 = off_13C8914(240);
+      if ( v6 != nullptr )
+      {
+        v6->dword4 = 0;
+        v6->dword8 = 0;
+        v6->dword28 = 0;
+        v6->dword4C = 0;
+        v6->dwordEC = 0;
+        v7 = logog::Message::Construct(
+               (logog::Message *)v6,
+               32,
+               (int)(&stru_128527C + 1),
+               1003,
+               v8,
+               v9,
+               v10,
+               &byte_13CC094,
+               0.0);
+      }
+      else
+      {
+        v7 = nullptr;
+      }
+      dword_13CC774 = (int)v7;
+    }
+    LeaveCriticalSection(v5);
+    EnterCriticalSection((LPCRITICAL_SECTION)(dword_13CC774 + 212));
+    (*(void (__cdecl **)(int, const char *))(*(_DWORD *)dword_13CC774 + 72))(
+      dword_13CC774,
+      "Redundancy only works with BINARY formats. Format left to BINARY.");
+    (*(void (__thiscall **)(int))(*(_DWORD *)dword_13CC774 + 60))(dword_13CC774);
+    LeaveCriticalSection((LPCRITICAL_SECTION)(dword_13CC774 + 212));
+    *(&this->unk_04Cunta + 10) = 1;
+  }
+}
+
+====================================================================================================
+FUNC sub_AAB7C0 0xaab7c0..0xaac16c
+char __thiscall sub_AAB7C0(_DWORD *this)
+{
+  _DWORD *v1; // esi
+  __int64 v2; // rax
+  int v3; // ebx
+  int v4; // eax
+  int v5; // eax
+  int v6; // eax
+  GameStringData *v7; // eax
+  int v8; // ecx
+  GameStringData *v9; // eax
+  int v10; // ecx
+  GameStringData *v11; // eax
+  GameStringData *v12; // eax
+  GameStringData *v13; // eax
+  int v14; // eax
+  int v15; // eax
+  int v16; // eax
+  int v17; // edx
+  int i; // eax
+  _DWORD *v19; // ecx
+  _Mtx_internal_imp_t *GuiResourceManager; // eax
+  int v21; // ecx
+  _DWORD *v22; // ebx
+  _DWORD *v23; // eax
+  __int64 *v24; // ecx
+  __int64 v25; // xmm0_8
+  int v26; // ecx
+  int v27; // eax
+  _DWORD *v28; // eax
+  _DWORD *v29; // edi
+  _DWORD *v30; // eax
+  int v31; // eax
+  int v32; // eax
+  int v33; // edi
+  int v34; // eax
+  int v35; // eax
+  bool v36; // cf
+  int v37; // esi
+  _DWORD *v38; // eax
+  _DWORD *v39; // esi
+  bool v40; // zf
+  int v41; // ecx
+  int *v42; // esi
+  int v43; // eax
+  int v45; // [esp-8h] [ebp-10Ch]
+  int v46; // [esp-8h] [ebp-10Ch]
+  _DWORD *v47; // [esp-4h] [ebp-108h]
+  void *Block; // [esp+14h] [ebp-F0h] BYREF
+  char v49[4]; // [esp+18h] [ebp-ECh] BYREF
+  int v50; // [esp+1Ch] [ebp-E8h] BYREF
+  _DWORD *v51; // [esp+20h] [ebp-E4h]
+  __int64 v52; // [esp+24h] [ebp-E0h] BYREF
+  int v53; // [esp+2Ch] [ebp-D8h]
+  int v54; // [esp+30h] [ebp-D4h]
+  int v55; // [esp+40h] [ebp-C4h] BYREF
+  PlayerProfile *v56; // [esp+44h] [ebp-C0h] BYREF
+  void *v57; // [esp+84h] [ebp-80h]
+  int v58; // [esp+100h] [ebp-4h]
+
+  v1 = this;
+  LODWORD(v2) = *(this + 22);
+  if ( (_DWORD)v2 == -1 )
+  {
+    this = nullptr;
+    MEMORY[0] = 0;
+  }
+  if ( (int)--v1[24] <= 0 )
+  {
+    v3 = dword_13C3C9C;
+    if ( *(int *)(dword_13C3C9C + 976) <= 0 )
+    {
+      switch ( (int)v2 )
+      {
+        case 0:
+          sub_B55150();
+          *(_BYTE *)(dword_13C3C9C + 1023) = 0;
+          v4 = v1[25];
+          if ( v4 != 0 )
+          {
+            if ( (unsigned int)(v4 - 1) <= 1 )
+              byte_13C402B = 0;
+          }
+          else
+          {
+            byte_13C402B = 1;
+          }
+          v5 = sub_D51710(&v56);
+          LOBYTE(v2) = sub_A1F680(v5);
+          goto LABEL_12;
+        case 1:
+          v2 = sub_9EC9A0(v1 + 14);
+          if ( v2 <= 700 )
+            return v2;
+          goto LABEL_12;
+        case 2:
+          if ( (unsigned int)(v1[25] - 1) <= 1 )
+            sub_9EEAE0(dword_13C3CB8);
+          dword_13C3FD4 = 0;
+          LOBYTE(v2) = sub_A1C900();
+          goto LABEL_12;
+        case 3:
+          v6 = sub_DAB710();
+          sub_DAD100(v6);
+          LODWORD(v2) = sub_DAB710();
+          *(_BYTE *)(v2 + 152) = 1;
+          goto LABEL_12;
+        case 4:
+          sub_A32630();
+          sub_A325F0();
+          sub_A32610();
+          sub_AAC6D0();
+          if ( dword_13CBE84 != 0 )
+            (*(void (__thiscall **)(int, int))(*(_DWORD *)dword_13CBE84 + 16))(dword_13CBE84, 1);
+          dword_13CBE84 = 0;
+          sub_AAC6F0();
+          sub_AAC710();
+          sub_AAC730();
+          v7 = MemoryManager_Calloc(0x30u);
+          Block = v7;
+          v58 = 0;
+          if ( v7 != nullptr )
+          {
+            v7->chars2 = nullptr;
+            v7[1].chars2 = nullptr;
+            v7[1].chars = nullptr;
+            sub_A1AFA0();
+          }
+          v58 = 1;
+          if ( MemoryManager_Calloc(0x17988u) != nullptr )
+          {
+            sub_A21550(v8);
+            sub_E59E20();
+          }
+          v58 = -1;
+          v9 = MemoryManager_Calloc(0x14u);
+          if ( v9 != nullptr )
+          {
+            v9->unk_04 = nullptr;
+            v9->chars2 = nullptr;
+            v9->chars = nullptr;
+            v9->length = (GameString *)&GIAreaMgr::`vftable';
+            v9->unk_04 = nullptr;
+            v9->chars2 = nullptr;
+            v9->chars = nullptr;
+            dword_13CBE34 = (int)v9;
+            v9->unk_10 = 0;
+          }
+          Block = MemoryManager_Calloc(0x8C8u);
+          v58 = 2;
+          if ( Block != nullptr )
+          {
+            sub_AAC1B0(v10);
+            sub_A3E980();
+          }
+          v58 = -1;
+          v11 = MemoryManager_Calloc(0x2Cu);
+          if ( v11 != nullptr )
+          {
+            v11[1].length = nullptr;
+            v11[1].unk_04 = nullptr;
+            v11[1].chars2 = nullptr;
+            sub_E5F0C0(v11);
+          }
+          v12 = MemoryManager_Calloc(0x2Cu);
+          if ( v12 != nullptr )
+          {
+            v12[1].length = nullptr;
+            v12[1].unk_04 = nullptr;
+            v12[1].chars2 = nullptr;
+            sub_E5F720(v12);
+          }
+          v13 = MemoryManager_Calloc(0x34u);
+          if ( v13 != nullptr )
+          {
+            v13->unk_04 = nullptr;
+            v13->chars2 = nullptr;
+            v13->chars = nullptr;
+            sub_BC4D90(v13);
+          }
+          LOBYTE(v2) = sub_1043230(dword_13C3CBC + 4);
+          goto LABEL_12;
+        case 5:
+          if ( ((*(_DWORD *)(dword_13C3C84 + 116) - *(_DWORD *)(dword_13C3C84 + 112)) & 0xFFFFFFF8) == 0 )
+          {
+            if ( allowSimSeps1 != 0 )
+              v14 = allowSimSeps1 + 28;
+            else
+              v14 = 0;
+            sub_D91870(v1[30], v14);
+          }
+          if ( allowSimSeps1 != 0 )
+            v15 = allowSimSeps1 + 28;
+          else
+            v15 = 0;
+          sub_D92210(v1[31], v15);
+          sub_A40B00();
+          LOBYTE(v2) = dword_13C3C84;
+          *(_DWORD *)(dword_13C3C84 + 264) = *(_DWORD *)(*(_DWORD *)(allowSimSeps1 + 132) + 12);
+          goto LABEL_12;
+        case 6:
+          LOBYTE(v2) = sub_D932E0(v1 + 23, this);
+          if ( (_BYTE)v2 == 0 )
+            return v2;
+          goto LABEL_12;
+        case 7:
+          LOBYTE(v2) = ClaraProject_ProcessResourcesIncremental((_DWORD *)dword_13C3C84, v1 + 23, (int)this);
+          if ( (_BYTE)v2 == 0 )
+            return v2;
+          sub_A41880();
+          v16 = sub_DAB710();
+          LOBYTE(v2) = sub_DAD100(v16);
+LABEL_12:
+          ++v1[22];
+          v1[23] = 0;
+          break;
+        case 8:
+          v17 = v1[28];
+          for ( i = v1[27]; i != v17; i += 16 )
+          {
+            if ( *(_DWORD *)i != 0 )
+            {
+              v19 = *(_DWORD **)(*(_DWORD *)i + 28);
+              if ( v19 != nullptr )
+                --*v19;
+            }
+          }
+          LODWORD(v2) = v1[27];
+          v1[28] = v2;
+          if ( *(_BYTE *)(v3 + 833) != 0 && *(_BYTE *)(v3 + 850) != 0 )
+          {
+            v55 = 0;
+            sub_9EAA80((int)&v55, ".texturestreaming");
+            v58 = 3;
+            GuiResourceManager = (_Mtx_internal_imp_t *)GetGuiResourceManager();
+            v22 = (_DWORD *)GuiResourceManager::FindOrLoadResource(GuiResourceManager, &v55);
+            if ( v22 != nullptr )
+            {
+              sub_A1F0F0(v21);
+              sub_D97050(&v56);
+              LOBYTE(v58) = 4;
+              PlayerProfile::LoadFromStream((PlayerProfile *)&v56, v22);
+              sub_9E4E30(v57);
+              v23 = *(_DWORD **)sub_A3AD20(v49);
+              for ( Block = v23; Block != nullptr; v23 = Block )
+              {
+                if ( v23[8] != 0 )
+                  v24 = (__int64 *)v23[7];
+                else
+                  v24 = nullptr;
+                v25 = *v24;
+                v26 = *((_DWORD *)v24 + 2);
+                v52 = v25;
+                v53 = v26;
+                if ( (int)v25 >= 0 )
+                  LODWORD(v52) = *(_DWORD *)(dword_13C3C9C + 744) + 1;
+                v27 = sub_9E5930(&v52);
+                LOBYTE(v58) = 5;
+                sub_9E4DB0(v27);
+                LOBYTE(v58) = 4;
+                if ( v54 != 0 )
+                {
+                  v28 = *(_DWORD **)(v54 + 28);
+                  if ( v28 != nullptr )
+                    --*v28;
+                }
+                sub_A2F610(&Block);
+              }
+              (*(void (__thiscall **)(_DWORD *, int))(*v22 + 16))(v22, 1);
+              LOBYTE(v58) = 3;
+              sub_D97140(&v56);
+            }
+            LOBYTE(v2) = v55;
+            if ( v55 != 0 )
+            {
+              LODWORD(v2) = *(_DWORD *)(v55 + 28);
+              if ( (_DWORD)v2 != 0 )
+                --*(_DWORD *)v2;
+            }
+          }
+          goto LABEL_12;
+        case 9:
+          LODWORD(v2) = v1[27];
+          if ( (_DWORD)v2 != v1[28] )
+          {
+            sub_DAB710();
+            LOBYTE(v2) = sub_DAF020(v1 + 27, v1 + 23, v1 + 27);
+            if ( (_BYTE)v2 == 0 )
+              return v2;
+          }
+          goto LABEL_12;
+        case 10:
+          LOBYTE(v2) = sub_BC4ED0(dword_13C3D1C);
+          if ( dword_13CBDC8 == 0 )
+          {
+            LODWORD(v2) = v1[25];
+            if ( (_DWORD)v2 == 1 )
+            {
+              LODWORD(v2) = MemoryManager_Calloc(0x48u);
+              Block = (void *)v2;
+              v58 = 6;
+              if ( (_DWORD)v2 != 0 )
+              {
+                *(_DWORD *)(v2 + 52) = 0;
+                *(_DWORD *)(v2 + 64) = 0;
+                LOBYTE(v2) = sub_A8DB10(v1 + 33);
+              }
+            }
+            else if ( (_DWORD)v2 == 2 )
+            {
+              LODWORD(v2) = MemoryManager_Calloc(0x48u);
+              v29 = (_DWORD *)v2;
+              Block = (void *)v2;
+              v58 = 7;
+              if ( (_DWORD)v2 != 0 )
+              {
+                *(_DWORD *)(v2 + 52) = 0;
+                *(_DWORD *)(v2 + 64) = 0;
+                LOBYTE(v2) = sub_A8DB10(v1 + 33);
+                *v29 = &GS_NetworkGameplay::`vftable';
+                v29[1] = &GS_NetworkGameplay::`vftable';
+              }
+            }
+          }
+          goto LABEL_12;
+        case 11:
+          if ( dword_13CBDC8 != 0 )
+          {
+            LOBYTE(v2) = sub_A8DEA0(v1 + 23);
+            if ( (_BYTE)v2 == 0 )
+              return v2;
+          }
+          goto LABEL_12;
+        case 12:
+          if ( dword_13CBDC8 != 0 )
+          {
+            LOBYTE(v2) = sub_A8E6E0(v1 + 23, this);
+            if ( (_BYTE)v2 == 0 )
+              return v2;
+          }
+          goto LABEL_12;
+        case 13:
+          v47 = this;
+          sub_DA6D50();
+          LOBYTE(v2) = sub_DA7220(v1 + 23, v47);
+          if ( (_BYTE)v2 == 0 )
+            return v2;
+          goto LABEL_12;
+        case 14:
+          if ( v1[23] == 0 )
+            *((_BYTE *)v1 + 129) = 1;
+          if ( *((_BYTE *)v1 + 129) == 0 )
+            goto LABEL_12;
+          return v2;
+        case 15:
+          v1[22] = -1;
+          v55 = 0;
+          v58 = 8;
+          String_AssignCString((GameString *)&v55, "ui");
+          v58 = 9;
+          sub_E59890(&v55);
+          v58 = -1;
+          if ( v55 != 0 )
+          {
+            v30 = *(_DWORD **)(v55 + 28);
+            if ( v30 != nullptr )
+              --*v30;
+          }
+          v31 = sub_DAB710();
+          sub_DAD100(v31);
+          if ( dword_13CBE00 != 0 )
+            sub_B8B380();
+          v32 = v1[25];
+          if ( v32 != 0 )
+          {
+            if ( (unsigned int)(v32 - 1) <= 1 )
+            {
+              sub_DAB710();
+              sub_DAFAC0(sub_C00000, 12);
+              sub_9EEAE0(dword_13C3CB8);
+            }
+          }
+          else
+          {
+            sub_DAB710();
+            sub_DAFAC0(209715200, 300);
+            sub_B91C40();
+            sub_9EEA20();
+          }
+          v33 = sub_D042D0(1);
+          sub_D04240(1);
+          v34 = v1[25];
+          if ( v34 != 0 )
+          {
+            if ( (unsigned int)(v34 - 1) <= 1 )
+              sub_CF6250(108492, v33);
+          }
+          else if ( dword_13C3FDC == 1 )
+          {
+            sub_CF6250((*(_BYTE *)(dword_13C3C9C + 609) == 0) + 108490, v33);
+          }
+          v35 = v1[25];
+          if ( v35 != 0 )
+          {
+            v36 = v35 == 1;
+            LODWORD(v2) = v35 - 1;
+            if ( v36 || (_DWORD)v2 == 1 )
+            {
+              v37 = dword_13CBDC8;
+              v50 = dword_13CBDC8;
+              sub_AAC970(dword_13CBDC8);
+              nullsub_1(&v50, v37, v37);
+              v58 = 10;
+              v45 = v50;
+              v38 = v51;
+              v51 = nullptr;
+              v50 = 0;
+              sub_9FA980(v45, v38);
+              v58 = -1;
+              v39 = v51;
+              if ( v51 != nullptr )
+              {
+                v40 = v51[1]-- == 1;
+                if ( v40 )
+                {
+                  (*(void (__thiscall **)(_DWORD *))(*v39 + 4))(v39);
+                  v40 = v39[2]-- == 1;
+                  if ( v40 )
+                    (*(void (__thiscall **)(_DWORD *))(*v39 + 8))(v39);
+                }
+              }
+              v41 = allowSimSeps1 + 260;
+              Block = nullptr;
+              *(_DWORD *)(allowSimSeps1 + 264) = *(_DWORD *)(allowSimSeps1 + 268);
+              *(_DWORD *)(v41 + 12) = 0;
+              *(_BYTE *)(v41 + 20) = 0;
+              *(_DWORD *)(v41 + 16) = 0;
+              sub_9FA480(&Block);
+              LOBYTE(v2) = *((_BYTE *)dword_13C434C + 157);
+              BYTE4(v2) = (_BYTE)v2 != 0 && *((_BYTE *)dword_13C434C + 156) != 0;
+              LOBYTE(v2) = (_BYTE)v2 != 0;
+              *((_BYTE *)dword_13C434C + 156) = 1;
+              LOBYTE(Block) = v2;
+              if ( BYTE4(v2) != (_BYTE)v2 )
+                LOBYTE(v2) = sub_E5C080(Block);
+            }
+          }
+          else
+          {
+            v42 = (int *)sub_AAC860(&v52, v1 + 47);
+            v58 = 11;
+            v46 = *v42;
+            v43 = v42[1];
+            v42[1] = 0;
+            *v42 = 0;
+            sub_9FA980(v46, v43);
+            v58 = -1;
+            LOBYTE(v2) = sub_9E69A0(&v52);
+          }
+          return v2;
+        default:
+          goto LABEL_12;
+      }
+    }
+    else
+    {
+      v1[24] = 10;
+    }
+  }
+  return v2;
+}
+
+====================================================================================================
+FUNC sub_CE6180 0xce6180..0xce6368
+char __thiscall sub_CE6180(int this, int arg0)
+{
+  void (__thiscall ***v3)(_DWORD, int); // ecx
+  int v4; // edi
+  JetStream *v5; // ecx
+  int v6; // ecx
+  PlayerProfile *v7; // eax
+  int v8; // ecx
+  PlayerProfile *mmemory; // edi
+  PlayerProfile *inited; // eax
+  char v11; // al
+  int v12; // esi
+  void *v14; // [esp-4h] [ebp-108h]
+  void *Block; // [esp+10h] [ebp-F4h] BYREF
+  size_t Size; // [esp+14h] [ebp-F0h] BYREF
+  int a2[42]; // [esp+18h] [ebp-ECh] BYREF
+  JetStream v18; // [esp+C0h] [ebp-44h] BYREF
+  int v19; // [esp+100h] [ebp-4h]
+
+  if ( *(_DWORD *)(this + 80) == 0 )
+  {
+    *(_DWORD *)(this + 44) = 4;
+    *(_DWORD *)(this + 80) = 11;
+    return 0;
+  }
+  *(_DWORD *)(this + 152) = 2;
+  if ( sub_10DA620(arg0) != 0 )
+  {
+    *(_DWORD *)(this + 80) = 11;
+LABEL_13:
+    *(_DWORD *)(this + 44) = 2;
+    goto LABEL_14;
+  }
+  v3 = *(void (__thiscall ****)(_DWORD, int))(this + 212);
+  if ( v3 != nullptr )
+    (**v3)(v3, 1);
+  *(_DWORD *)(this + 212) = 0;
+  v4 = sub_10DA790(&Block, &Size);
+  if ( v4 == 0 )
+  {
+    v18.data = nullptr;
+    sub_E022D0(&v18);
+    v19 = 0;
+    ++v18.mode;
+    TheJetStreaminstep(v5, Block, Size);
+    v18.vftable->gap48(&v18);
+    v18.bufferAddress = nullptr;
+    sub_A1F0F0(v6);
+    sub_D97050(a2);
+    LOBYTE(v19) = 1;
+    PlayerProfile::LoadFromStream(a2, &v18);
+    v7 = (PlayerProfile *)MemoryManager_Calloc(0x3A0u);
+    mmemory = v7;
+    Size = (size_t)v7;
+    LOBYTE(v19) = 2;
+    if ( v7 != nullptr )
+    {
+      PlayerProfile::PlayerProfile(v7, v8);
+      inited = PlayerProfile::InitProfile(mmemory);
+    }
+    else
+    {
+      inited = nullptr;
+    }
+    LOBYTE(v19) = 1;
+    *(_DWORD *)(this + 212) = inited;
+    v11 = PlayerProfile::LoadFromDocument(inited, (int)a2);
+    v14 = Block;
+    --v18.mode;
+    *(_BYTE *)(this + 216) = v11 == 0;
+    *(_DWORD *)(this + 44) = 0;
+    *(_DWORD *)(this + 80) = 5;
+    free(v14);
+    LOBYTE(v19) = 0;
+    sub_D97140(a2);
+    v19 = -1;
+    jet::stream::IStreamThing(&v18);
+    goto LABEL_14;
+  }
+  sub_CE6AD0(this);
+  *(_DWORD *)(this + 80) = 11;
+  if ( v4 == -16 )
+    goto LABEL_13;
+  *(_DWORD *)(this + 44) = 5;
+LABEL_14:
+  v12 = *(_DWORD *)(this + 12);
+  fclose(*(FILE **)(v12 + 60));
+  *(_BYTE *)(v12 + 81) = 0;
+  return 0;
+}
+
+====================================================================================================
+FUNC CloudSaveGameMgr_SaveToCloud 0xce57a0..0xce5b49
+void __thiscall CloudSaveGameMgr_SaveToCloud(CloudSaveGameMgr *this, int a2, char a3)
+{
+  int dword50; // eax
+  int v5; // ecx
+  JetStream *v6; // ecx
+  int v7; // eax
+  _DWORD *v8; // ecx
+  int v9; // ebx
+  int v10; // edi
+  _DWORD *v11; // eax
+  int v12; // esi
+  char *v13; // eax
+  int v14; // eax
+  int v15; // eax
+  std::_String_val<std::_Simple_types<char>>::pointer Ptr; // esi
+  int useCount; // [esp+1Ch] [ebp-12Ch]
+  _BYTE v19[172]; // [esp+20h] [ebp-128h] BYREF
+  int v20; // [esp+CCh] [ebp-7Ch]
+  JetStream v21; // [esp+D0h] [ebp-78h] BYREF
+  std::string v22; // [esp+100h] [ebp-48h] BYREF
+  int v23; // [esp+118h] [ebp-30h] BYREF
+  std::string Block; // [esp+11Ch] [ebp-2Ch] BYREF
+  char ArgList[4]; // [esp+134h] [ebp-14h]
+  int v26; // [esp+144h] [ebp-4h]
+
+  v23 = -1;
+  memset(&Block, 255, 20);
+  LOWORD(Block._Mypair._Myval2._Myres) = 0;
+  sub_B7BB20(&v23);
+  if ( (a3 != 0
+     || (unsigned __int8)sub_CE5180(&this->gap5D[3]) == 0
+     && *(_BYTE *)(dword_13C3D20 + 153) == 0
+     && *(_DWORD *)(*(_DWORD *)(dword_13C3D20 + 72) + 416) != 7)
+    && this->byte5C != 0 )
+  {
+    dword50 = this->dword50;
+    if ( dword50 == 1 || dword50 == 5 || dword50 == 11 )
+    {
+      *(_DWORD *)(*(_DWORD *)(dword_13C3D0C + 12) + 76) = 16;
+      this->dword54 = this->dword50;
+      std_string_ctor_cstr(&Block, stru_127F2B8._Mypair._Myval2._Bx._Buf);
+      v26 = 0;
+      if ( sub_10D9B50(&Block) != 0 )
+      {
+        this->dword50 = 11;
+      }
+      else
+      {
+        sub_CA60C0(*(_DWORD *)dword_13CBE5C);
+        std_string_ctor_cstr(&v22, "CloudSaveGameMgr: Save Started");
+        LOBYTE(v26) = 1;
+        sub_9EC3D0((int)&v22);
+        LOBYTE(v26) = 0;
+        std::string::destructor((int)&v22);
+        useCount = 0;
+        if ( this->pdwordD0 != nullptr )
+        {
+          sub_A1F0F0(v5);
+          sub_D97050(v19);
+          LOBYTE(v26) = 2;
+          (*(void (__thiscall **)(_DWORD *, _BYTE *))(*this->pdwordD0 + 8))(this->pdwordD0, v19);
+          v21.data = nullptr;
+          sub_E022D0(&v21);
+          LOBYTE(v26) = 3;
+          ProfileDocument_SaveToStream((PlayerProfile *)v19, v6);
+          useCount = v21.useCount;
+          sub_10D9C90((int)v21.data, v21.useCount);
+          LOBYTE(v26) = 2;
+          jet::stream::IStreamThing(&v21);
+          LOBYTE(v26) = 0;
+          sub_D97140(v19);
+        }
+        v7 = dword_13C3C9C;
+        this->dword50 = 9;
+        if ( *(_BYTE *)(v7 + 984) != 0 )
+        {
+          *(_DWORD *)ArgList = 0;
+          v8 = *(_DWORD **)(dword_13C3C98 + 20);
+          v20 = 0;
+          v9 = v8[22];
+          v10 = v8[12];
+          *(_DWORD *)ArgList = __ROL4__(v8[89] ^ 0xBAADF00D, 14);
+          v11 = (_DWORD *)sub_B7F4C0(&v21.bufferCapacityEnd);
+          v12 = (v11[1] - *v11) >> 2;
+          DynamicArray_Free((DynamicArray *)&v21.bufferCapacityEnd);
+          v13 = FormatString(
+                  "credits_%d_stars_%d_cars_%d_achievements_%d_size_%d",
+                  *(_DWORD *)ArgList,
+                  __ROL4__(v9 ^ 0xBAADF00D, 14),
+                  v10,
+                  v12,
+                  useCount);
+          std_string_ctor_cstr(&v22, v13);
+          LOBYTE(v26) = 4;
+          if ( *(_DWORD *)(a2 + 16) != 0 )
+          {
+            v14 = sub_B75340(a2);
+            LOBYTE(v26) = 5;
+            sub_9FF9B0(v14, 0, -1);
+            LOBYTE(v26) = 4;
+            std::string::destructor((int)&v21.useCount);
+          }
+          v15 = sub_10DA110(&v22, 1, sub_CE63D0, this);
+          if ( v15 != 0 )
+          {
+            memset(&v21.bufferCapacityEnd, 0, 12);
+            LOBYTE(v26) = 6;
+            sub_CE63D0(2, &v21.bufferCapacityEnd, v15, this);
+            DynamicArray_Free((DynamicArray *)&v21.bufferCapacityEnd);
+          }
+          else
+          {
+            sub_CE6A70(this);
+          }
+          std::string::destructor((int)&v22);
+          this->dword4 = 0;
+        }
+        else
+        {
+          this->dword50 = this->dword54;
+          std_string_ctor_cstr(&v22, thatonestringthing);
+          LOBYTE(v26) = 7;
+          sub_10DA110(&v22, 0, 0, 0);
+          std::string::destructor((int)&v22);
+          this->byte7C = 1;
+          this->dword4 = 0;
+        }
+      }
+      v26 = -1;
+      if ( Block._Mypair._Myval2._Myres >= 0x10 )
+      {
+        Ptr = Block._Mypair._Myval2._Bx._Ptr;
+        if ( Block._Mypair._Myval2._Bx._Ptr != nullptr )
+        {
+          if ( g_MemoryTrackingEnabled != 0 )
+            MemoryManager_UnregisterAllocation(Block._Mypair._Myval2._Bx._Ptr);
+          free(Ptr);
+        }
+      }
+    }
+  }
+}
+
+====================================================================================================
+FUNC DecryptingStream_Process 0xe25b50..0xe25ca1
+void __thiscall DecryptingStream_Process(DecryptingStream *this)
+{
+  _DWORD *input; // ecx
+  int *v3; // edi
+  int v4; // esi
+  int v5; // eax
+  int v6; // edi
+  _DWORD v7[5]; // [esp+20h] [ebp-14h] BYREF
+
+  (*(void (__thiscall **)(int *, _DWORD))(*this->input + 48))(this->input, 0);
+  if ( !this->processed && (*(int (__thiscall **)(int *))(*this->input + 72))(this->input) != 0 )
+  {
+    input = this->input;
+    v7[0] = 0;
+    (*(void (__thiscall **)(_DWORD *, _DWORD *))(*input + 40))(input, v7);
+    v7[4] = 0;
+    v3 = this->input;
+    v4 = (*(int (__thiscall **)(int *))(*v3 + 72))(v3);
+    v5 = (*(int (__thiscall **)(int *))(*v3 + 56))(v3);
+    sub_C95790(v4 - v5);
+    (*(void (__thiscall **)(int *, _DWORD, _DWORD))(*this->input + 32))(this->input, 0, 0);
+    if ( LOWORD(v7[0]) == 0 )
+    {
+      (*((void (__thiscall **)(int **, _DWORD, _DWORD))this->output + 21))(&this->output, 0, 0);
+LABEL_9:
+      (*((void (__thiscall **)(int **, _DWORD))this->output + 12))(&this->output, 0);
+      this->processed = true;
+      return;
+    }
+    if ( LOWORD(v7[0]) != 1 )
+      goto LABEL_9;
+    XTEA_TransformBlocks8(nullptr, 0, (GameString *)this->keySource);
+    v6 = MEMORY[0x30];
+    if ( MEMORY[0x30] <= 0xFFFFFFF8 && sub_DD8B70((_BYTE *)8, MEMORY[0x30]) == MEMORY[0x34] )
+    {
+      (*((void (__thiscall **)(int **, int, int))this->output + 21))(&this->output, 8, v6);
+      goto LABEL_9;
+    }
+  }
+}
+
+--- XREFS TO 0xd991e0 (ProfileDocument_Save)
+  0xd991e0 from 0xa4c29f (func 0xa4c1e0 ProfileDocument_SaveIfReady) type=17 disasm=call    ProfileDocument_Save
+  0xd991e0 from 0xb2d676 (func 0xb2d180 GhostEventsConfiguration_ImportAndSave) type=17 disasm=call    ProfileDocument_Save
+  0xd991e0 from 0xb8a53e (func 0xb8a490 SaveLocalProfileData) type=17 disasm=call    ProfileDocument_Save
+--- XREFS TO 0xd99380 (ProfileDocument_LoadFromFile)
+  0xd99380 from 0xa4c148 (func 0xa4c120 ProfileDocument_LoadAndValidate) type=17 disasm=call    ProfileDocument_LoadFromFile
+  0xd99380 from 0xb2d087 (func 0xb2cfc0 sub_B2CFC0) type=17 disasm=call    ProfileDocument_LoadFromFile
+  0xd99380 from 0xb8a3c8 (func 0xb8a3a0 sub_B8A3A0) type=17 disasm=call    ProfileDocument_LoadFromFile
+--- XREFS TO 0xd98310 (PlayerProfile::SetSerializationMode)
+  0xd98310 from 0xa4c327 (func 0xa4c2c0 Settings_Load) type=17 disasm=call    PlayerProfile__SetSerializationMode
+  0xd98310 from 0xa4c407 (func 0xa4c3a0 SettingsManager_SaveSettings) type=17 disasm=call    PlayerProfile__SetSerializationMode
+  0xd98310 from 0xa4c4ea (func 0xa4c480 DebugSettings_Load) type=17 disasm=call    PlayerProfile__SetSerializationMode
+  0xd98310 from 0xa4c5ca (func 0xa4c560 SettingsManager_SaveDebugSettings) type=17 disasm=call    PlayerProfile__SetSerializationMode
+  0xd98310 from 0xb2d02d (func 0xb2cfc0 sub_B2CFC0) type=17 disasm=call    PlayerProfile__SetSerializationMode
+  0xd98310 from 0xb2d666 (func 0xb2d180 GhostEventsConfiguration_ImportAndSave) type=17 disasm=call    PlayerProfile__SetSerializationMode
+  0xd98310 from 0xb89034 (func 0xb88f60 PlayerProfileMgr_InitializeProfiles) type=17 disasm=call    PlayerProfile__SetSerializationMode
+  0xd98310 from 0xb8904f (func 0xb88f60 PlayerProfileMgr_InitializeProfiles) type=17 disasm=call    PlayerProfile__SetSerializationMode
+  0xd98310 from 0xb89171 (func 0xb88f60 PlayerProfileMgr_InitializeProfiles) type=17 disasm=call    PlayerProfile__SetSerializationMode
+  0xd98310 from 0xb8918f (func 0xb88f60 PlayerProfileMgr_InitializeProfiles) type=17 disasm=call    PlayerProfile__SetSerializationMode
+  0xd98310 from 0xb8a72d (func 0xb8a630 sub_B8A630) type=17 disasm=call    PlayerProfile__SetSerializationMode
+  0xd98310 from 0xb8a8dd (func 0xb8a7e0 SaveLocalProfile) type=17 disasm=call    PlayerProfile__SetSerializationMode
+  0xd98310 from 0xd96acc (func 0xd96980 sub_D96980) type=17 disasm=call    PlayerProfile__SetSerializationMode
+  0xd98310 from 0xd96caa (func 0xd96b00 sub_D96B00) type=17 disasm=call    PlayerProfile__SetSerializationMode
+  0xd98310 from 0xd9733d (func 0xd971e0 PlayerProfile::LoadFromStream) type=17 disasm=call    PlayerProfile__SetSerializationMode
+  0xd98310 from 0xd97374 (func 0xd971e0 PlayerProfile::LoadFromStream) type=17 disasm=call    PlayerProfile__SetSerializationMode
+--- XREFS TO 0xce57a0 (CloudSaveGameMgr_SaveToCloud)
+  0xce57a0 from 0xb8a5e0 (func 0xb8a560 CloudSaveGameMgr_SaveToCloud_0) type=17 disasm=call    CloudSaveGameMgr_SaveToCloud
+  0xce57a0 from 0xce5709 (func 0xce5670 CloudSaveGameMgr_Update) type=17 disasm=call    CloudSaveGameMgr_SaveToCloud
+STR 0x1263628 'settings'
+STR 0x1263660 'debugSettings'
+STR 0x1267a84 'main_menu/main_settings_screen_final'
+STR 0x1267aac 'main_menu/poster_gamesettings_template'
+STR 0x1293708 'Creation Settings are missing and IAP store failed to initialize'
+STR 0x129374c 'Creation Settings must not be null'
+STR 0x1294508 '[Store Init] Cannot initialize controller with this creation settings: %s'
+STR 0x1294554 'Cannot initialize controller with this creation settings: %s'
+STR 0x1295898 'IABWindows::CreationSettings parse failed [0x%8x] on : %s\n'
+STR 0x1295ebc 'WP8Billing::CreationSettings parse failed [0x%8x] on : %s\n'
+STR 0x12970c8 'GLW8EcommV2Service::CreationSettings parse failed [0x%8x] on : %s\n'
+STR 0x13896f8 '.?AV?$Singleton@VGameSettings@@@@'
+STR 0x1389724 '.?AVGameSettings@@'
+STR 0x13a8ec8 '.?AU?$__abi_FunctorCapture2@V<lambda_479c700b6a44df7141aab16882934ef5>@@XP$AAVSettingsPane@ApplicationSettings@UI@Windows@@P$AAVSettingsPaneCommandsRequestedEventArgs@345@@Details@Platform@@'
+STR 0x13a9018 '.?AV?$TypedEventHandler@P$AAVSettingsPane@ApplicationSettings@UI@Windows@@P$AAVSettingsPaneCommandsRequestedEventArgs@234@@Foundation@Windows@@'
+STR 0x13a90b0 '.?AU__abi_IDelegate@?$TypedEventHandler@P$AAVSettingsPane@ApplicationSettings@UI@Windows@@P$AAVSettingsPaneCommandsRequestedEventArgs@234@@Foundation@Windows@@'
+STR 0x13c27b0 '.?AVIrisCloudSettings@settings@social@@'
+STR 0x13c27e0 '.?AVCloudSettings@settings@social@@'
+STR 0x1289c54 'EncryptedStream'
+STR 0x13b193c '.?AVEncryptedStream@stream@jet@@'

@@ -1,0 +1,114 @@
+sizeof=80 count=16
+ITEM 0 RES=CCredentialsManager ID=UserDataCacheWW pSid=27378478cd0 sidBytes=05-00-00-00-00-00-00-00-0C-00-00-00-00-00-00-00-F0-8C-47-78-73-02-00-00 dwFlags=1024
+  sidArg=0 fl=0 hr=00000490 cred=<null>
+  sidArg=0 fl=1 hr=00000057 cred=<null>
+  sidArg=0 fl=2 hr=00000057 cred=<null>
+  sidArg=p fl=0 hr=00000057 cred=<null>
+  sidArg=p fl=1 hr=00000057 cred=<null>
+  sidArg=p fl=2 hr=00000057 cred=<null>
+ITEM 1 RES=CCredentialsManager ID=AccountManager pSid=27378478da8 sidBytes=05-00-00-00-00-00-00-00-0C-00-00-00-00-00-00-00-C8-8D-47-78-73-02-00-00 dwFlags=1024
+  sidArg=0 fl=0 hr=00000057 cred=<null>
+  sidArg=0 fl=1 hr=00000057 cred=<null>
+  sidArg=0 fl=2 hr=00000057 cred=<null>
+  sidArg=p fl=0 hr=00000057 cred=<null>
+  sidArg=p fl=1 hr=00000057 cred=<null>
+  sidArg=p fl=2 hr=00000057 cred=<null>
+ITEM 2 RES=SnapshotEncryptionIV ID=MicrosoftStore-Installs pSid=27378478e98 sidBytes=05-00-00-00-00-00-00-00-0C-00-00-00-00-00-00-00-B8-8E-47-78-73-02-00-00 dwFlags=1024
+  sidArg=0 fl=0 hr=00000057 cred=<null>
+  sidArg=0 fl=1 hr=00000057 cred=<null>
+  sidArg=0 fl=2 hr=00000057 cred=<null>
+  sidArg=p fl=0 hr=00000057 cred=<null>
+  sidArg=p fl=1 hr=00000057 cred=<null>
+  sidArg=p fl=2 hr=00000057 cred=<null>
+ITEM 3 RES=577c775553b0ed7b61df173fc2bc5cfd ID={d2399331-c345-407d-ba08-c3689 pSid=27378478fc0 sidBytes=05-00-00-00-00-00-00-00-0C-00-00-00-00-00-00-00-E0-8F-47-78-73-02-00-00 dwFlags=1024
+  sidArg=0 fl=0 hr=00000057 cred=<null>
+  sidArg=0 fl=1 hr=00000057 cred=<null>
+  sidArg=0 fl=2 hr=00000057 cred=<null>
+  sidArg=p fl=0 hr=00000057 cred=<null>
+  sidArg=p fl=1 hr=00000057 cred=<null>
+  sidArg=p fl=2 hr=00000057 cred=<null>
+ITEM 4 RES=http://localhost/ ID=lauweryslasse@gmail.com pSid=0 sidBytes= dwFlags=1024
+  sidArg=0 fl=0 hr=00000057 cred=<null>
+  sidArg=0 fl=1 hr=00000057 cred=<null>
+  sidArg=0 fl=2 hr=00000057 cred=<null>
+  sidArg=0 fl=0 hr=00000057 cred=<null>
+  sidArg=0 fl=1 hr=00000057 cred=<null>
+  sidArg=0 fl=2 hr=00000057 cred=<null>
+ITEM 5 RES=_GAIA_ANON_GLUID ID=_GAIA_ANON_GLUID_USERNAME pSid=273784791a0 sidBytes=05-00-00-00-00-00-00-00-0C-00-00-00-00-00-00-00-C0-91-47-78-73-02-00-00 dwFlags=1024
+  sidArg=0 fl=0 hr=00000057 cred=<null>
+  sidArg=0 fl=1 hr=00000057 cred=<null>
+  sidArg=0 fl=2 hr=00000057 cred=<null>
+  sidArg=p fl=0 hr=00000057 cred=<null>
+  sidArg=p fl=1 hr=00000057 cred=<null>
+  sidArg=p fl=2 hr=00000057 cred=<null>
+ITEM 6 RES=SAClientApp ID=AQAAANCMnd8BFdERjHoAwE/Cl+sBAA pSid=273784794b8 sidBytes=05-00-00-00-00-00-00-00-0C-00-00-00-00-00-00-00-D8-94-47-78-73-02-00-00 dwFlags=1024
+  sidArg=0 fl=0 hr=00000057 cred=<null>
+  sidArg=0 fl=1 hr=00000057 cred=<null>
+  sidArg=0 fl=2 hr=00000057 cred=<null>
+  sidArg=p fl=0 hr=00000057 cred=<null>
+  sidArg=p fl=1 hr=00000057 cred=<null>
+  sidArg=p fl=2 hr=00000057 cred=<null>
+ITEM 7 RES=a57770e278a146882e4294cf4640b36c ID={4a4fc692-ae31-4ff6-a6c0-695a5 pSid=273784795e0 sidBytes=05-00-00-00-00-00-00-00-0C-00-00-00-00-00-00-00-00-96-47-78-73-02-00-00 dwFlags=1024
+  sidArg=0 fl=0 hr=00000057 cred=<null>
+  sidArg=0 fl=1 hr=00000057 cred=<null>
+  sidArg=0 fl=2 hr=00000057 cred=<null>
+  sidArg=p fl=0 hr=00000057 cred=<null>
+  sidArg=p fl=1 hr=00000057 cred=<null>
+  sidArg=p fl=2 hr=00000057 cred=<null>
+ITEM 8 RES=SnapshotEncryptionKey ID=MicrosoftStore-Installs pSid=273784796d0 sidBytes=05-00-00-00-00-00-00-00-0C-00-00-00-00-00-00-00-F0-96-47-78-73-02-00-00 dwFlags=1024
+  sidArg=0 fl=0 hr=00000057 cred=<null>
+  sidArg=0 fl=1 hr=00000057 cred=<null>
+  sidArg=0 fl=2 hr=00000057 cred=<null>
+  sidArg=p fl=0 hr=00000057 cred=<null>
+  sidArg=p fl=1 hr=00000057 cred=<null>
+  sidArg=p fl=2 hr=00000057 cred=<null>
+ITEM 9 RES=301d284eb010e729e48b7f4a5ebcbd4f ID={ad24e327-ac4b-4e97-9243-97bde pSid=273784797f8 sidBytes=05-00-00-00-00-00-00-00-0C-00-00-00-00-00-00-00-18-98-47-78-73-02-00-00 dwFlags=1024
+  sidArg=0 fl=0 hr=00000057 cred=<null>
+  sidArg=0 fl=1 hr=00000057 cred=<null>
+  sidArg=0 fl=2 hr=00000057 cred=<null>
+  sidArg=p fl=0 hr=00000057 cred=<null>
+  sidArg=p fl=1 hr=00000057 cred=<null>
+  sidArg=p fl=2 hr=00000057 cred=<null>
+ITEM 10 RES=SnapshotEncryptionKey ID=MicrosoftStore-Installs pSid=273784798e8 sidBytes=05-00-00-00-00-00-00-00-0C-00-00-00-00-00-00-00-08-99-47-78-73-02-00-00 dwFlags=1024
+  sidArg=0 fl=0 hr=00000057 cred=<null>
+  sidArg=0 fl=1 hr=00000057 cred=<null>
+  sidArg=0 fl=2 hr=00000057 cred=<null>
+  sidArg=p fl=0 hr=00000057 cred=<null>
+  sidArg=p fl=1 hr=00000057 cred=<null>
+  sidArg=p fl=2 hr=00000057 cred=<null>
+ITEM 11 RES=GeodeAuth ID=accessToken pSid=273784799a8 sidBytes=05-00-00-00-00-00-00-00-0C-00-00-00-00-00-00-00-C8-99-47-78-73-02-00-00 dwFlags=1024
+  sidArg=0 fl=0 hr=00000057 cred=<null>
+  sidArg=0 fl=1 hr=00000057 cred=<null>
+  sidArg=0 fl=2 hr=00000057 cred=<null>
+  sidArg=p fl=0 hr=00000057 cred=<null>
+  sidArg=p fl=1 hr=00000057 cred=<null>
+  sidArg=p fl=2 hr=00000057 cred=<null>
+ITEM 12 RES=cdca739dfd0cd300f8fe13d82b9f63f4 ID={b424a1a5-e8e0-4167-9364-b6634 pSid=27378479ad0 sidBytes=05-00-00-00-00-00-00-00-0C-00-00-00-00-00-00-00-F0-9A-47-78-73-02-00-00 dwFlags=1024
+  sidArg=0 fl=0 hr=00000057 cred=<null>
+  sidArg=0 fl=1 hr=00000057 cred=<null>
+  sidArg=0 fl=2 hr=00000057 cred=<null>
+  sidArg=p fl=0 hr=00000057 cred=<null>
+  sidArg=p fl=1 hr=00000057 cred=<null>
+  sidArg=p fl=2 hr=00000057 cred=<null>
+ITEM 13 RES=SnapshotEncryptionIV ID=MicrosoftStore-Installs pSid=27378479bc0 sidBytes=05-00-00-00-00-00-00-00-0C-00-00-00-00-00-00-00-E0-9B-47-78-73-02-00-00 dwFlags=1024
+  sidArg=0 fl=0 hr=00000057 cred=<null>
+  sidArg=0 fl=1 hr=00000057 cred=<null>
+  sidArg=0 fl=2 hr=00000057 cred=<null>
+  sidArg=p fl=0 hr=00000057 cred=<null>
+  sidArg=p fl=1 hr=00000057 cred=<null>
+  sidArg=p fl=2 hr=00000057 cred=<null>
+ITEM 14 RES=41016eadb58a78ab9e30a2b3b190f21d ID={a358ad79-db58-427c-b82e-c79ff pSid=27378479ce8 sidBytes=05-00-00-00-00-00-00-00-0C-00-00-00-00-00-00-00-08-9D-47-78-73-02-00-00 dwFlags=1024
+  sidArg=0 fl=0 hr=00000057 cred=<null>
+  sidArg=0 fl=1 hr=00000057 cred=<null>
+  sidArg=0 fl=2 hr=00000057 cred=<null>
+  sidArg=p fl=0 hr=00000057 cred=<null>
+  sidArg=p fl=1 hr=00000057 cred=<null>
+  sidArg=p fl=2 hr=00000057 cred=<null>
+ITEM 15 RES=GlideX.CredentialService ID=LocalKey pSid=27378479dc8 sidBytes=05-00-00-00-00-00-00-00-0C-00-00-00-00-00-00-00-E8-9D-47-78-73-02-00-00 dwFlags=1024
+  sidArg=0 fl=0 hr=00000057 cred=<null>
+  sidArg=0 fl=1 hr=00000057 cred=<null>
+  sidArg=0 fl=2 hr=00000057 cred=<null>
+  sidArg=p fl=0 hr=00000057 cred=<null>
+  sidArg=p fl=1 hr=00000057 cred=<null>
+  sidArg=p fl=2 hr=00000057 cred=<null>
+

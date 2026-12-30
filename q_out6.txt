@@ -1,0 +1,194 @@
+====================================================================================================
+FUNC sub_E25830 0xe25830..0xe258af
+_DWORD *__thiscall sub_E25830(_DWORD *this, int a2, int *a3)
+{
+  int v3; // eax
+  _DWORD *v4; // eax
+
+  *(this + 4) = a2;
+  *(this + 2) = 0;
+  *(this + 3) = 0;
+  *this = &jet::stream::EncryptedStream::`vftable';
+  *(this + 8) = 0;
+  *(this + 9) = 0;
+  *(this + 6) = &jet::stream::MemoryStream::`vftable';
+  *(this + 11) = 0;
+  *(this + 12) = 0;
+  *(this + 10) = &ustl::memblock::`vftable';
+  *(this + 13) = 0;
+  *(this + 14) = 0;
+  *((_BYTE *)this + 60) = 0;
+  *(this + 16) = 0;
+  *((_BYTE *)this + 72) = 0;
+  v3 = *a3;
+  *(this + 19) = *a3;
+  if ( v3 != 0 )
+  {
+    v4 = *(_DWORD **)(v3 + 28);
+    if ( v4 != nullptr )
+      ++*v4;
+  }
+  return this;
+}
+
+====================================================================================================
+FUNC sub_E258B0 0xe258b0..0xe258e6
+void *__thiscall sub_E258B0(void *Block, char a2)
+{
+  sub_E258F0();
+  if ( (a2 & 1) != 0 && Block != nullptr )
+  {
+    if ( g_MemoryTrackingEnabled != 0 )
+      MemoryManager_UnregisterAllocation(Block);
+    free(Block);
+  }
+  return Block;
+}
+
+====================================================================================================
+FUNC sub_E258F0 0xe258f0..0xe259a1
+int __thiscall sub_E258F0(char *this)
+{
+  int v2; // ecx
+  int v3; // eax
+  _DWORD *v4; // eax
+  char *v5; // edi
+  int result; // eax
+
+  *(_DWORD *)this = &jet::stream::EncryptedStream::`vftable';
+  v2 = *((_DWORD *)this + 4);
+  if ( v2 != 0 )
+    (*(void (__thiscall **)(int, int))(*(_DWORD *)v2 + 16))(v2, 1);
+  v3 = *((_DWORD *)this + 19);
+  if ( v3 != 0 )
+  {
+    v4 = *(_DWORD **)(v3 + 28);
+    if ( v4 != nullptr )
+      --*v4;
+  }
+  *((_DWORD *)this + 6) = &jet::stream::MemoryStream::`vftable';
+  v5 = this + 40;
+  *((_DWORD *)this + 10) = &ustl::memblock::`vftable';
+  if ( *((_DWORD *)this + 13) != 0 )
+    off_13C8AF4(*((void **)this + 11));
+  result = (*(int (__thiscall **)(char *))(*(_DWORD *)v5 + 4))(this + 40);
+  *(_DWORD *)v5 = &ustl::cmemlink::`vftable';
+  *((_DWORD *)this + 6) = &jet::stream::IStream::`vftable';
+  *(_DWORD *)this = &jet::stream::IStream::`vftable';
+  return result;
+}
+
+====================================================================================================
+FUNC sub_E25B40 0xe25b40..0xe25b4b
+int __thiscall sub_E25B40(_DWORD *this)
+{
+  return (*(int (__thiscall **)(_DWORD *))(*(this + 6) + 68))(this + 6);
+}
+
+====================================================================================================
+FUNC sub_E25A00 0xe25a00..0xe25a12
+int __thiscall sub_E25A00(DecryptingStream *this)
+{
+  DecryptingStream_Process(this);
+  return (*((int (__thiscall **)(int **))this->output + 18))(&this->output);
+}
+
+--- XREFS TO 0xe25b50 (DecryptingStream_Process)
+  0xe25b50 from 0xe25a03 (func 0xe25a00 sub_E25A00) type=17 disasm=call    DecryptingStream_Process
+  0xe25b50 from 0xe25a36 (func 0xe25a30 sub_E25A30) type=17 disasm=call    DecryptingStream_Process
+  0xe25b50 from 0xe25a56 (func 0xe25a50 sub_E25A50) type=17 disasm=call    DecryptingStream_Process
+  0xe25b50 from 0xe25a76 (func 0xe25a70 sub_E25A70) type=17 disasm=call    DecryptingStream_Process
+  0xe25b50 from 0xe25a96 (func 0xe25a90 sub_E25A90) type=17 disasm=call    DecryptingStream_Process
+  0xe25b50 from 0xe25ab6 (func 0xe25ab0 sub_E25AB0) type=17 disasm=call    DecryptingStream_Process
+  0xe25b50 from 0xe25ad6 (func 0xe25ad0 sub_E25AD0) type=17 disasm=call    DecryptingStream_Process
+  0xe25b50 from 0xe25af3 (func 0xe25af0 sub_E25AF0) type=17 disasm=call    DecryptingStream_Process
+  0xe25b50 from 0xe25b16 (func 0xe25b10 sub_E25B10) type=17 disasm=call    DecryptingStream_Process
+--- XREFS TO 0x13b1964 (??_7EncryptedStream@stream@jet@@6B@)
+  0x13b1964 from 0xe2584a (func 0xe25830 sub_E25830) type=1 disasm=mov     dword ptr [ecx], offset ??_7EncryptedStream@stream@jet@@6B@; const jet::stream::EncryptedStream::`vftable'
+  0x13b1964 from 0xe2591d (func 0xe258f0 sub_E258F0) type=1 disasm=mov     dword ptr [esi], offset ??_7EncryptedStream@stream@jet@@6B@; const jet::stream::EncryptedStream::`vftable'
+=== CUSTOM PY ===
+--- sub_120ABC0 around 0x120abc0
+func start 0x120abc0 end 0x120ac14
+0x120abc0: push    ebp
+0x120abc1: mov     ebp, esp
+0x120abc3: push    0FFFFFFFFh
+0x120abc5: push    offset SEH_161ABC0
+0x120abca: mov     eax, large fs:0
+0x120abd0: push    eax
+0x120abd1: mov     eax, ___security_cookie
+0x120abd6: xor     eax, ebp
+0x120abd8: push    eax
+0x120abd9: lea     eax, [ebp+var_C]
+0x120abdc: mov     large fs:0, eax
+0x120abe2: push    offset aErrorCannotOpe; "ERROR: cannot open stream '%s'"
+0x120abe7: mov     ecx, offset dword_13C5D64
+0x120abec: mov     [ebp+var_4], 0
+0x120abf3: call    String_AssignCString
+0x120abf8: push    offset sub_1226160; Func
+0x120abfd: call    sub_1142CAE
+0x120ac02: add     esp, 4
+0x120ac05: mov     ecx, [ebp+var_C]
+0x120ac08: mov     large fs:0, ecx
+0x120ac0f: pop     ecx
+0x120ac10: mov     esp, ebp
+0x120ac12: pop     ebp
+0x120ac13: retn
+0x120ac14: align 10h
+0x120ac20: push    ebp
+0x120ac21: mov     ebp, esp
+0x120ac23: push    0FFFFFFFFh
+0x120ac25: push    offset SEH_161AC20
+0x120ac2a: mov     eax, large fs:0
+0x120ac30: push    eax
+0x120ac31: mov     eax, ___security_cookie
+0x120ac36: xor     eax, ebp
+0x120ac38: push    eax
+0x120ac39: lea     eax, [ebp+var_C]
+0x120ac3c: mov     large fs:0, eax
+0x120ac42: push    offset aErrorCorrupted; "ERROR: corrupted file %s"
+0x120ac47: mov     ecx, offset dword_13C5D68
+0x120ac4c: mov     [ebp+var_4], 0
+0x120ac53: call    String_AssignCString
+0x120ac58: push    offset sub_1226180; Func
+0x120ac5d: call    sub_1142CAE
+0x120ac62: add     esp, 4
+0x120ac65: mov     ecx, [ebp+var_C]
+0x120ac68: mov     large fs:0, ecx
+0x120ac6f: pop     ecx
+0x120ac70: mov     esp, ebp
+0x120ac72: pop     ebp
+0x120ac73: retn
+0x120ac74: align 10h
+--- sub_11FED60 around 0x11fed60
+0x11fed50: mov     esp, ebp
+0x11fed52: pop     ebp
+0x11fed53: retn
+0x11fed54: align 10h
+0x11fed60: push    ebp
+0x11fed61: mov     ebp, esp
+0x11fed63: push    0FFFFFFFFh
+0x11fed65: push    offset SEH_160ED60
+0x11fed6a: mov     eax, large fs:0
+0x11fed70: push    eax
+0x11fed71: mov     eax, ___security_cookie
+0x11fed76: xor     eax, ebp
+0x11fed78: push    eax
+0x11fed79: lea     eax, [ebp+var_C]
+0x11fed7c: mov     large fs:0, eax
+0x11fed82: push    offset aTryingToMapAFi; "trying to map a file opened for writing"...
+0x11fed87: mov     ecx, offset maybeErrorMessage
+0x11fed8c: mov     [ebp+var_4], 0
+0x11fed93: call    String_AssignCString
+0x11fed98: push    offset sub_1220AB0; Func
+0x11fed9d: call    sub_1142CAE
+0x11feda2: add     esp, 4
+0x11feda5: mov     ecx, [ebp+var_C]
+0x11feda8: mov     large fs:0, ecx
+0x11fedaf: pop     ecx
+dword_13C5D64 xref 0xb88ff9 type 3: mov     eax, dword_13C5D64
+dword_13C5D64 xref 0xb8912d type 3: mov     eax, dword_13C5D64
+dword_13C5D64 xref 0xb8a6dd type 3: mov     eax, dword_13C5D64
+dword_13C5D64 xref 0xb8a88d type 3: mov     eax, dword_13C5D64
+dword_13C5D64 xref 0x11988e0 type 1: mov     ecx, offset dword_13C5D64
+dword_13C5D64 xref 0x120abe7 type 1: mov     ecx, offset dword_13C5D64
+dword_13C5D64 xref 0x1226160 type 3: mov     eax, dword_13C5D64

@@ -1,0 +1,186 @@
+====================================================================================================
+FUNC sub_E0C260 0xe0c260..0xe0c400
+void __thiscall sub_E0C260(_DWORD *this, int a2, unsigned int redudnancyConfig)
+{
+  unsigned int *v4; // eax
+  unsigned int v5; // eax
+  unsigned int *v6; // ecx
+  int v7; // esi
+  struct_v6 *v8; // eax
+  struct _RTL_CRITICAL_SECTION *v9; // esi
+  struct_v6 *v10; // eax
+  logog::Message *v11; // eax
+  int v12; // [esp-10h] [ebp-40h]
+  int v13; // [esp-Ch] [ebp-3Ch]
+  int v14; // [esp-8h] [ebp-38h]
+  int v15; // [esp+1Ch] [ebp-14h] BYREF
+  unsigned int v16; // [esp+20h] [ebp-10h] BYREF
+  int v17; // [esp+2Ch] [ebp-4h]
+
+  *(this + 4) = 0;
+  *(this + 5) = a2;
+  *(this + 8) = redudnancyConfig;
+  if ( redudnancyConfig < 2 || redudnancyConfig > 0x64 )
+  {
+    v4 = (unsigned int *)&v15;
+    if ( redudnancyConfig >= 2 )
+      v4 = &v16;
+    v15 = 2;
+    v16 = redudnancyConfig;
+    v5 = *v4;
+    v6 = &v16;
+    if ( v5 <= 0x64 )
+      v6 = (unsigned int *)&v15;
+    v16 = 100;
+    v15 = v5;
+    *(this + 8) = *v6;
+    v7 = dword_13C8938;
+    if ( dword_13C8938 == 0 )
+    {
+      v8 = off_13C8914(28);
+      v7 = (int)v8;
+      if ( v8 != nullptr )
+      {
+        v8->gap0 = (logog::Message *)&logog::Mutex::`vftable';
+        InitializeCriticalSectionEx((LPCRITICAL_SECTION)&v8->dword4, 0, 0);
+      }
+      else
+      {
+        v7 = 0;
+      }
+      dword_13C8938 = v7;
+    }
+    v9 = (struct _RTL_CRITICAL_SECTION *)(v7 + 4);
+    EnterCriticalSection(v9);
+    if ( byte_13CC112 == 0 )
+    {
+      v10 = off_13C8914(240);
+      v16 = (unsigned int)v10;
+      v17 = 0;
+      if ( v10 != nullptr )
+      {
+        v10->dword4 = 0;
+        v10->dword8 = 0;
+        v10->dword28 = 0;
+        v10->dword4C = 0;
+        v10->dwordEC = 0;
+        v11 = logog::Message::Construct(
+                (logog::Message *)v10,
+                48,
+                (int)"..\\..\\src\\stream\\RedundantStream.cpp",
+                48,
+                v12,
+                v13,
+                v14,
+                &byte_13CC112,
+                0.0);
+      }
+      else
+      {
+        v11 = nullptr;
+      }
+      v17 = -1;
+      dword_13CD188 = (int)v11;
+    }
+    LeaveCriticalSection(v9);
+    EnterCriticalSection((LPCRITICAL_SECTION)(dword_13CD188 + 212));
+    (*(void (**)(int, const char *, ...))(*(_DWORD *)dword_13CD188 + 72))(
+      dword_13CD188,
+      "RedundantStream can save from %d to %d copies. Requested %d which was clamped to %d",
+      2,
+      100,
+      redudnancyConfig,
+      *(this + 8));
+    (*(void (__thiscall **)(int))(*(_DWORD *)dword_13CD188 + 60))(dword_13CD188);
+    LeaveCriticalSection((LPCRITICAL_SECTION)(dword_13CD188 + 212));
+  }
+}
+
+NAME 0x12c4ab8 ??_R2RedundantStream@stream@jet@@8
+NAME 0x12c4acc ??_R1A@?0A@EA@RedundantStream@stream@jet@@8
+NAME 0x12c4ae8 ??_R3RedundantStream@stream@jet@@8
+NAME 0x12c4af8 ??_R4RedundantStream@stream@jet@@6B@
+NAME 0x13b1144 ??_R0?AVRedundantStream@stream@jet@@@8
+NAME 0x13b1174 ??_7RedundantStream@stream@jet@@6B@
+=== CUSTOM PY ===
+STR at ins 0x11fed82 op 0x12635fc len=41: b'trying to map a file opened for writing !'
+STR at ins 0x120abe2 op 0x127531c len=30: b"ERROR: cannot open stream '%s'"
+XTEA_DecryptBlock = 0xe0d060
+====================================================================================================
+FUNC XTEA_DecryptBlock 0xe0d060..0xe0d0d7
+unsigned int __usercall XTEA_DecryptBlock@<eax>(unsigned int *block@<edx>, const XTEAKey *key)
+{
+  unsigned int left; // esi
+  unsigned int right; // edi
+  unsigned int sum; // eax
+  int cyclesRemaining; // [esp+10h] [ebp-4h]
+
+  left = *block;
+  right = block[1];
+  sum = 0xC6EF3720;
+  for ( cyclesRemaining = 32; cyclesRemaining != 0; --cyclesRemaining )
+  {
+    right -= (sum + key->words[(sum >> 11) & 3]) ^ (left + ((16 * left) ^ (left >> 5)));
+    sum += 0x61C88647;
+    left -= (sum + key->words[sum & 3]) ^ (right + ((16 * right) ^ (right >> 5)));
+  }
+  block[1] = right;
+  *block = left;
+  return sum;
+}
+
+XTEA_EncryptBlock = 0xe0cfe0
+====================================================================================================
+FUNC XTEA_EncryptBlock 0xe0cfe0..0xe0d057
+unsigned int __usercall XTEA_EncryptBlock@<eax>(unsigned int *block@<edx>, XTEAKey *key)
+{
+  unsigned int left; // esi
+  unsigned int right; // edi
+  unsigned int sum; // eax
+  int cyclesRemaining; // [esp+10h] [ebp-4h]
+
+  left = *block;
+  right = block[1];
+  sum = 0;
+  for ( cyclesRemaining = 32; cyclesRemaining != 0; --cyclesRemaining )
+  {
+    left += (sum + key->words[sum & 3]) ^ (right + ((16 * right) ^ (right >> 5)));
+    sum -= 1640531527;
+    right += (sum + key->words[(sum >> 11) & 3]) ^ (left + ((16 * left) ^ (left >> 5)));
+  }
+  block[1] = right;
+  *block = left;
+  return sum;
+}
+
+VT 0x13b1174 ??_7RedundantStream@stream@jet@@6B@
+  vt+0 (0x13b1174): 00e0c140 sub_E0C140
+  vt+4 (0x13b1178): 00e0c170 sub_E0C170
+  vt+8 (0x13b117c): 00e0c1a0 sub_E0C1A0
+  vt+12 (0x13b1180): 00e0c1b0 sub_E0C1B0
+  vt+16 (0x13b1184): 00e0c1c0 sub_E0C1C0
+  vt+20 (0x13b1188): 00e0c400 sub_E0C400
+  vt+24 (0x13b118c): 00e0c450 sub_E0C450
+  vt+28 (0x13b1190): 00e0c680 sub_E0C680
+  vt+32 (0x13b1194): 00e0c4b0 sub_E0C4B0
+  vt+36 (0x13b1198): 00dd1e70 sub_DD1E70
+  vt+40 (0x13b119c): 00dd1e90 sub_DD1E90
+  vt+44 (0x13b11a0): 00dd1eb0 sub_DD1EB0
+  vt+48 (0x13b11a4): 00e0c4e0 sub_E0C4E0
+  vt+52 (0x13b11a8): 00e0c510 sub_E0C510
+  vt+56 (0x13b11ac): 00e0c540 sub_E0C540
+  vt+60 (0x13b11b0): 00e0c570 sub_E0C570
+  vt+64 (0x13b11b4): 00e0c5a0 sub_E0C5A0
+  vt+68 (0x13b11b8): 00e0c6b0 sub_E0C6B0
+  vt+72 (0x13b11bc): 00e0c5c0 sub_E0C5C0
+  vt+76 (0x13b11c0): 00e0c620 sub_E0C620
+  vt+80 (0x13b11c4): 00e0c650 sub_E0C650
+  vt+84 (0x13b11c8): 00e0c5f0 AtomicFileStream_Unk
+  vt+88 (0x13b11cc): 00000000 
+  vt+92 (0x13b11d0): 012388bc off_12388BC
+  vt+96 (0x13b11d4): 00000000 
+  vt+100 (0x13b11d8): 56413f2e 
+  vt+104 (0x13b11dc): 6e65243f 
+  vt+108 (0x13b11e0): 656c6261 
+  vt+112 (0x13b11e4): 6168735f 
+  vt+116 (0x13b11e8): 5f646572 
