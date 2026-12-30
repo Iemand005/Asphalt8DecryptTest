@@ -76,6 +76,37 @@ python asphalt8_decrypt.py --selftest
 - Padding in XTEA plaintext is `0x00` bytes; `outerLen = align8(innerLen) + 4`.
 - Note for game acceptance: when editing your own save in place via its `.decrypted.json`, fields like `"ERROR: corrupted file %s"` (seed string), `Version`, and any embedded token strings are preserved. Cross-profile transplantation may still hit the `ProfileDocument` WinRT token check (`sub_B8A3A0`) which is separate from encryption.
 
+### 7. Post-decryption ownership / token gate (`ProfileDocument_CheckStoredToken` `0xB89DB0`)
+Separate from encryption — runs **after** decryption succeeds in `sub_B8A3A0` (`0xB8A3A0`, `profile`/`localprofile`) and `ProfileDocument_LoadAndValidate` (`0xA4C120`, `settings`).
+
+1. Loads file (`ProfileDocument_LoadFromFile`), then calls `ProfileDocument_CheckStoredToken(doc)`. On false -> `ClearOrReset` on the doc + return `false` (loaders in `PlayerProfileMgr_InitializeProfiles` `0xB88F60` / `Settings_Load` `0xA4C2C0` then build a fresh default `PlayerProfile`, so progress appears wiped and next save overwrites disk). Also rejects if KV bool `"___was_deleted"` is true (stripped on every save by `sub_D990B0`).
+2. `CheckStoredToken` compares:
+   - **In-file token**: KV string under key `"ERROR: corrupted file %s"` (`sub_D96610` / `SettingsDocument_GetValue_0`).
+   - **Expected token**: from WinRT `ApplicationData.Current.LocalSettings.Values` (`sub_A2E7D0` -> `sub_A31670` `vtable+40` = `get_LocalSettings` -> `sub_A31790` `vtable+32` = `get_Values` -> `IMap<String,Object>`):
+     - Map key = `sourceString` (`"profile"`, `"localprofile"`, `"settings"`; `PlayerProfile` offset 0 `GameString` `std::string` at `+12`).
+     - If `HasKey(key)` (`IMap` vtable `+32`) is true: expected = `Lookup(key)` (`sub_A31820`, `__abi_cast_Object_to_String`) converted to UTF-8.
+     - If `HasKey` is false: expected = freshly computed hardware token `sub_B8AB10(sub_ED1DF0(...))`.
+     - Compares interned `GameString` char pointers (`==` at `0xB8A316`).
+3. **Token writer on save** `sub_B89750` (`0xB89750`, called before writing save): computes the same hardware token, writes it into the KV document under `"ERROR: corrupted file %s"` (`sub_D98BD0`) and inserts `Values.Insert(sourceString, token)` into `LocalSettings.Values` (`IMap` `Insert` at `vtable+40`).
+4. **Hardware token formula** (`sub_ED1B20` `0xED1B20`, cached in `dword_13CC174`; formatted by `sub_B8AB10` `0xB8AB10`):
+   - `Windows.System.Profile.HardwareIdentification.GetPackageSpecificToken(null)` (via `RoGetActivationFactory` IID `971260e0-f170-4a42-bd55-a900b212dae2`, vtable `+0x18` with `(NULL, &out)`) -> `HardwareToken.get_Id()` (`IHardwareToken` vtable `+0x18`) -> `IBuffer`.
+   - Hashed with **MD5** (`HashAlgorithmNames` vtable `+0x18` returns `"MD5"` — verified live via WinRT) -> `CryptographicBuffer.EncodeToHexString` (`sub_ED2A00` / `sub_ED2E10`) -> lowercase hex string.
+   - Take the **first 16 hex chars** as ASCII characters, group into 4 groups of 4 chars, pack each group big-endian (`c0<<24 | c1<<16 | c2<<8 | c3`), and join as 4 unsigned decimal integers with `" "`.
+     - Example: hex prefix `2d3f41d41ed4a382` -> `'845427558 875652148 828728372 1630746674'`.
+     - Verified: live `LocalState` saves (`profile.live`, `localprofile.live`, `settings.live`) all contain `'845427558 875652148 828728372 1630746674'`, matching `LocalSettings` values in `Settings\settings.dat` (`VK 'profile'`, `'localprofile'`, `'settings'`). The older project-root `profile`/`localprofile`/`settings` contain `'1647732324 1667576631 1664640313 825505893'` (from a different PC/install token) -> copying them without fixing `LocalSettings` (or rewriting the in-file token to PC B's token) trips `CheckStoredToken`.
+     - `GetPackageSpecificToken(null)` returns `0x80010117` when called from an unpackaged process (needs package identity); inside the game it is computed normally.
+5. **Cross-PC porting recipe (in addition to valid XTEA/CRC re-encryption):**
+   - Either make `LocalSettings.Values["profile"]` / `["localprofile"]` / `["settings"]` equal the token stored inside each file (e.g., set PC B's `Settings\settings.dat` / WinRT settings while game is closed, or run once / write via WinRT API),
+   - OR set the file's `"ERROR: corrupted file %s"` value to PC B's current token (`Values` value if present, else PC B's hardware token),
+   - Keep `Version` consistent, do not set `___was_deleted=true`, close the game before touching `LocalState`.
+
+### 8. Windows Credential Locker / vault findings
+- Complete `sub_114281C` (`GetActivationFactoryByPCWSTR`) call-site audit (all 93 callers) + `WindowsCreateString` callers in `Asphalt8_w8.exe`: the game exe **never activates** `PasswordVault`, `PasswordCredential`, `WebCredential`, or `WebAuthenticationBroker` (full list of WinRT runtime classes activated is in `q_winrt_classes.txt`). Raw ASCII/UTF-16 scans of all package `.dll`/`.exe`/`.winmd` files also found 0 references to `PasswordVault` / `PasswordCredential` / `WebCredential` / `_GAIA_ANON_GLUID`.
+- Yet the Windows Credential Locker holds items scoped to Asphalt 8's package SID (`S-1-15-2-3847638010-...`): `_GAIA_ANON_GLUID` / `_GAIA_ANON_GLUID_USERNAME` and 3 `<32 hex>` resource / `{GUID}` user entries (the same `<32 hex>`/`{GUID}` pattern also appears under Asphalt Legends Unite's package SID). These belong to Gaia login/session state written via system/web auth components acting under the package identity, not by file-encryption code.
+- `ProfileDocument_CheckStoredToken` and the XTEA key derivation never touch the vault, `LocalState` files, or `Settings\settings.dat`. Therefore **deleting only vault items cannot trip the token gate**. Observed save wipes after "deleting vault entries" come from either:
+  1. App **Reset** / clearing app data (also wipes `LocalState` saves and/or `Settings\settings.dat` `LocalSettings` token mirror), or deleting package folders directly.
+  2. Gaia login/session identity loss: losing `_GAIA_ANON_GLUID` / OAuth cache forces a new guest identity / fresh session on next login, after which `CloudSaveGameMgr` (`OnLoginSuccess`, `CloudSaveGameMgr: ApplyCloudSaveToGame`, `PopupCloudConflict`) / Seshat sync (`GLUID` key, `seshatKeyValue`, `CloudSave` timestamp in `profile` KV) reconciles cloud state for that identity.
+
 ---
 
 ## Earlier Exploratory Notes (superseded where conflicting)

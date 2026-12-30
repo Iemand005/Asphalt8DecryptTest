@@ -1,0 +1,140 @@
+=== CUSTOM PY ===
+====================================================================================================
+FUNC sub_114281C 0x114281c..0x1142825
+int __stdcall sub_114281C(void *a1, struct Platform::Guid *a2, void **a3)
+{
+  return GetActivationFactoryByPCWSTR(a1, a2, a3);
+}
+
+=== callers of sub_114281C (93) ===
+name WindowsCreateString at 0x1143b64
+   xref from 0x9e17bf in 0x9e1780
+   xref from 0x1142817 in 0x1142813
+name WindowsCreateStringReference at 0x1143b8e
+   xref from 0xa1e0e4 in 0xa1e010
+   xref from 0xa1e178 in 0xa1e010
+   xref from 0xa1e2e9 in 0xa1e210
+   xref from 0xa3b92b in 0xa3b910
+   xref from 0xb122f3 in 0xb12270
+   xref from 0xd07d89 in 0xd07cb0
+   xref from 0xd081fb in 0xd08180
+   xref from 0xd0822c in 0xd08180
+   xref from 0xd08403 in 0xd08330
+   xref from 0xd084b1 in 0xd08330
+   xref from 0xd0855f in 0xd08330
+   xref from 0xd0860d in 0xd08330
+   xref from 0xd0881f in 0xd08670
+   xref from 0xd51db1 in 0xd51d20
+   xref from 0xd524f6 in 0xd51e90
+   xref from 0xd6e85c in 0xd6e6e0
+   xref from 0xd6e89d in 0xd6e6e0
+   xref from 0xd6fed2 in 0xd6feb0
+   xref from 0xd6fef1 in 0xd6feb0
+   xref from 0xd6ff10 in 0xd6feb0
+   xref from 0xd6ff2f in 0xd6feb0
+   xref from 0xd6ff59 in 0xd6feb0
+   xref from 0xd6ff78 in 0xd6feb0
+   xref from 0xd6ff97 in 0xd6feb0
+   xref from 0xd6ffb6 in 0xd6feb0
+   xref from 0xd6ffe0 in 0xd6feb0
+   xref from 0xd6ffff in 0xd6feb0
+   xref from 0xd7001e in 0xd6feb0
+   xref from 0xd70039 in 0xd6feb0
+   xref from 0xd70c06 in 0xd70af0
+   xref from 0xd78210 in 0xd78150
+   xref from 0xd7b73e in 0xd7b6c0
+   xref from 0xd7e22f in 0xd7e1d0
+   xref from 0xd7e2ab in 0xd7e1d0
+   xref from 0xd7e390 in 0xd7e1d0
+   xref from 0xd7e475 in 0xd7e1d0
+   xref from 0xd7e55a in 0xd7e1d0
+   xref from 0xd7e63f in 0xd7e1d0
+   xref from 0xd7e724 in 0xd7e1d0
+   xref from 0xd7e809 in 0xd7e1d0
+   xref from 0xd7e8ee in 0xd7e1d0
+   xref from 0xd7e9d3 in 0xd7e1d0
+   xref from 0xd7eab8 in 0xd7e1d0
+   xref from 0xd7eb9d in 0xd7e1d0
+   xref from 0xd7ec82 in 0xd7e1d0
+   xref from 0xd7ed67 in 0xd7e1d0
+   xref from 0xd7ee4c in 0xd7e1d0
+   xref from 0xd7ef31 in 0xd7e1d0
+   xref from 0xd7f016 in 0xd7e1d0
+   xref from 0xd7f0fb in 0xd7e1d0
+   xref from 0xd7f78f in 0xd7f730
+   xref from 0xd7f80b in 0xd7f730
+   xref from 0xd7f8f0 in 0xd7f730
+   xref from 0xd7f9d5 in 0xd7f730
+   xref from 0xd7fd5f in 0xd7fd00
+   xref from 0xd7fddb in 0xd7fd00
+   xref from 0xd8035f in 0xd80300
+   xref from 0xd803db in 0xd80300
+   xref from 0xd804c0 in 0xd80300
+   xref from 0xd805a5 in 0xd80300
+   xref from 0xd80dde in 0xd80da0
+   xref from 0xd80e6f in 0xd80da0
+   xref from 0xd80ed8 in 0xd80da0
+   xref from 0xd80f41 in 0xd80da0
+   xref from 0xd8162e in 0xd815f0
+   xref from 0xd81686 in 0xd815f0
+   xref from 0xd816a7 in 0xd815f0
+   xref from 0xd816e1 in 0xd815f0
+   xref from 0xf44203 in 0xf441e0
+   xref from 0xf44d57 in 0xf44d10
+   xref from 0xf86d58 in 0xf86c80
+   xref from 0xf88c38 in 0xf88b60
+   xref from 0xf88d70 in 0xf88b60
+   xref from 0xf8a1eb in 0xf8a050
+name __imp_WindowsCreateString at 0x1236744
+   xref from 0x1143b64 in 0x1143b64
+name __imp_WindowsCreateStringReference at 0x123674c
+   xref from 0x1143b8e in 0x1143b8e
+=== all strings in callers ===
+'Windows.ApplicationModel.Background.BackgroundExecutionManager' -> ['0xd088e0', '0xd08990']
+'Windows.ApplicationModel.Background.BackgroundTaskBuilder' -> ['0xd08b00']
+'Windows.ApplicationModel.Background.BackgroundTaskRegistration' -> ['0xd08a50']
+'Windows.ApplicationModel.Background.TimeTrigger' -> ['0xd08c20']
+'Windows.ApplicationModel.Package' -> ['0xb12670']
+'Windows.ApplicationModel.Store.CurrentApp' -> ['0xa2ea90', '0xa2eb40', '0xa2ebf0', '0xa2ecb0']
+'Windows.Devices.Enumeration.Pnp.PnpObject' -> ['0xf29d80']
+'Windows.Devices.Sensors.Accelerometer' -> ['0xd55c40']
+'Windows.Foundation.PropertyValue' -> ['0xa2e880', '0xa2e930']
+'Windows.Foundation.Uri' -> ['0xa2ed60']
+'Windows.Globalization.GeographicRegion' -> ['0xed2ac0']
+'Windows.Globalization.Language' -> ['0xed2be0']
+'Windows.Graphics.Display.DisplayProperties' -> ['0xd55640', '0xd556f0', '0xd557b0', '0xd55870', '0xd55930']
+'Windows.Media.Devices.MediaDevice' -> ['0x9e2a00']
+'Windows.Networking.Connectivity.NetworkInformation' -> ['0xe5b400', '0xe5b4b0', '0xe5b560']
+'Windows.Networking.HostName' -> ['0xe5b670']
+'Windows.Networking.NetworkOperators.MobileBroadbandAccount' -> ['0xed2c90', '0xed2d40']
+'Windows.Networking.Sockets.DatagramSocket' -> ['0xf8cbf0']
+'Windows.Networking.Sockets.SocketError' -> ['0xf8cf90']
+'Windows.Networking.Sockets.StreamSocket' -> ['0xf8cd10']
+'Windows.Networking.Sockets.StreamSocketListener' -> ['0xf8d1f0']
+'Windows.Security.Cryptography.Core.HashAlgorithmNames' -> ['0xed2940']
+'Windows.Security.Cryptography.Core.HashAlgorithmProvider' -> ['0xed2890']
+'Windows.Security.Cryptography.CryptographicBuffer' -> ['0xed2a00']
+'Windows.Security.ExchangeActiveSyncProvisioning.EasClientDeviceInformation' -> ['0xd03980']
+'Windows.Storage.ApplicationData' -> ['0xa2e7d0']
+'Windows.Storage.Streams.DataReader' -> ['0xf8cee0']
+'Windows.Storage.Streams.DataWriter' -> ['0xf8ce30']
+'Windows.System.Display.DisplayRequest' -> ['0xa2eec0']
+'Windows.System.Launcher' -> ['0xa2ee10']
+'Windows.System.Profile.HardwareIdentification' -> ['0xed27e0']
+'Windows.System.Threading.ThreadPool' -> ['0xf963e0']
+'Windows.System.UserProfile.GlobalizationPreferences' -> ['0xaaa1a0']
+'Windows.UI.ApplicationSettings.SettingsCommand' -> ['0xd551c0']
+'Windows.UI.ApplicationSettings.SettingsPane' -> ['0xd55110']
+'Windows.UI.Color' -> ['0xd80da0']
+'Windows.UI.Core.CoreCursor' -> ['0xd48610']
+'Windows.UI.Core.CoreWindow' -> ['0xd453a0']
+'Windows.UI.Input.PointerVisualizationSettings' -> ['0xd559f0']
+'Windows.UI.Notifications.TileUpdateManager' -> ['0xd700b0']
+'Windows.UI.Notifications.ToastNotificationManager' -> ['0xa2e9e0']
+'Windows.UI.Xaml.Application' -> ['0xd44600', '0xd446b0', '0xd44770', '0xd44830']
+'Windows.UI.Xaml.Controls.Grid' -> ['0xd80da0', '0xd55cf0']
+'Windows.UI.Xaml.Controls.Page' -> ['0xd80da0', '0xd2eff0']
+'Windows.UI.Xaml.Controls.Panel' -> ['0xd80da0']
+'Windows.UI.Xaml.Controls.UserControl' -> ['0xd80da0']
+'Windows.UI.Xaml.Media.CompositionTarget' -> ['0xd788e0']
+'Windows.UI.Xaml.Window' -> ['0xd44930']
